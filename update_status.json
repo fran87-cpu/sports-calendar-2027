@@ -1,21 +1,21 @@
 {
-  "last_attempt": "2026-12-15T11:27:19.877987+00:00",
+  "last_attempt": "2026-12-15T11:33:30.056039+00:00",
   "sources": {
     "ATP": {
       "state": "checked secondary source",
       "matched": 54,
       "unmatched": [],
-      "last_success": "2026-12-15T11:27:19.877987+00:00"
+      "last_success": "2026-12-15T11:33:30.056039+00:00"
     },
     "WTA": {
       "state": "checked secondary source",
       "matched": 48,
       "unmatched": [],
-      "last_success": "2026-12-15T11:27:19.877987+00:00"
+      "last_success": "2026-12-15T11:33:30.056039+00:00"
     },
     "Challenger 175": {
       "state": "secondary calendar checked; partial coverage",
-      "last_success": "2026-12-15T11:27:19.877987+00:00",
+      "last_success": "2026-12-15T11:33:30.056039+00:00",
       "matched": 0,
       "category_counts": {
         "ATP Challenger 125": 5,
@@ -27,69 +27,284 @@
       "watchlist": "Bordeaux: 10–16 May 2027 announced; 2027 category pending verification. https://tournoi-primrosebordeaux.com/"
     },
     "Official stage discovery": {
-      "state": "official pages checked; strict extraction",
+      "state": "official pages checked; conservative extraction",
       "matched": 0,
-      "detail": "7 unique pages attempted; 7 accessible. New or changed stage records: 0.",
+      "detail": "18 unique pages attempted; 18 accessible. New or changed stage records: 0.",
       "checks": [
         {
           "tour": "Joint",
           "name": "Australian Open",
           "url": "https://ausopen.com/articles/news/australian-open-2027-dates-announced",
-          "state": "confirmed snapshot retained"
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "snapshot retained; not independently reconfirmed",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
         },
         {
           "tour": "ATP",
           "name": "Indian Wells",
           "url": "https://bnpparibasopen.com/schedule/competition",
-          "state": "confirmed snapshot retained"
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "snapshot retained; not independently reconfirmed",
+            "Qualifying": "snapshot retained; not independently reconfirmed"
+          },
+          "state": "checked; see stage results"
         },
         {
           "tour": "WTA",
           "name": "Indian Wells",
           "url": "https://bnpparibasopen.com/schedule/competition",
-          "state": "confirmed snapshot retained"
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "snapshot retained; not independently reconfirmed",
+            "Qualifying": "snapshot retained; not independently reconfirmed"
+          },
+          "state": "checked; see stage results"
         },
         {
           "tour": "ATP",
           "name": "Auckland",
           "url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
-          "state": "confirmed snapshot retained"
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "snapshot retained; not independently reconfirmed",
+            "Qualifying": "snapshot retained; not independently reconfirmed"
+          },
+          "state": "checked; see stage results"
         },
         {
           "tour": "WTA",
           "name": "Auckland",
           "url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
-          "state": "confirmed snapshot retained"
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "snapshot retained; not independently reconfirmed",
+            "Qualifying": "snapshot retained; not independently reconfirmed"
+          },
+          "state": "checked; see stage results"
         },
         {
           "tour": "Joint",
           "name": "Wimbledon",
           "url": "https://www.wimbledon.com/en_GB/atoz/dates.html",
-          "state": "confirmed snapshot retained"
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "snapshot retained; not independently reconfirmed",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
         },
         {
           "tour": "Joint",
           "name": "US Open",
           "url": "https://www.usopen.org/en_US/news/articles/2026-12-10/2027_us_open_tournament_dates_main_draw_fan_week_and_more.html",
-          "state": "confirmed snapshot retained"
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "snapshot retained; not independently reconfirmed",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
         },
         {
           "tour": "Joint",
           "name": "Roland Garros",
           "url": "https://www.rolandgarros.com/en-us/",
-          "state": "review: main draw not confirmed"
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
         },
         {
           "tour": "ATP",
           "name": "Miami",
           "url": "https://www.miamiopen.com/tournament/schedule/",
-          "state": "review: main draw not confirmed"
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
         },
         {
           "tour": "WTA",
           "name": "Miami",
           "url": "https://www.miamiopen.com/tournament/schedule/",
-          "state": "review: main draw not confirmed"
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Monte-Carlo",
+          "url": "https://montecarlotennismasters.com/",
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Madrid",
+          "url": "https://mutuamadridopen.com/",
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "WTA",
+          "name": "Madrid",
+          "url": "https://mutuamadridopen.com/",
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Rome",
+          "url": "https://www.internazionalibnlditalia.com/",
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "WTA",
+          "name": "Rome",
+          "url": "https://www.internazionalibnlditalia.com/",
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Toronto",
+          "url": "https://nationalbankopen.com/",
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "WTA",
+          "name": "Montreal",
+          "url": "https://nationalbankopen.com/",
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Cincinnati",
+          "url": "https://cincinnatiopen.com/",
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "WTA",
+          "name": "Cincinnati",
+          "url": "https://cincinnatiopen.com/",
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Shanghai",
+          "url": "https://en.rolexshanghaimasters.com/",
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Paris",
+          "url": "https://www.rolexparismasters.com/",
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "WTA",
+          "name": "Doha",
+          "url": "https://www.qatartennis.org/",
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "WTA",
+          "name": "Dubai",
+          "url": "https://dubaidutyfreetennischampionships.com/",
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "WTA",
+          "name": "Beijing",
+          "url": "https://www.chinaopen.com/",
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "WTA",
+          "name": "Wuhan",
+          "url": "https://www.wuhanopen.com/",
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
         }
       ]
     },
