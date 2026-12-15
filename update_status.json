@@ -1,26 +1,47 @@
 {
-  "last_attempt": "2026-12-15T11:05:26.883368+00:00",
+  "last_attempt": "2026-12-15T11:14:31.065249+00:00",
   "sources": {
     "ATP": {
       "state": "checked secondary source",
-      "matched": 55,
-      "unmatched": [
-        "ATP Finals Turin"
-      ],
-      "last_success": "2026-12-15T11:05:26.883368+00:00"
+      "matched": 56,
+      "unmatched": [],
+      "last_success": "2026-12-15T11:14:31.065249+00:00"
     },
     "WTA": {
       "state": "checked secondary source",
       "matched": 50,
       "unmatched": [],
-      "last_success": "2026-12-15T11:05:26.883368+00:00"
+      "last_success": "2026-12-15T11:14:31.065249+00:00"
     },
     "Challenger 175": {
       "state": "secondary calendar checked; partial coverage",
-      "last_success": "2026-12-15T11:05:26.883368+00:00",
+      "last_success": "2026-12-15T11:14:31.065249+00:00",
       "matched": 0,
-      "detail": "22 dated 2027 Challenger rows inspected; 0 explicitly classified 175. Missing events are not deleted."
+      "category_counts": {
+        "ATP Challenger 125": 5,
+        "ATP Challenger 100": 1,
+        "ATP Challenger 75": 10,
+        "ATP Challenger 50": 6
+      },
+      "detail": "22 dated 2027 Challenger rows inspected; 0 explicitly classified 175. Missing events are not deleted.",
+      "watchlist": "Bordeaux: 10–16 May 2027 announced; 2027 category pending verification. https://tournoi-primrosebordeaux.com/"
+    },
+    "Verified stages": {
+      "state": "curated official schedules applied",
+      "matched": 2,
+      "detail": "Qualifying records only; new schedules require manual source review."
     }
   },
-  "history": []
+  "history": [
+    {
+      "at": "2026-12-15T11:14:31.065249+00:00",
+      "changes": [
+        "Joint Australian Open: confirmed Main draw updated",
+        "ATP Indian Wells: confirmed Main draw updated",
+        "ATP Indian Wells: confirmed Qualifying added",
+        "WTA Indian Wells: confirmed Main draw updated",
+        "WTA Indian Wells: confirmed Qualifying added"
+      ]
+    }
+  ]
 }
