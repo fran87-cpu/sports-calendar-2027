@@ -1,1 +1,24 @@
-{"last_attempt":null,"sources":{"ATP":{"state":"not run"},"WTA":{"state":"not run"},"Challenger 175":{"state":"unverified"}},"history":[]}
+{
+  "last_attempt": "2026-12-15T10:48:00.145623+00:00",
+  "sources": {
+    "ATP": {
+      "state": "checked secondary source",
+      "matched": 55,
+      "unmatched": [
+        "ATP Finals Turin"
+      ],
+      "last_success": "2026-12-15T10:48:00.145623+00:00"
+    },
+    "WTA": {
+      "state": "checked secondary source",
+      "matched": 50,
+      "unmatched": [],
+      "last_success": "2026-12-15T10:48:00.145623+00:00"
+    },
+    "Challenger 175": {
+      "state": "unverified; retained snapshot",
+      "detail": "403 Client Error: Forbidden for url: https://www.atptour.com/en/atp-challenger-tour/calendar?year=2027"
+    }
+  },
+  "history": []
+}
