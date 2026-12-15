@@ -1,21 +1,21 @@
 {
-  "last_attempt": "2026-12-15T11:22:18.962262+00:00",
+  "last_attempt": "2026-12-15T11:27:19.877987+00:00",
   "sources": {
     "ATP": {
       "state": "checked secondary source",
-      "matched": 55,
+      "matched": 54,
       "unmatched": [],
-      "last_success": "2026-12-15T11:22:18.962262+00:00"
+      "last_success": "2026-12-15T11:27:19.877987+00:00"
     },
     "WTA": {
       "state": "checked secondary source",
-      "matched": 49,
+      "matched": 48,
       "unmatched": [],
-      "last_success": "2026-12-15T11:22:18.962262+00:00"
+      "last_success": "2026-12-15T11:27:19.877987+00:00"
     },
     "Challenger 175": {
       "state": "secondary calendar checked; partial coverage",
-      "last_success": "2026-12-15T11:22:18.962262+00:00",
+      "last_success": "2026-12-15T11:27:19.877987+00:00",
       "matched": 0,
       "category_counts": {
         "ATP Challenger 125": 5,
@@ -26,11 +26,78 @@
       "detail": "22 dated 2027 Challenger rows inspected; 0 explicitly classified 175. Missing events are not deleted.",
       "watchlist": "Bordeaux: 10–16 May 2027 announced; 2027 category pending verification. https://tournoi-primrosebordeaux.com/"
     },
+    "Official stage discovery": {
+      "state": "official pages checked; strict extraction",
+      "matched": 0,
+      "detail": "7 unique pages attempted; 7 accessible. New or changed stage records: 0.",
+      "checks": [
+        {
+          "tour": "Joint",
+          "name": "Australian Open",
+          "url": "https://ausopen.com/articles/news/australian-open-2027-dates-announced",
+          "state": "confirmed snapshot retained"
+        },
+        {
+          "tour": "ATP",
+          "name": "Indian Wells",
+          "url": "https://bnpparibasopen.com/schedule/competition",
+          "state": "confirmed snapshot retained"
+        },
+        {
+          "tour": "WTA",
+          "name": "Indian Wells",
+          "url": "https://bnpparibasopen.com/schedule/competition",
+          "state": "confirmed snapshot retained"
+        },
+        {
+          "tour": "ATP",
+          "name": "Auckland",
+          "url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
+          "state": "confirmed snapshot retained"
+        },
+        {
+          "tour": "WTA",
+          "name": "Auckland",
+          "url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
+          "state": "confirmed snapshot retained"
+        },
+        {
+          "tour": "Joint",
+          "name": "Wimbledon",
+          "url": "https://www.wimbledon.com/en_GB/atoz/dates.html",
+          "state": "confirmed snapshot retained"
+        },
+        {
+          "tour": "Joint",
+          "name": "US Open",
+          "url": "https://www.usopen.org/en_US/news/articles/2026-12-10/2027_us_open_tournament_dates_main_draw_fan_week_and_more.html",
+          "state": "confirmed snapshot retained"
+        },
+        {
+          "tour": "Joint",
+          "name": "Roland Garros",
+          "url": "https://www.rolandgarros.com/en-us/",
+          "state": "review: main draw not confirmed"
+        },
+        {
+          "tour": "ATP",
+          "name": "Miami",
+          "url": "https://www.miamiopen.com/tournament/schedule/",
+          "state": "review: main draw not confirmed"
+        },
+        {
+          "tour": "WTA",
+          "name": "Miami",
+          "url": "https://www.miamiopen.com/tournament/schedule/",
+          "state": "review: main draw not confirmed"
+        }
+      ]
+    },
     "Verified stages": {
       "state": "curated official schedules applied",
       "matched": 4,
       "main_draw_count": 7,
-      "detail": "Matched counts qualifying records; official stage dates curated manually."
+      "detail": "Matched counts qualifying records; curated dates plus strict official-page discovery."
     }
   },
   "history": [
