@@ -80,7 +80,13 @@ def main():
   except Exception as e:report[f'Challenger 175 {year}']={'state':'pending; retained snapshot','detail':str(e)[:200]}
   part,c,r=refresh(part,fetch,year=year);changes.extend(c);report[f'Official stages {year}']=r
   df=pd.concat([rest,part],ignore_index=True)
- if changes:df.to_csv(path,index=False);history.append({'at':now,'changes':changes})
+ if changes:df.to_csv(path,index=False)
+ try:
+  from snooker import refresh as refresh_snooker
+  c,report['WST']=refresh_snooker(ROOT/'snooker.csv',fetch);changes.extend(c)
+  report['WST']['last_success']=now
+ except Exception as e:report['WST']={'state':'pending; retained snapshot','detail':str(e)[:300]}
+ if changes:history.append({'at':now,'changes':changes})
  (ROOT/'update_status.json').write_text(json.dumps({'last_attempt':now,'sources':report,'history':history[-100:]},indent=2,ensure_ascii=False)+'\n')
  print(json.dumps(report,indent=2))
 if __name__=='__main__':main()

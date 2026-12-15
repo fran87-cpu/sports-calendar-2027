@@ -10,7 +10,7 @@ st.set_page_config(page_title='Sports Calendar',layout='wide')
 ROOT=Path(__file__).parent
 cols='sport tour category name start end surface phase status source reference'.split()
 extra={'ATP':['ATP Challenger 175']}
-colors={'Grand Slam':'#b45309','ATP 1000':'#2563eb','ATP 500':'#0284c7','ATP 250':'#0f766e','WTA 1000':'#9333ea','WTA 500':'#be185d','WTA 250':'#a21caf','Team event':'#4d7c0f','ATP Finals':'#b91c1c','WTA Finals':'#b91c1c'}
+colors={'WST event':'#15803d','Grand Slam':'#b45309','ATP 1000':'#2563eb','ATP 500':'#0284c7','ATP 250':'#0f766e','WTA 1000':'#9333ea','WTA 500':'#be185d','WTA 250':'#a21caf','Team event':'#4d7c0f','ATP Finals':'#b91c1c','WTA Finals':'#b91c1c'}
 def load(file):
  df=pd.read_csv(file,dtype=str).fillna('')
  if not set(cols)<=set(df):raise ValueError('Missing required CSV columns: '+', '.join(set(cols)-set(df)))
@@ -18,16 +18,17 @@ def load(file):
  if (df.end<df.start).any():raise ValueError('End date precedes start date')
  return df[cols]
 df=load(ROOT/'tennis_2027.csv')
+if (ROOT/'snooker.csv').exists():df=pd.concat([df,load(ROOT/'snooker.csv')],ignore_index=True)
 with st.sidebar:
  st.header('Filters')
  upload=st.file_uploader('Add tournament CSV',type='csv')
  if upload:
   try:df=pd.concat([df,load(upload)],ignore_index=True).drop_duplicates(['sport','tour','category','name','start','phase'],keep='last')
   except Exception as e:st.error(str(e))
- allowed={'ATP 1000','ATP 500','ATP 250','ATP Finals','ATP Challenger 175','WTA 1000','WTA 500','WTA 250','WTA Finals','Grand Slam','Team event'}
+ allowed={'ATP 1000','ATP 500','ATP 250','ATP Finals','ATP Challenger 175','WTA 1000','WTA 500','WTA 250','WTA Finals','Grand Slam','Team event','WST event'}
  df=df[df.category.isin(allowed)].copy()
- sports=st.multiselect('Sport',sorted(df.sport.unique()),default=['Tennis'])
- tours=st.multiselect('Tour',sorted(set(df.tour)|set(extra)),default=['ATP','WTA','Joint'])
+ sports=st.multiselect('Sport',sorted(df.sport.unique()),default=sorted(df.sport.unique()))
+ tours=st.multiselect('Tour',sorted(set(df.tour)|set(extra)),default=sorted(df.tour.unique()))
  cats=sorted(set(df.category)|{c for cs in extra.values() for c in cs})
  selected=st.multiselect('Category (empty = all)',cats)
  search=st.text_input('Tournament search')
@@ -39,14 +40,14 @@ with st.sidebar:
  default=date.today().year if date.today().year in set(df.start.dt.year) else min(set(df.start.dt.year),default=date.today().year)
  year=st.selectbox('Year',years,index=years.index(default))
  day=st.date_input('Go to date',date.today() if year==date.today().year else date(year,1,1),min_value=date(year,1,1),max_value=date(year,12,31),key=f'date-{year}')
-st.title(f'{year} Sports Calendar · V1.8')
-df=df[df.start.dt.year.eq(year)].copy() 
+st.title(f'{year} Sports Calendar · V2.0')
+df=df[(df.start.dt.year<=year)&(df.end.dt.year>=year)].copy() 
 filtered=df[df.sport.isin(sports)&df.tour.isin(tours)].copy()
 filtered=filtered[filtered.phase.isin(stages)]
 if not teams:filtered=filtered[filtered.category.ne('Team event')]
 if selected:filtered=filtered[filtered.category.isin(selected)]
 if search:filtered=filtered[filtered.name.str.contains(search,case=False,regex=False)]
-filtered=filtered[(filtered.phase.ne('Qualifying'))|filtered.status.eq('Confirmed stage')]
+filtered=filtered[(filtered.phase.ne('Qualifying'))|filtered.status.eq('Confirmed stage')|((filtered.tour=='WST')&filtered.status.eq('Published window'))]
 if published:filtered=filtered[filtered.status.isin(['Published window','Confirmed stage'])]
 st.caption(f'{len(filtered)} matching tournament records · dates inclusive')
 st.info('Estimated dates are marked *. Challenger 175 coverage remains partial; empty days do not prove no events are scheduled.')
