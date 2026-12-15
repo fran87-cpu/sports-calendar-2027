@@ -11,9 +11,9 @@ STAGES=[('Joint','Australian Open','2027-01-17','2027-01-31',None,None,AO),
  ('WTA','Auckland','2027-01-04','2027-01-10','2027-01-02','2027-01-03',ASB),
  ('Joint','Wimbledon','2027-06-28','2027-07-11',None,None,'https://www.wimbledon.com/en_GB/atoz/dates.html'),
  ('Joint','US Open','2027-08-29','2027-09-12',None,None,'https://www.usopen.org/en_US/news/articles/2026-12-10/2027_us_open_tournament_dates_main_draw_fan_week_and_more.html')]
-def apply_verified(df):
+def apply_verified(df, stages=STAGES):
  changes=[]
- for tour,name,a,b,q1,q2,url in STAGES:
+ for tour,name,a,b,q1,q2,url in stages:
   mask=df.tour.eq(tour)&df.name.eq(name)&df.phase.isin(['Tournament window','Main draw'])
   if mask.sum()!=1:continue
   idx=df.index[mask][0]; base=df.loc[idx].to_dict()

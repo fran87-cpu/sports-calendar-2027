@@ -58,8 +58,11 @@ def main():
  from verified import apply_verified
  df, verified_changes = apply_verified(df)
  changes.extend(verified_changes)
+ from official_stages import refresh
+ df, official_changes, report['Official stage discovery'] = refresh(df,fetch)
+ changes.extend(official_changes)
  report['Challenger 175']['watchlist']='Bordeaux: 10–16 May 2027 announced; 2027 category pending verification. https://tournoi-primrosebordeaux.com/'
- report['Verified stages']={'state':'curated official schedules applied','matched':int(df.phase.eq('Qualifying').sum()),'main_draw_count':int((df.phase.eq('Main draw')&df.status.eq('Confirmed stage')).sum()),'detail':'Matched counts qualifying records; official stage dates curated manually.'}
+ report['Verified stages']={'state':'curated official schedules applied','matched':int(df.phase.eq('Qualifying').sum()),'main_draw_count':int((df.phase.eq('Main draw')&df.status.eq('Confirmed stage')).sum()),'detail':'Matched counts qualifying records; curated dates plus strict official-page discovery.'}
  if changes:df.to_csv(path,index=False);history.append({'at':now,'changes':changes})
  (ROOT/'update_status.json').write_text(json.dumps({'last_attempt':now,'sources':report,'history':history[-100:]},indent=2,ensure_ascii=False)+'\n')
  print(json.dumps(report,indent=2))

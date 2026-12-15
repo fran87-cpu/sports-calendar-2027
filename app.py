@@ -6,7 +6,7 @@ import pandas as pd
 import streamlit as st
 from streamlit_calendar import calendar
 st.set_page_config(page_title='2027 Sports Calendar',layout='wide')
-st.title('2027 Sports Calendar · V1.4')
+st.title('2027 Sports Calendar · V1.5')
 ROOT=Path(__file__).parent
 cols='sport tour category name start end surface phase status source reference'.split()
 extra={'ATP':['ATP Challenger 175']}
@@ -60,6 +60,7 @@ with st.expander('Calendar change log / review queue'):
  for item in reversed(status.get('history',[])):st.write(item['at'],item['changes'])
  for name,info in status.get('sources',{}).items():
   if info.get('unmatched'):st.write(name+' — review:',info['unmatched'])
+  if info.get('checks'):st.dataframe(pd.DataFrame(info['checks']),hide_index=True)
 
 def label(r):
  return f'{r.name} ({r.category}) · '+{'Qualifying':'Q','Main draw':'MD'}.get(r.phase,'Window')
