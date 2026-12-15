@@ -6,7 +6,7 @@ import pandas as pd
 import streamlit as st
 from streamlit_calendar import calendar
 st.set_page_config(page_title='2027 Sports Calendar',layout='wide')
-st.title('2027 Sports Calendar · V1.1')
+st.title('2027 Sports Calendar · V1.2')
 ROOT=Path(__file__).parent
 cols='sport tour category name start end surface phase status source reference'.split()
 extra={'ATP':['ATP Challenger 175']}
@@ -32,10 +32,12 @@ with st.sidebar:
  selected=st.multiselect('Category (empty = all)',cats)
  search=st.text_input('Tournament search')
  published=st.checkbox('Published windows only')
+ stages=st.multiselect('Tournament stage',['Qualifying','Main draw','Tournament window'],default=['Qualifying','Main draw','Tournament window'])
  teams=st.checkbox('Include team events',value=False)
  view=st.radio('View',['Monthly','Weekly','Daily','Yearly','List'])
  day=st.date_input('Go to date',date(2027,1,1),min_value=date(2027,1,1),max_value=date(2027,12,31))
 filtered=df[df.sport.isin(sports)&df.tour.isin(tours)].copy()
+filtered=filtered[filtered.phase.isin(stages)]
 if not teams:filtered=filtered[filtered.category.ne('Team event')]
 if selected:filtered=filtered[filtered.category.isin(selected)]
 if search:filtered=filtered[filtered.name.str.contains(search,case=False,regex=False)]
@@ -49,20 +51,26 @@ with st.sidebar.expander('Data status',expanded=True):
   st.write(name+': '+info['state'])
   if info.get('last_success'):st.caption('Last successful check: '+info['last_success'])
   if info.get('detail'):st.caption(info['detail'])
+  if 'matched' in info:st.caption(f"Matched: {info['matched']}")
 with st.expander('Calendar change log / review queue'):
  for item in reversed(status.get('history',[])):st.write(item['at'],item['changes'])
  for name,info in status.get('sources',{}).items():
   if info.get('unmatched'):st.write(name+' — review:',info['unmatched'])
 
+def label(r):
+ return f'{r.name} ({r.category}) · '+{'Qualifying':'Q','Main draw':'MD'}.get(r.phase,'Window')
+def event_color(r):
+ return '#64748b' if r.phase=='Qualifying' else colors.get(r.category,'#475569')
+st.caption('Q = qualifying (grey) · MD = main draw (category colour) · Window = stage dates not verified')
 def active(a,b):return filtered[(filtered.start<=pd.Timestamp(b))&(filtered.end>=pd.Timestamp(a))].sort_values(['start','category','name'])
 def daily(a,b):
  for i in range((b-a).days+1):
   dt=a+timedelta(days=i); st.markdown('**'+dt.strftime('%A, %d %B')+'**')
   subset=active(dt,dt)
   if subset.empty:st.caption('No matching records')
-  for r in subset.itertuples():st.markdown(f':{ "blue" if r.tour=="ATP" else "violet" if r.tour=="WTA" else "orange" }[{r.name} ({r.category})]'+(' · estimated/provisional' if r.status!='Published window' else ''))
+  for r in subset.itertuples():st.markdown(f':{ "blue" if r.tour=="ATP" else "violet" if r.tour=="WTA" else "orange" }[{label(r)}]'+(' · estimated/provisional' if r.status!='Published window' else ''))
 if view in ['Monthly','Weekly']:
- events=[dict(title=f'{r.name} ({r.category})'+(' *' if r.status!='Published window' else ''),start=r.start.date().isoformat(),end=(r.end+pd.Timedelta(days=1)).date().isoformat(),allDay=True,backgroundColor=colors.get(r.category,'#64748b'),borderColor=colors.get(r.category,'#64748b'),extendedProps={'status':r.status,'source':r.source,'phase':r.phase}) for r in filtered.itertuples()]
+ events=[dict(title=label(r)+(' *' if r.status!='Published window' else ''),start=r.start.date().isoformat(),end=(r.end+pd.Timedelta(days=1)).date().isoformat(),allDay=True,backgroundColor=event_color(r),borderColor=event_color(r),extendedProps={'status':r.status,'source':r.source,'phase':r.phase}) for r in filtered.itertuples()]
  result=calendar(events=events,options={'initialView':'dayGridMonth' if view=='Monthly' else 'dayGridWeek','initialDate':day.isoformat(),'firstDay':1,'height':'auto','headerToolbar':{'left':'prev,next today','center':'title','right':'dayGridMonth,dayGridWeek'},'dayMaxEvents':False},key=f'{view}-{day}')
  if result.get('eventClick'):
   e=result['eventClick']['event'];st.write(e.get('title'));st.write(e.get('extendedProps',{}))
@@ -72,10 +80,10 @@ elif view=='Daily':daily(day,day)
 elif view=='Yearly':
  for m in range(1,13):
   a=date(2027,m,1);b=date(2027,m,cal.monthrange(2027,m)[1]);sub=active(a,b)
-  with st.expander(f'{a:%B} — {len(sub)} events'):st.dataframe(sub[['name','category','start','end','status']],hide_index=True)
+  with st.expander(f'{a:%B} — {len(sub)} events'):st.dataframe(sub[['name','category','start','end','phase','status']],hide_index=True)
 else:st.dataframe(filtered,hide_index=True)
 st.download_button('Download filtered CSV',filtered.to_csv(index=False,date_format='%Y-%m-%d'),'sports_calendar_2027.csv','text/csv')
 with st.expander('Coverage and official sources'):
  st.write(df.groupby(['tour','category']).size().rename('Records'))
- st.markdown('Daily GitHub refresh uses a secondary main-tour calendar and attempts the official Challenger calendar. [ATP Challenger](https://www.atptour.com/en/atp-challenger-tour) · [WTA](https://www.wtatennis.com/tournaments) · [ITF](https://www.itftennis.com/en/tournament-calendar/) · [UTR](https://www.utrsports.net/) · [Billie Jean King Cup](https://www.billiejeankingcup.com/)')
+ st.markdown('Daily GitHub refresh uses a secondary main-tour calendar and checks a secondary Challenger calendar. [ATP Challenger](https://www.atptour.com/en/atp-challenger-tour) · [WTA](https://www.wtatennis.com/tournaments) · [ITF](https://www.itftennis.com/en/tournament-calendar/) · [UTR](https://www.utrsports.net/) · [Billie Jean King Cup](https://www.billiejeankingcup.com/)')
  st.download_button('Blank import template',','.join(cols)+'\n','import_template.csv','text/csv')
