@@ -1,5 +1,5 @@
 {
-  "last_attempt": "2026-12-15T10:48:00.145623+00:00",
+  "last_attempt": "2026-12-15T11:05:26.883368+00:00",
   "sources": {
     "ATP": {
       "state": "checked secondary source",
@@ -7,17 +7,19 @@
       "unmatched": [
         "ATP Finals Turin"
       ],
-      "last_success": "2026-12-15T10:48:00.145623+00:00"
+      "last_success": "2026-12-15T11:05:26.883368+00:00"
     },
     "WTA": {
       "state": "checked secondary source",
       "matched": 50,
       "unmatched": [],
-      "last_success": "2026-12-15T10:48:00.145623+00:00"
+      "last_success": "2026-12-15T11:05:26.883368+00:00"
     },
     "Challenger 175": {
-      "state": "unverified; retained snapshot",
-      "detail": "403 Client Error: Forbidden for url: https://www.atptour.com/en/atp-challenger-tour/calendar?year=2027"
+      "state": "secondary calendar checked; partial coverage",
+      "last_success": "2026-12-15T11:05:26.883368+00:00",
+      "matched": 0,
+      "detail": "22 dated 2027 Challenger rows inspected; 0 explicitly classified 175. Missing events are not deleted."
     }
   },
   "history": []
