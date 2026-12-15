@@ -1,27 +1,24 @@
 {
-  "last_attempt": "2026-12-15T11:45:25.351307+00:00",
+  "last_attempt": "2026-12-15T12:50:35.962979+00:00",
   "sources": {
     "ATP": {
       "state": "checked secondary source",
       "matched": 54,
       "unmatched": [],
-      "last_success": "2026-12-15T11:45:25.351307+00:00"
+      "last_success": "2026-12-15T12:50:35.962979+00:00"
     },
     "WTA": {
       "state": "checked secondary source",
       "matched": 48,
       "unmatched": [],
-      "last_success": "2026-12-15T11:45:25.351307+00:00"
+      "last_success": "2026-12-15T12:50:35.962979+00:00"
     },
     "Challenger 175": {
       "state": "secondary calendar checked; partial coverage",
-      "last_success": "2026-12-15T11:45:25.351307+00:00",
+      "last_success": "2026-12-15T12:50:35.962979+00:00",
       "matched": 0,
       "category_counts": {
-        "ATP Challenger 125": 5,
-        "ATP Challenger 100": 1,
-        "ATP Challenger 75": 10,
-        "ATP Challenger 50": 6
+        "ATP Challenger 50": 4
       },
       "detail": "22 dated 2027 Challenger rows inspected; 0 explicitly classified 175. Missing events are not deleted.",
       "watchlist": "Bordeaux: 10–16 May 2027 announced; 2027 category pending verification. https://tournoi-primrosebordeaux.com/"
@@ -29,7 +26,7 @@
     "Official stage discovery": {
       "state": "official pages checked; targeted fallback and diagnostics",
       "matched": 0,
-      "detail": "18 unique pages attempted; 18 accessible. New or changed stage records: 0.",
+      "detail": "44 unique pages attempted; 40 accessible. New or changed stage records: 0.",
       "checks": [
         {
           "tour": "Joint",
@@ -298,7 +295,7 @@
           "name": "Madrid",
           "url": "https://mutuamadridopen.com/",
           "diagnostics": {
-            "html_bytes": 498783,
+            "html_bytes": 426045,
             "title": "Inicio - Mutua Madrid Open",
             "visible_years": [
               "2023",
@@ -325,7 +322,7 @@
           "name": "Madrid",
           "url": "https://mutuamadridopen.com/",
           "diagnostics": {
-            "html_bytes": 498783,
+            "html_bytes": 426045,
             "title": "Inicio - Mutua Madrid Open",
             "visible_years": [
               "2023",
@@ -500,7 +497,7 @@
           "name": "Paris",
           "url": "https://www.rolexparismasters.com/",
           "diagnostics": {
-            "html_bytes": 205216,
+            "html_bytes": 204985,
             "title": "Accueil | Rolex Paris Masters",
             "visible_years": [
               "2026"
@@ -590,6 +587,706 @@
             "Qualifying": "no explicit dates"
           },
           "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Brisbane",
+          "url": "https://www.brisbaneinternational.com.au/",
+          "state": "unavailable",
+          "detail": "403 Client Error: Forbidden for url: https://www.tennis.com.au/brisbane-international"
+        },
+        {
+          "tour": "WTA",
+          "name": "Brisbane",
+          "url": "https://www.brisbaneinternational.com.au/",
+          "state": "unavailable",
+          "detail": "403 Client Error: Forbidden for url: https://www.tennis.com.au/brisbane-international"
+        },
+        {
+          "tour": "ATP",
+          "name": "Adelaide",
+          "url": "https://adelaideinternational.com.au/",
+          "state": "unavailable",
+          "detail": "403 Client Error: Forbidden for url: https://www.tennis.com.au/adelaide-international"
+        },
+        {
+          "tour": "WTA",
+          "name": "Adelaide",
+          "url": "https://adelaideinternational.com.au/",
+          "state": "unavailable",
+          "detail": "403 Client Error: Forbidden for url: https://www.tennis.com.au/adelaide-international"
+        },
+        {
+          "tour": "ATP",
+          "name": "Hong Kong",
+          "url": "https://www.hktennisopen.hk/",
+          "diagnostics": {
+            "html_bytes": 101309,
+            "title": "Home - Prudential Hong Kong Tennis Open 2026",
+            "visible_years": [
+              "2020",
+              "2023",
+              "2024",
+              "2025",
+              "2026"
+            ],
+            "relevant_snippets": [
+              "DRAWS & SCORES Qualifying Draw Main Draw Singles Main Draw Doubles Live Scores Match Results",
+              "Qualifying Draw",
+              "Main Draw Singles",
+              "Main Draw Doubles"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "WTA",
+          "name": "Hong Kong",
+          "url": "https://www.hktennisopen.hk/",
+          "diagnostics": {
+            "html_bytes": 101309,
+            "title": "Home - Prudential Hong Kong Tennis Open 2026",
+            "visible_years": [
+              "2020",
+              "2023",
+              "2024",
+              "2025",
+              "2026"
+            ],
+            "relevant_snippets": [
+              "DRAWS & SCORES Qualifying Draw Main Draw Singles Main Draw Doubles Live Scores Match Results",
+              "Qualifying Draw",
+              "Main Draw Singles",
+              "Main Draw Doubles"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Rotterdam",
+          "url": "https://www.abnamro-open.nl/",
+          "diagnostics": {
+            "html_bytes": 158106,
+            "title": "ABN AMRO Open -  ATP 500 Tennis in Ahoy",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "6-14 FEB' 2027 ROTTERDAM AHOYKOOP TICKETS HOSPITALITY",
+              "6-14 FEB' 2027 ROTTERDAM AHOY",
+              "Daag jezelf uit, verbeter je highscore en verover een plek op het leaderboard. Wie weet win jij tickets voor het ABN AMRO Open 2027!",
+              "TALLON GRIEKSPOOR OOK IN 2027 NAAR ABN AMRO OPEN 10 November 2026 - 54e editieTallon Griekspoor neemt van 6 tot en met 14 februari 2027 deel aan het ABN AMRO Open in Rotterdam Ahoy. De Nederlandse tennisser, die onlangs zijn vie...Lees meer",
+              "SPELERSVELD 2027"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Dallas",
+          "url": "https://www.dallasopen.com/",
+          "diagnostics": {
+            "html_bytes": 114465,
+            "title": "Home | Nexo Dallas Open | Tennis",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "Join the fun and follow along with all the theme nights and special events at the 2027 Nexo Dallas Open",
+              "Enjoy the 2027 Dallas Open from the best seats in the house with the most exclusive and elevated amenities. Get your premium seats today!",
+              "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Rio de Janeiro",
+          "url": "https://rioopen.com/",
+          "diagnostics": {
+            "html_bytes": 118956,
+            "title": "Home | Rio Open | Tennis",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "A 100 dias do Rio Open 2027, torneio tem ingressos esgotados e prepara maior edição de sua história",
+              "Rio Open confirma Musetti para a edição 2027",
+              "Rio Open confirma João Fonseca em 2027",
+              "Rio Open apresenta coleção oficial 2027 com mais de 70 novidades",
+              "Destaques do Rio Open 2027"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Acapulco",
+          "url": "https://abiertomexicanodetenis.com/",
+          "diagnostics": {
+            "html_bytes": 275101,
+            "title": "¡Disfruta de grandes partidos de tenis en AMT 2027! - Abierto Mexicano de Tenis",
+            "visible_years": [
+              "2025",
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "TRES TOP 10 CONFIRMADOS PARA EL ABIERTO MEXICANO TELCEL PRESENTADO POR HSBC 2027"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Dubai",
+          "url": "https://dubaidutyfreetennischampionships.com/",
+          "diagnostics": {
+            "html_bytes": 236158,
+            "title": "Dubai Duty Free Tennis Championships footer-logos-ddf footer-logos-rolex",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "Tickets for 2027 coming soon"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Barcelona",
+          "url": "https://www.barcelonaopenbancsabadell.com/",
+          "diagnostics": {
+            "html_bytes": 87900,
+            "title": "Barcelona Open Banc Sabadell",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "Barcelona Open Banc Sabadell | 10 - 18 abril 2027",
+              "Carlos Alcaraz confirma la seva participació al Barcelona Open Banc Sabadell 2027",
+              "Ja estan a la venda les entrades del Barcelona Open Banc Sabadell 2027",
+              "L’edició 74 d’aquest torneig ATP 500 històric es disputarà de l’10 al 18 d’abril de 2027",
+              "Aquest serà el calendari del Godó Sub-14 by Esportcat el 2027",
+              "Reserva les dates del Barcelona Open Banc Sabadell 2027"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Munich",
+          "url": "https://www.bmwopen.de/",
+          "diagnostics": {
+            "html_bytes": 223270,
+            "title": "BMW Open – München | ATP 500",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "10. bis 18. April 2027"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Halle",
+          "url": "https://www.terrawortmann-open.de/",
+          "diagnostics": {
+            "html_bytes": 31928,
+            "title": "TERRA WORTMANN OPEN",
+            "visible_years": [
+              "2026",
+              "2027",
+              "2030"
+            ],
+            "relevant_snippets": [
+              "TERRA WORTMANN OPEN 2027: Taylor Fritz und Flavio Cobolli schlagen in Halle auf"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "London Queens",
+          "url": "https://www.lta.org.uk/",
+          "diagnostics": {
+            "html_bytes": 188042,
+            "title": "The Official Home of Tennis For Britain | LTA",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "LTA unveils 2027 Performance Competitions Calendar",
+              "The LTA has revealed the first half of the 2027 Performance Competitions Calendar."
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "WTA",
+          "name": "London Queens",
+          "url": "https://www.lta.org.uk/",
+          "diagnostics": {
+            "html_bytes": 188042,
+            "title": "The Official Home of Tennis For Britain | LTA",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "LTA unveils 2027 Performance Competitions Calendar",
+              "The LTA has revealed the first half of the 2027 Performance Competitions Calendar."
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Eastbourne",
+          "url": "https://www.lta.org.uk/",
+          "diagnostics": {
+            "html_bytes": 188042,
+            "title": "The Official Home of Tennis For Britain | LTA",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "LTA unveils 2027 Performance Competitions Calendar",
+              "The LTA has revealed the first half of the 2027 Performance Competitions Calendar."
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "WTA",
+          "name": "Eastbourne",
+          "url": "https://www.lta.org.uk/",
+          "diagnostics": {
+            "html_bytes": 188042,
+            "title": "The Official Home of Tennis For Britain | LTA",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "LTA unveils 2027 Performance Competitions Calendar",
+              "The LTA has revealed the first half of the 2027 Performance Competitions Calendar."
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Washington",
+          "url": "https://www.mubadalacitidcopen.com/",
+          "diagnostics": {
+            "html_bytes": 162971,
+            "title": "Home | Mubadala DC Open | Tennis",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "July 24 - August 1 2027",
+              "Svitolina, Jovic, Eala to begin 2027 seasons in Auckland",
+              "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "WTA",
+          "name": "Washington",
+          "url": "https://www.mubadalacitidcopen.com/",
+          "diagnostics": {
+            "html_bytes": 162971,
+            "title": "Home | Mubadala DC Open | Tennis",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "July 24 - August 1 2027",
+              "Svitolina, Jovic, Eala to begin 2027 seasons in Auckland",
+              "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Basel",
+          "url": "https://www.swissindoorsbasel.ch/",
+          "diagnostics": {
+            "html_bytes": 310810,
+            "title": "Startseite - Swiss Indoors Basel · Swiss Indoors Basel",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "Exklusiver Weihnachts-Ticketvorverkauf bis 3. Januar 2027",
+              "Vom 23. bis 31. Oktober 2027 präsentieren die Swiss Indoors Basel im Rahmen der ATP Tour 500 einmal mehr die Tennis-Weltklasse. Im Endspurt auf die ATP Tour Finals in Turin treffen beim Schweizerischen Tennishöhepunkt und bei einem der bede"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Vienna",
+          "url": "https://www.erstebank-open.com/",
+          "diagnostics": {
+            "html_bytes": 122461,
+            "title": "Home | Erste Bank Open | Tennis",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "Tickets für 2027 sind da!",
+              "Neun Tage Weltklassetennis und du mittendrin, wenn die Wiener Stadthalle bebt! Sichere dir ab sofort deine Tickets für die Erste Bank Open vom 23. bis 31. Oktober 2027 – und freu dich auf große Tennisemotionen live in Wien.",
+              "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "WTA",
+          "name": "Charleston",
+          "url": "https://www.creditonecharlestonopen.com/",
+          "diagnostics": {
+            "html_bytes": 101998,
+            "title": "Credit One Charleston Open",
+            "visible_years": [
+              "2024",
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "March 27 - April 4, 2027",
+              "Charleston Local Emma Navarro Returns to Hometown Tournament at the 2027 Credit One Charleston Open",
+              "Three-time WTA champion and US Open quarterfinalist joins 2027 field.",
+              "The back-to-back Charleston Open champion will go for a three-peat in 2027 on Daniel Island."
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "WTA",
+          "name": "Stuttgart",
+          "url": "https://www.porsche-tennis.com/",
+          "diagnostics": {
+            "html_bytes": 37713,
+            "title": "Home - Porsche Tennis Grand Prix - Dr. Ing. h.c. F. Porsche AG",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": []
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "WTA",
+          "name": "Berlin",
+          "url": "https://www.berlintennisopen.com/",
+          "diagnostics": {
+            "html_bytes": 77160,
+            "title": "VANDA Pharmaceuticals BERLIN TENNIS OPEN 2027 – WTA 500",
+            "visible_years": [
+              "2027"
+            ],
+            "relevant_snippets": [
+              "VANDA Pharmaceuticals BERLIN TENNIS OPEN 2027"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "WTA",
+          "name": "Bad Homburg",
+          "url": "https://badhomburg-open.de/",
+          "diagnostics": {
+            "html_bytes": 75873,
+            "title": "Bad Homburg Open powered by Solarwatt – WTA‑Rasenturnier",
+            "visible_years": [
+              "2023"
+            ],
+            "relevant_snippets": []
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "WTA",
+          "name": "Hobart",
+          "url": "https://www.hobartinternational.com.au/",
+          "state": "unavailable",
+          "detail": "403 Client Error: Forbidden for url: https://www.hobartinternational.com.au/"
+        },
+        {
+          "tour": "WTA",
+          "name": "Austin",
+          "url": "https://atxopen.com/",
+          "diagnostics": {
+            "html_bytes": 117501,
+            "title": "ATX Open",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "2027 ATX Open Tickets on Sale Now!",
+              "Feb 20 - 28, 2027 Austin, TX",
+              "ATX Open Returns to Westwood Country Club February 20-28, 2027",
+              "The Champion Returns: Peyton Stearns Is Back for the 2027 ATX Open"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Houston",
+          "url": "https://mensclaycourt.com/",
+          "diagnostics": {
+            "html_bytes": 212749,
+            "title": "U.S. Men's Clay Court Championship",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "March 27 - April 4, 2027",
+              "Tiafoe First to Commit for 2027"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Geneva",
+          "url": "https://gonetgenevaopen.com/",
+          "state": "unavailable",
+          "detail": "HTTPSConnectionPool(host='gonetgenevaopen.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_V"
+        },
+        {
+          "tour": "ATP",
+          "name": "Mallorca",
+          "url": "https://www.mallorca-championships.com/",
+          "diagnostics": {
+            "html_bytes": 64045,
+            "title": "Home | Mallorca | Tennis",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "20 de junio - 26 de junio 2027",
+              "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Gstaad",
+          "url": "https://swissopengstaad.ch/",
+          "diagnostics": {
+            "html_bytes": 162122,
+            "title": "Home - Swiss Open Gstaad",
+            "visible_years": [
+              "2027"
+            ],
+            "relevant_snippets": []
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Winston-Salem",
+          "url": "https://www.winstonsalemopen.com/",
+          "diagnostics": {
+            "html_bytes": 119602,
+            "title": "Home | Winston-Salem Open | Tennis",
+            "visible_years": [
+              "2026",
+              "2029"
+            ],
+            "relevant_snippets": [
+              "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
+        },
+        {
+          "tour": "ATP",
+          "name": "Stockholm",
+          "url": "https://stockholmopen.se/",
+          "diagnostics": {
+            "html_bytes": 91550,
+            "title": "Home | Stockholm Open | Tennis",
+            "visible_years": [
+              "2021",
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "Presentkort och förtur till 2027",
+              "Köp ett presentkort och få förtur till biljettsläppet 2027"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
         }
       ]
     },
@@ -598,6 +1295,26 @@
       "matched": 4,
       "main_draw_count": 7,
       "detail": "Matched counts qualifying records; curated dates plus strict official-page discovery."
+    },
+    "ATP 2026": {
+      "state": "pending or unsupported; retained snapshot",
+      "detail": "403 Client Error: Forbidden for url: https://www.atptour.com/en/tournaments?year=2026",
+      "url": "https://www.atptour.com/en/tournaments?year=2026"
+    },
+    "WTA 2026": {
+      "state": "pending or unsupported; retained snapshot",
+      "detail": "404 Client Error: Not Found for url: https://www.wtatennis.com/tournaments/2026",
+      "url": "https://www.wtatennis.com/tournaments/2026"
+    },
+    "Challenger 175 2026": {
+      "state": "secondary calendar checked",
+      "matched": 0
+    },
+    "Official stages 2026": {
+      "state": "official pages checked; targeted fallback and diagnostics",
+      "matched": 0,
+      "detail": "0 unique pages attempted; 0 accessible. New or changed stage records: 0.",
+      "checks": []
     }
   },
   "history": [
