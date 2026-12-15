@@ -1,0 +1,4 @@
+# 2027 Sports Calendar
+Upload app.py, requirements.txt and tennis_2027.csv to the root of a GitHub repository. Deploy app.py at https://share.streamlit.io/ using Python 3.11 or 3.12. No secrets needed.
+
+The initial dataset contains main-tour starts from published schedules and secondary reporting, with most ends estimated from tournament windows. Asterisks mark estimated/provisional windows. No qualifying dates are inferred. Lower tours and Billie Jean King Cup are not populated; absence is not evidence of no events. Upload a CSV with the same columns to add or replace matching records for the current session; commit changes to the base CSV for persistence. Dates use YYYY-MM-DD and inclusive ends. Tour/category labels must match filters. Weekly daily breakdown follows the sidebar date, not the calendar toolbar. Yearly view is a month-by-month expandable list. No automatic refresh. Syntax checked only; cloud runtime not tested.
