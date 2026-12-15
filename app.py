@@ -6,7 +6,7 @@ import pandas as pd
 import streamlit as st
 from streamlit_calendar import calendar
 st.set_page_config(page_title='2027 Sports Calendar',layout='wide')
-st.title('2027 Sports Calendar · V1.2')
+st.title('2027 Sports Calendar · V1.3')
 ROOT=Path(__file__).parent
 cols='sport tour category name start end surface phase status source reference'.split()
 extra={'ATP':['ATP Challenger 175']}
@@ -31,7 +31,7 @@ with st.sidebar:
  cats=sorted(set(df.category)|{c for cs in extra.values() for c in cs})
  selected=st.multiselect('Category (empty = all)',cats)
  search=st.text_input('Tournament search')
- published=st.checkbox('Published windows only')
+ published=st.checkbox('Published windows and confirmed stages only')
  stages=st.multiselect('Tournament stage',['Qualifying','Main draw','Tournament window'],default=['Qualifying','Main draw','Tournament window'])
  teams=st.checkbox('Include team events',value=False)
  view=st.radio('View',['Monthly','Weekly','Daily','Yearly','List'])
@@ -41,9 +41,10 @@ filtered=filtered[filtered.phase.isin(stages)]
 if not teams:filtered=filtered[filtered.category.ne('Team event')]
 if selected:filtered=filtered[filtered.category.isin(selected)]
 if search:filtered=filtered[filtered.name.str.contains(search,case=False,regex=False)]
-if published:filtered=filtered[filtered.status.eq('Published window')]
+filtered=filtered[(filtered.phase.ne('Qualifying'))|filtered.status.eq('Confirmed stage')]
+if published:filtered=filtered[filtered.status.isin(['Published window','Confirmed stage'])]
 st.caption(f'{len(filtered)} matching tournament records · dates inclusive')
-st.info('Estimated dates are marked *. Challenger 175 coverage is not yet verified; empty days do not prove no events are scheduled.')
+st.info('Estimated dates are marked *. Challenger 175 coverage remains partial; empty days do not prove no events are scheduled.')
 status=json.loads((ROOT/'update_status.json').read_text())
 with st.sidebar.expander('Data status',expanded=True):
  st.caption('Last attempt: '+str(status.get('last_attempt') or 'Not run yet'))
@@ -51,6 +52,8 @@ with st.sidebar.expander('Data status',expanded=True):
   st.write(name+': '+info['state'])
   if info.get('last_success'):st.caption('Last successful check: '+info['last_success'])
   if info.get('detail'):st.caption(info['detail'])
+  if info.get('watchlist'):st.caption(info['watchlist'])
+  if info.get('category_counts'):st.write(info['category_counts'])
   if 'matched' in info:st.caption(f"Matched: {info['matched']}")
 with st.expander('Calendar change log / review queue'):
  for item in reversed(status.get('history',[])):st.write(item['at'],item['changes'])
@@ -68,9 +71,9 @@ def daily(a,b):
   dt=a+timedelta(days=i); st.markdown('**'+dt.strftime('%A, %d %B')+'**')
   subset=active(dt,dt)
   if subset.empty:st.caption('No matching records')
-  for r in subset.itertuples():st.markdown(f':{ "blue" if r.tour=="ATP" else "violet" if r.tour=="WTA" else "orange" }[{label(r)}]'+(' · estimated/provisional' if r.status!='Published window' else ''))
+  for r in subset.itertuples():st.markdown(f':{ "blue" if r.tour=="ATP" else "violet" if r.tour=="WTA" else "orange" }[{label(r)}]'+(' · estimated/provisional' if r.status not in ['Published window','Confirmed stage'] else ''))
 if view in ['Monthly','Weekly']:
- events=[dict(title=label(r)+(' *' if r.status!='Published window' else ''),start=r.start.date().isoformat(),end=(r.end+pd.Timedelta(days=1)).date().isoformat(),allDay=True,backgroundColor=event_color(r),borderColor=event_color(r),extendedProps={'status':r.status,'source':r.source,'phase':r.phase}) for r in filtered.itertuples()]
+ events=[dict(title=label(r)+(' *' if r.status not in ['Published window','Confirmed stage'] else ''),start=r.start.date().isoformat(),end=(r.end+pd.Timedelta(days=1)).date().isoformat(),allDay=True,backgroundColor=event_color(r),borderColor=event_color(r),extendedProps={'status':r.status,'source':r.source,'phase':r.phase}) for r in filtered.itertuples()]
  result=calendar(events=events,options={'initialView':'dayGridMonth' if view=='Monthly' else 'dayGridWeek','initialDate':day.isoformat(),'firstDay':1,'height':'auto','headerToolbar':{'left':'prev,next today','center':'title','right':'dayGridMonth,dayGridWeek'},'dayMaxEvents':False},key=f'{view}-{day}')
  if result.get('eventClick'):
   e=result['eventClick']['event'];st.write(e.get('title'));st.write(e.get('extendedProps',{}))

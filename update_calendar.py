@@ -19,8 +19,8 @@ def main():
   if len(candidates)!=2:raise ValueError('Expected two calendar tables')
   for tour,t in zip(['ATP','WTA'],candidates):
    proposed=[]; unmatched=[]; seen=set()
-   for idx,row in df[df.tour.eq(tour)&df.category.ne('ATP Challenger 175')&df.phase.ne('Qualifying')].iterrows():
-    name=row['name']; alias={'London Queens':'Queens Club','ATP Finals Turin':'ATP Finals','Next Gen ATP Finals (week)':'Next Gen ATP Finals','WTA Finals Charlotte (week)':'WTA Finals','Paris':'Paris Masters'}.get(name,name)
+   for idx,row in df[df.tour.eq(tour)&df.category.ne('ATP Challenger 175')&df.phase.eq('Tournament window')].iterrows():
+    name=row['name']; alias={'London Queens':'Queens Club','ATP Finals Turin':'Nitto ATP Finals Turin','Next Gen ATP Finals (week)':'Next Gen ATP Finals','WTA Finals Charlotte (week)':'WTA Finals','Paris':'Paris Masters'}.get(name,name)
     matches=[]
     for j,r in t.iterrows():
      cat=norm(r['Category']); expected=norm(row['category'].replace(tour+' ','')); cat={'masters1000':'1000'}.get(cat,cat)
@@ -31,7 +31,7 @@ def main():
     if not re.fullmatch(r'[A-Za-z]{3} \d{1,2}',raw):continue
     start=datetime.strptime(raw+' 2027','%b %d %Y').date(); previous=datetime.fromisoformat(row['start']).date()
     if start!=previous:proposed.append((idx,start,previous))
-   if len(seen)<0.8*len(df[df.tour.eq(tour)&df.category.ne('ATP Challenger 175')&df.phase.ne('Qualifying')]):report[tour]={'state':'rejected: insufficient matches','matched':len(seen),'unmatched':unmatched};continue
+   if len(seen)<0.8*len(df[df.tour.eq(tour)&df.category.ne('ATP Challenger 175')&df.phase.eq('Tournament window')]):report[tour]={'state':'rejected: insufficient matches','matched':len(seen),'unmatched':unmatched};continue
    if len(proposed)>5:report[tour]={'state':'review: too many date changes','unmatched':unmatched};continue
    for idx,start,previous in proposed:
     row=df.loc[idx]; duration=datetime.fromisoformat(row['end']).date()-previous
@@ -44,17 +44,22 @@ def main():
   from challenger import read_challengers, FALLBACK
   found, total = read_challengers(fetch(FALLBACK))
   for name,a,b,surface in found:
-   mask=df.category.eq('ATP Challenger 175') & df.name.map(norm).eq(norm(name)) & df.phase.ne('Qualifying')
+   mask=df.category.eq('ATP Challenger 175') & df.name.map(norm).eq(norm(name)) & df.phase.eq('Tournament window')
    if mask.sum()>1:continue
    row=dict(sport='Tennis',tour='ATP',category='ATP Challenger 175',name=name,start=a,end=b,surface=surface,phase='Tournament window',status='Secondary window; stage unverified',source=FALLBACK,reference=FALLBACK)
    if mask.any():
     if df.loc[mask,['start','end']].iloc[0].tolist()!=[a,b]:
      changes.append(f'Challenger 175 {name}: dates updated');df.loc[mask,list(row)]=list(row.values())
    else:df=pd.concat([df,pd.DataFrame([row])],ignore_index=True);changes.append(f'Challenger 175 {name}: added')
-  report['Challenger 175']={'state':'secondary calendar checked; partial coverage','last_success':now,'matched':len(found),'detail':f'{total} dated 2027 Challenger rows inspected; {len(found)} explicitly classified 175. Missing events are not deleted.'}
+  report['Challenger 175']={'state':'secondary calendar checked; partial coverage','last_success':now,'matched':len(found),'category_counts':__import__('challenger').last_counts,'detail':f'{total} dated 2027 Challenger rows inspected; {len(found)} explicitly classified 175. Missing events are not deleted.'}
  except Exception as e:report['Challenger 175']={'state':'unverified; retained snapshot','detail':str(e)[:300]}
  for k,v in report.items():
   if 'last_success' not in v and old.get('sources',{}).get(k,{}).get('last_success'):v['last_success']=old['sources'][k]['last_success']
+ from verified import apply_verified
+ df, verified_changes = apply_verified(df)
+ changes.extend(verified_changes)
+ report['Challenger 175']['watchlist']='Bordeaux: 10–16 May 2027 announced; 2027 category pending verification. https://tournoi-primrosebordeaux.com/'
+ report['Verified stages']={'state':'curated official schedules applied','matched':int(df.phase.eq('Qualifying').sum()),'detail':'Qualifying records only; new schedules require manual source review.'}
  if changes:df.to_csv(path,index=False);history.append({'at':now,'changes':changes})
  (ROOT/'update_status.json').write_text(json.dumps({'last_attempt':now,'sources':report,'history':history[-100:]},indent=2,ensure_ascii=False)+'\n')
  print(json.dumps(report,indent=2))
