@@ -1,21 +1,21 @@
 {
-  "last_attempt": "2026-12-15T11:14:31.065249+00:00",
+  "last_attempt": "2026-12-15T11:22:18.962262+00:00",
   "sources": {
     "ATP": {
       "state": "checked secondary source",
-      "matched": 56,
+      "matched": 55,
       "unmatched": [],
-      "last_success": "2026-12-15T11:14:31.065249+00:00"
+      "last_success": "2026-12-15T11:22:18.962262+00:00"
     },
     "WTA": {
       "state": "checked secondary source",
-      "matched": 50,
+      "matched": 49,
       "unmatched": [],
-      "last_success": "2026-12-15T11:14:31.065249+00:00"
+      "last_success": "2026-12-15T11:22:18.962262+00:00"
     },
     "Challenger 175": {
       "state": "secondary calendar checked; partial coverage",
-      "last_success": "2026-12-15T11:14:31.065249+00:00",
+      "last_success": "2026-12-15T11:22:18.962262+00:00",
       "matched": 0,
       "category_counts": {
         "ATP Challenger 125": 5,
@@ -28,8 +28,9 @@
     },
     "Verified stages": {
       "state": "curated official schedules applied",
-      "matched": 2,
-      "detail": "Qualifying records only; new schedules require manual source review."
+      "matched": 4,
+      "main_draw_count": 7,
+      "detail": "Matched counts qualifying records; official stage dates curated manually."
     }
   },
   "history": [
@@ -41,6 +42,21 @@
         "ATP Indian Wells: confirmed Qualifying added",
         "WTA Indian Wells: confirmed Main draw updated",
         "WTA Indian Wells: confirmed Qualifying added"
+      ]
+    },
+    {
+      "at": "2026-12-15T11:22:18.962262+00:00",
+      "changes": [
+        "ATP Indian Wells: confirmed Main draw updated",
+        "ATP Indian Wells: confirmed Qualifying updated",
+        "WTA Indian Wells: confirmed Main draw updated",
+        "WTA Indian Wells: confirmed Qualifying updated",
+        "ATP Auckland: confirmed Main draw updated",
+        "ATP Auckland: confirmed Qualifying added",
+        "WTA Auckland: confirmed Main draw updated",
+        "WTA Auckland: confirmed Qualifying added",
+        "Joint Wimbledon: confirmed Main draw updated",
+        "Joint US Open: confirmed Main draw updated"
       ]
     }
   ]
