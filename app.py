@@ -5,8 +5,8 @@ import json
 import pandas as pd
 import streamlit as st
 from streamlit_calendar import calendar
-st.set_page_config(page_title='2027 Sports Calendar',layout='wide')
-st.title('2027 Sports Calendar · V1.7')
+st.set_page_config(page_title='Sports Calendar',layout='wide')
+
 ROOT=Path(__file__).parent
 cols='sport tour category name start end surface phase status source reference'.split()
 extra={'ATP':['ATP Challenger 175']}
@@ -35,7 +35,12 @@ with st.sidebar:
  stages=st.multiselect('Tournament stage',['Qualifying','Main draw','Tournament window'],default=['Qualifying','Main draw','Tournament window'])
  teams=st.checkbox('Include team events',value=False)
  view=st.radio('View',['Monthly','Weekly','Daily','Yearly','List'])
- day=st.date_input('Go to date',date(2027,1,1),min_value=date(2027,1,1),max_value=date(2027,12,31))
+ years=sorted(set(df.start.dt.year)|{date.today().year,date.today().year+1})
+ default=date.today().year if date.today().year in set(df.start.dt.year) else min(set(df.start.dt.year),default=date.today().year)
+ year=st.selectbox('Year',years,index=years.index(default))
+ day=st.date_input('Go to date',date.today() if year==date.today().year else date(year,1,1),min_value=date(year,1,1),max_value=date(year,12,31),key=f'date-{year}')
+st.title(f'{year} Sports Calendar · V1.8')
+df=df[df.start.dt.year.eq(year)].copy() 
 filtered=df[df.sport.isin(sports)&df.tour.isin(tours)].copy()
 filtered=filtered[filtered.phase.isin(stages)]
 if not teams:filtered=filtered[filtered.category.ne('Team event')]
@@ -84,10 +89,10 @@ if view in ['Monthly','Weekly']:
 elif view=='Daily':daily(day,day)
 elif view=='Yearly':
  for m in range(1,13):
-  a=date(2027,m,1);b=date(2027,m,cal.monthrange(2027,m)[1]);sub=active(a,b)
+  a=date(year,m,1);b=date(year,m,cal.monthrange(year,m)[1]);sub=active(a,b)
   with st.expander(f'{a:%B} — {len(sub)} events'):st.dataframe(sub[['name','category','start','end','phase','status']],hide_index=True)
 else:st.dataframe(filtered,hide_index=True)
-st.download_button('Download filtered CSV',filtered.to_csv(index=False,date_format='%Y-%m-%d'),'sports_calendar_2027.csv','text/csv')
+st.download_button('Download filtered CSV',filtered.to_csv(index=False,date_format='%Y-%m-%d'),f'sports_calendar_{year}.csv','text/csv')
 with st.expander('Coverage and official sources'):
  st.write(df.groupby(['tour','category']).size().rename('Records'))
  st.markdown('Daily GitHub refresh uses a secondary main-tour calendar and checks a secondary Challenger calendar. [ATP Challenger](https://www.atptour.com/en/atp-challenger-tour) · [WTA](https://www.wtatennis.com/tournaments) · [ITF](https://www.itftennis.com/en/tournament-calendar/) · [UTR](https://www.utrsports.net/) · [Billie Jean King Cup](https://www.billiejeankingcup.com/)')

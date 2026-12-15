@@ -14,7 +14,7 @@ STAGES=[('Joint','Australian Open','2027-01-17','2027-01-31',None,None,AO),
 def apply_verified(df, stages=STAGES):
  changes=[]
  for tour,name,a,b,q1,q2,url in stages:
-  mask=df.tour.eq(tour)&df.name.eq(name)&df.phase.isin(['Tournament window','Main draw'])
+  mask=df.start.str[:4].eq(a[:4])&df.tour.eq(tour)&df.name.eq(name)&df.phase.isin(['Tournament window','Main draw'])
   if mask.sum()!=1:continue
   idx=df.index[mask][0]; base=df.loc[idx].to_dict()
   for phase,start,end in [('Main draw',a,b),('Qualifying',q1,q2)]:
@@ -22,7 +22,7 @@ def apply_verified(df, stages=STAGES):
    row=dict(base,phase=phase,start=start,end=end,status='Confirmed stage',source=url,reference=url)
    if phase=='Main draw': target=idx
    else:
-    q=df.tour.eq(tour)&df.name.eq(name)&df.phase.eq(phase)
+    q=df.start.str[:4].eq(a[:4])&df.tour.eq(tour)&df.name.eq(name)&df.phase.eq(phase)
     if q.sum()>1:continue
     target=df.index[q][0] if q.any() else None
    if target is None:

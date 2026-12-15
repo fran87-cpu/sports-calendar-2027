@@ -13,7 +13,7 @@ def fetch(url):
  r=requests.get(url,timeout=45,headers={'User-Agent':'SportsCalendar/1.1 (public calendar reader)'});r.raise_for_status();return r.text
 def tables(html):return pd.read_html(io.StringIO(html))
 def main():
- path=ROOT/'tennis_2027.csv'; df=pd.read_csv(path,dtype=str).fillna(''); changes=[]; report={}; now=datetime.now(timezone.utc).isoformat(); old=json.loads((ROOT/'update_status.json').read_text()) if (ROOT/'update_status.json').exists() else {}; history=old.get('history',[])
+ path=ROOT/'tennis_2027.csv'; df=pd.read_csv(path,dtype=str).fillna(''); archive=df[~df.start.str.startswith('2027-')].copy(); df=df[df.start.str.startswith('2027-')].copy(); changes=[]; report={}; now=datetime.now(timezone.utc).isoformat(); old=json.loads((ROOT/'update_status.json').read_text()) if (ROOT/'update_status.json').exists() else {}; history=old.get('history',[])
  try:
   candidates=[t for t in tables(fetch(URL)) if {'Player','Start','Category','Surface'}<=set(t.columns)]
   if len(candidates)!=2:raise ValueError('Expected two calendar tables')
@@ -63,6 +63,23 @@ def main():
  changes.extend(official_changes)
  report['Challenger 175']['watchlist']='Bordeaux: 10–16 May 2027 announced; 2027 category pending verification. https://tournoi-primrosebordeaux.com/'
  report['Verified stages']={'state':'curated official schedules applied','matched':int(df.phase.eq('Qualifying').sum()),'main_draw_count':int((df.phase.eq('Main draw')&df.status.eq('Confirmed stage')).sum()),'detail':'Matched counts qualifying records; curated dates plus strict official-page discovery.'}
+ df=pd.concat([df,archive],ignore_index=True)
+ from future_calendar import refresh_year
+ current=datetime.now(timezone.utc).year
+ for year in sorted({current,current+1}-{2027}):
+  mask=df.start.str.startswith(str(year)+'-'); part=df[mask].copy(); rest=df[~mask].copy()
+  part,c,r=refresh_year(part,fetch,year); changes.extend(c);report.update(r)
+  try:
+   found,total=read_challengers(fetch(FALLBACK),year)
+   for name,a,b,surface in found:
+    m=part.category.eq('ATP Challenger 175')&part.name.map(norm).eq(norm(name))&part.phase.eq('Tournament window')
+    row=dict(sport='Tennis',tour='ATP',category='ATP Challenger 175',name=name,start=a,end=b,surface=surface,phase='Tournament window',status='Secondary window; stage unverified',source=FALLBACK,reference=FALLBACK)
+    if not m.any():part=pd.concat([part,pd.DataFrame([row])],ignore_index=True);changes.append(f'{year} Challenger 175 {name}: added')
+    elif m.sum()==1 and part.loc[m,['start','end']].iloc[0].tolist()!=[a,b]:part.loc[m,list(row)]=list(row.values());changes.append(f'{year} Challenger 175 {name}: updated')
+   report[f'Challenger 175 {year}']={'state':'secondary calendar checked','matched':len(found)}
+  except Exception as e:report[f'Challenger 175 {year}']={'state':'pending; retained snapshot','detail':str(e)[:200]}
+  part,c,r=refresh(part,fetch,year=year);changes.extend(c);report[f'Official stages {year}']=r
+  df=pd.concat([rest,part],ignore_index=True)
  if changes:df.to_csv(path,index=False);history.append({'at':now,'changes':changes})
  (ROOT/'update_status.json').write_text(json.dumps({'last_attempt':now,'sources':report,'history':history[-100:]},indent=2,ensure_ascii=False)+'\n')
  print(json.dumps(report,indent=2))
