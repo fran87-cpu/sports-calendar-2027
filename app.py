@@ -6,7 +6,7 @@ import pandas as pd
 import streamlit as st
 from streamlit_calendar import calendar
 st.set_page_config(page_title='2027 Sports Calendar',layout='wide')
-st.title('2027 Sports Calendar · V1.6')
+st.title('2027 Sports Calendar · V1.7')
 ROOT=Path(__file__).parent
 cols='sport tour category name start end surface phase status source reference'.split()
 extra={'ATP':['ATP Challenger 175']}

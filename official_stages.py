@@ -59,6 +59,39 @@ def extract(html,tour,name=''):
    if item not in evidence:evidence.append(item)
  return out,evidence
 
+def diagnostics(markup):
+ root=lh.fromstring(markup)
+ title=' '.join(root.xpath('//title/text()'))[:180]
+ for node in root.xpath('//script|//style|//nav|//footer'):node.drop_tree()
+ snippets=[]
+ for node in root.xpath('//h1|//h2|//h3|//p|//tr|//li'):
+  line=' '.join(node.text_content().split())
+  if re.search(r'qualif|main.draw|2027',line,re.I) and line not in snippets:
+   snippets.append(line[:240])
+  if len(snippets)>=6:break
+ visible=root.text_content()
+ return {'html_bytes':len(markup.encode('utf-8')),'title':title,'visible_years':sorted(set(re.findall(r'\b20[2-3]\d\b',visible))),'relevant_snippets':snippets}
+
+def targeted(markup,tour,name):
+ # Narrow fallback for explicit labelled date ranges embedded in prose.
+ # Never use the curated snapshot as extraction evidence.
+ if name not in {'Australian Open','US Open','Wimbledon','Indian Wells','Auckland'}:return {},[]
+ root=lh.fromstring(markup); found={}; evidence=[]
+ for node in root.xpath('//p|//li|//tr'):
+  line=' '.join(node.text_content().split())
+  if BAD.search(line) or len(line)>500:continue
+  for m in re.finditer(LABEL+r'\s*(?:will (?:take place|run|be held)|runs?|takes place|is scheduled)?\s*(?:from|on|:)?\s*([^.;]+)',line,re.I):
+   label,phase,raw=m.groups()
+   mapped={'atp':'ATP','wta':'WTA',"men's":'ATP',"women's":'WTA'}.get((label or '').lower().replace('’',"'"))
+   if (tour=='Joint' and mapped) or (tour!='Joint' and mapped!=tour):continue
+   pair=dates(raw.strip(' ,'))
+   if not pair:continue
+   phase='Main draw' if phase.lower()=='main draw' else 'Qualifying'
+   duration=(date.fromisoformat(pair[1])-date.fromisoformat(pair[0])).days
+   if not 0<=duration<=(7 if phase=='Qualifying' else 16):continue
+   found.setdefault(phase,set()).add(pair); evidence.append({'phase':phase,'dates':list(pair),'text':line,'method':'explicit prose'})
+ return found,evidence
+
 def refresh(df,fetch):
  cache={}; details=[]; changes=[]
  for tour,name,url in SOURCES:
@@ -68,7 +101,12 @@ def refresh(df,fetch):
    except Exception as e:cache[url]=(None,str(e)[:160])
   html,error=cache[url]
   if error:info.update(state='unavailable',detail=error);continue
-  try:found,evidence=extract(html,tour,name)
+  try:
+   info['diagnostics']=diagnostics(html)
+   found,evidence=extract(html,tour,name)
+   extra,proof=targeted(html,tour,name)
+   for phase,pairs in extra.items():found.setdefault(phase,set()).update(pairs)
+   evidence.extend(proof)
   except Exception as e:info.update(state='review: parse error',detail=str(e)[:160]);continue
   info['evidence']=evidence; info['stage_results']={}
   base=df.tour.eq(tour)&df.name.eq(name)&df.phase.isin(['Tournament window','Main draw'])
@@ -91,4 +129,4 @@ def refresh(df,fetch):
     df=pd.concat([df,pd.DataFrame([dict(row,phase=phase,start=a,end=b,status='Confirmed stage',source=url,reference=url)])],ignore_index=True);local.append(f'{tour} {name}: confirmed qualifying added')
    result[phase]='applied'
   changes.extend(local);info['state']='applied' if local else 'checked; see stage results'
- return df,changes,{'state':'official pages checked; conservative extraction','matched':len(changes),'detail':f'{len(cache)} unique pages attempted; {sum(e is None for _,e in cache.values())} accessible. New or changed stage records: {len(changes)}.','checks':details}
+ return df,changes,{'state':'official pages checked; targeted fallback and diagnostics','matched':len(changes),'detail':f'{len(cache)} unique pages attempted; {sum(e is None for _,e in cache.values())} accessible. New or changed stage records: {len(changes)}.','checks':details}
