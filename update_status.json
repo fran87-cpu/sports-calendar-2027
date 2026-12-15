@@ -1,21 +1,21 @@
 {
-  "last_attempt": "2026-12-15T11:33:30.056039+00:00",
+  "last_attempt": "2026-12-15T11:45:25.351307+00:00",
   "sources": {
     "ATP": {
       "state": "checked secondary source",
       "matched": 54,
       "unmatched": [],
-      "last_success": "2026-12-15T11:33:30.056039+00:00"
+      "last_success": "2026-12-15T11:45:25.351307+00:00"
     },
     "WTA": {
       "state": "checked secondary source",
       "matched": 48,
       "unmatched": [],
-      "last_success": "2026-12-15T11:33:30.056039+00:00"
+      "last_success": "2026-12-15T11:45:25.351307+00:00"
     },
     "Challenger 175": {
       "state": "secondary calendar checked; partial coverage",
-      "last_success": "2026-12-15T11:33:30.056039+00:00",
+      "last_success": "2026-12-15T11:45:25.351307+00:00",
       "matched": 0,
       "category_counts": {
         "ATP Challenger 125": 5,
@@ -27,7 +27,7 @@
       "watchlist": "Bordeaux: 10–16 May 2027 announced; 2027 category pending verification. https://tournoi-primrosebordeaux.com/"
     },
     "Official stage discovery": {
-      "state": "official pages checked; conservative extraction",
+      "state": "official pages checked; targeted fallback and diagnostics",
       "matched": 0,
       "detail": "18 unique pages attempted; 18 accessible. New or changed stage records: 0.",
       "checks": [
@@ -35,6 +35,23 @@
           "tour": "Joint",
           "name": "Australian Open",
           "url": "https://ausopen.com/articles/news/australian-open-2027-dates-announced",
+          "diagnostics": {
+            "html_bytes": 70153,
+            "title": "Australian Open 2027 dates announced | AO Australian Open Logo",
+            "visible_years": [
+              "2025",
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "Australian Open 2027 dates announced",
+              "The dates for Australian Open 2027 are locked in, with the season’s first Grand Slam tournament set for Melbourne Park on 10-31 January.",
+              "Iga Swiatek: Ready to rebound in 2027? NEWS",
+              "Iga Swiatek: Ready to rebound in 2027?",
+              "Across the precinct, they enjoyed watching the qualifying competition unfold, the making of singles draws – an event held for the first time at the Grand Slam Oval fan stage – plus the AO LIVE concert series at TOPCOURT and the annual Kids ",
+              "Main-draw action at AO 2027 begins 17 January, marking the tournament’s fourth straight Sunday start and a scheduling change that has proved a boon for fans."
+            ]
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "snapshot retained; not independently reconfirmed",
@@ -46,6 +63,21 @@
           "tour": "ATP",
           "name": "Indian Wells",
           "url": "https://bnpparibasopen.com/schedule/competition",
+          "diagnostics": {
+            "html_bytes": 251361,
+            "title": "Competition | BNP Paribas Open",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "Sunday, February 28Women's QualifyingDay SessionGates open 9am · Matches start 10amGet Tickets",
+              "Women's Qualifying",
+              "Monday, March 1Women's QualifyingMen's QualifyingDay SessionGates open 9am · Matches start 10amGet Tickets",
+              "Women's QualifyingMen's Qualifying",
+              "Tuesday, March 2Women's QualifyingMen's QualifyingDay SessionGates open 9am · Matches start 10amGet Tickets"
+            ]
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "snapshot retained; not independently reconfirmed",
@@ -57,6 +89,21 @@
           "tour": "WTA",
           "name": "Indian Wells",
           "url": "https://bnpparibasopen.com/schedule/competition",
+          "diagnostics": {
+            "html_bytes": 251361,
+            "title": "Competition | BNP Paribas Open",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "Sunday, February 28Women's QualifyingDay SessionGates open 9am · Matches start 10amGet Tickets",
+              "Women's Qualifying",
+              "Monday, March 1Women's QualifyingMen's QualifyingDay SessionGates open 9am · Matches start 10amGet Tickets",
+              "Women's QualifyingMen's Qualifying",
+              "Tuesday, March 2Women's QualifyingMen's QualifyingDay SessionGates open 9am · Matches start 10amGet Tickets"
+            ]
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "snapshot retained; not independently reconfirmed",
@@ -68,6 +115,19 @@
           "tour": "ATP",
           "name": "Auckland",
           "url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
+          "diagnostics": {
+            "html_bytes": 50894,
+            "title": "Frequently asked Questions | ASB Classic | Tennis",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "The 2027 ASB Classic will be taking place from 4 - 16 January 2027. Women’s Week will commence from 4 - 10 January, followed by Men’s Week from 11 - 16 January.",
+              "WTA (Women’s) Qualifiers take place on 2 - 3 January and ATP (Men’s) Qualifiers are 9 – 10 January. You only need a Grounds Pass to see these.",
+              "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
+            ]
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "snapshot retained; not independently reconfirmed",
@@ -79,6 +139,19 @@
           "tour": "WTA",
           "name": "Auckland",
           "url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
+          "diagnostics": {
+            "html_bytes": 50894,
+            "title": "Frequently asked Questions | ASB Classic | Tennis",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "The 2027 ASB Classic will be taking place from 4 - 16 January 2027. Women’s Week will commence from 4 - 10 January, followed by Men’s Week from 11 - 16 January.",
+              "WTA (Women’s) Qualifiers take place on 2 - 3 January and ATP (Men’s) Qualifiers are 9 – 10 January. You only need a Grounds Pass to see these.",
+              "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
+            ]
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "snapshot retained; not independently reconfirmed",
@@ -90,6 +163,12 @@
           "tour": "Joint",
           "name": "Wimbledon",
           "url": "https://www.wimbledon.com/en_GB/atoz/dates.html",
+          "diagnostics": {
+            "html_bytes": 215619,
+            "title": "Dates for Future Championships - The Championships, Wimbledon",
+            "visible_years": [],
+            "relevant_snippets": []
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "snapshot retained; not independently reconfirmed",
@@ -101,6 +180,12 @@
           "tour": "Joint",
           "name": "US Open",
           "url": "https://www.usopen.org/en_US/news/articles/2026-12-10/2027_us_open_tournament_dates_main_draw_fan_week_and_more.html",
+          "diagnostics": {
+            "html_bytes": 4084,
+            "title": "",
+            "visible_years": [],
+            "relevant_snippets": []
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "snapshot retained; not independently reconfirmed",
@@ -112,6 +197,18 @@
           "tour": "Joint",
           "name": "Roland Garros",
           "url": "https://www.rolandgarros.com/en-us/",
+          "diagnostics": {
+            "html_bytes": 880577,
+            "title": "Roland-Garros 2027 - The official site",
+            "visible_years": [
+              "2022",
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "Roland-Garros 2027 - The official site"
+            ]
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "no explicit dates",
@@ -123,6 +220,22 @@
           "tour": "ATP",
           "name": "Miami",
           "url": "https://www.miamiopen.com/tournament/schedule/",
+          "diagnostics": {
+            "html_bytes": 283638,
+            "title": "Miami Open Tennis Tournament Schedule",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "2027 Tournament Date: March 14 – 28",
+              "2027 Tournament Schedule",
+              "2027 Tournament Tickets",
+              "To learn more about 2027 tickets, please fill out the form below",
+              "The Miami Open presented by Itaú will return to Hard Rock Stadium in 2027.",
+              "To learn more about ticket options for the 2027 Miami Open presented by Itaú, please fill out the form below."
+            ]
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "no explicit dates",
@@ -134,6 +247,22 @@
           "tour": "WTA",
           "name": "Miami",
           "url": "https://www.miamiopen.com/tournament/schedule/",
+          "diagnostics": {
+            "html_bytes": 283638,
+            "title": "Miami Open Tennis Tournament Schedule",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "2027 Tournament Date: March 14 – 28",
+              "2027 Tournament Schedule",
+              "2027 Tournament Tickets",
+              "To learn more about 2027 tickets, please fill out the form below",
+              "The Miami Open presented by Itaú will return to Hard Rock Stadium in 2027.",
+              "To learn more about ticket options for the 2027 Miami Open presented by Itaú, please fill out the form below."
+            ]
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "no explicit dates",
@@ -145,6 +274,18 @@
           "tour": "ATP",
           "name": "Monte-Carlo",
           "url": "https://montecarlotennismasters.com/",
+          "diagnostics": {
+            "html_bytes": 106209,
+            "title": "Accueil - Rolex Monte-Carlo Masters",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "Tournée des clubs 2027 - Le bilan",
+              "Edition 2027 - Réservez vos places"
+            ]
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "no explicit dates",
@@ -156,6 +297,22 @@
           "tour": "ATP",
           "name": "Madrid",
           "url": "https://mutuamadridopen.com/",
+          "diagnostics": {
+            "html_bytes": 498783,
+            "title": "Inicio - Mutua Madrid Open",
+            "visible_years": [
+              "2023",
+              "2024",
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "19 ABRIL 2 MAYO 2027",
+              "19 ABRIL - 2 MAYO 2027",
+              "ENTRADAS2027",
+              "El Mutua Madrid Open Sub-16 presenta su calendario para la temporada 2026-2027"
+            ]
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "no explicit dates",
@@ -167,6 +324,22 @@
           "tour": "WTA",
           "name": "Madrid",
           "url": "https://mutuamadridopen.com/",
+          "diagnostics": {
+            "html_bytes": 498783,
+            "title": "Inicio - Mutua Madrid Open",
+            "visible_years": [
+              "2023",
+              "2024",
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "19 ABRIL 2 MAYO 2027",
+              "19 ABRIL - 2 MAYO 2027",
+              "ENTRADAS2027",
+              "El Mutua Madrid Open Sub-16 presenta su calendario para la temporada 2026-2027"
+            ]
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "no explicit dates",
@@ -178,6 +351,12 @@
           "tour": "ATP",
           "name": "Rome",
           "url": "https://www.internazionalibnlditalia.com/",
+          "diagnostics": {
+            "html_bytes": 17688,
+            "title": "",
+            "visible_years": [],
+            "relevant_snippets": []
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "no explicit dates",
@@ -189,6 +368,12 @@
           "tour": "WTA",
           "name": "Rome",
           "url": "https://www.internazionalibnlditalia.com/",
+          "diagnostics": {
+            "html_bytes": 17688,
+            "title": "",
+            "visible_years": [],
+            "relevant_snippets": []
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "no explicit dates",
@@ -200,6 +385,19 @@
           "tour": "ATP",
           "name": "Toronto",
           "url": "https://nationalbankopen.com/",
+          "diagnostics": {
+            "html_bytes": 184766,
+            "title": "National Bank Open - Canadian Open Tennis Tournament | Home page My account My account",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "The Ultimate Ticket Guide to the 2027 NBO Experience",
+              "Get your 2027 WTA Women's Montreal tickets",
+              "Get your 2027 ATP men's Toronto tickets"
+            ]
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "no explicit dates",
@@ -211,6 +409,19 @@
           "tour": "WTA",
           "name": "Montreal",
           "url": "https://nationalbankopen.com/",
+          "diagnostics": {
+            "html_bytes": 184766,
+            "title": "National Bank Open - Canadian Open Tennis Tournament | Home page My account My account",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "The Ultimate Ticket Guide to the 2027 NBO Experience",
+              "Get your 2027 WTA Women's Montreal tickets",
+              "Get your 2027 ATP men's Toronto tickets"
+            ]
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "no explicit dates",
@@ -222,6 +433,17 @@
           "tour": "ATP",
           "name": "Cincinnati",
           "url": "https://cincinnatiopen.com/",
+          "diagnostics": {
+            "html_bytes": 347219,
+            "title": "Home - Cincinnati Open cincyLogo",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "Join the pre-sale to receive exclusive 24-hour access to the 2027 Cincinnati Open"
+            ]
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "no explicit dates",
@@ -233,6 +455,17 @@
           "tour": "WTA",
           "name": "Cincinnati",
           "url": "https://cincinnatiopen.com/",
+          "diagnostics": {
+            "html_bytes": 347219,
+            "title": "Home - Cincinnati Open cincyLogo",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "Join the pre-sale to receive exclusive 24-hour access to the 2027 Cincinnati Open"
+            ]
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "no explicit dates",
@@ -244,6 +477,17 @@
           "tour": "ATP",
           "name": "Shanghai",
           "url": "https://en.rolexshanghaimasters.com/",
+          "diagnostics": {
+            "html_bytes": 96165,
+            "title": "Home | Rolex Shanghai Masters | Tennis",
+            "visible_years": [
+              "2025",
+              "2026"
+            ],
+            "relevant_snippets": [
+              "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
+            ]
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "no explicit dates",
@@ -255,6 +499,14 @@
           "tour": "ATP",
           "name": "Paris",
           "url": "https://www.rolexparismasters.com/",
+          "diagnostics": {
+            "html_bytes": 205216,
+            "title": "Accueil | Rolex Paris Masters",
+            "visible_years": [
+              "2026"
+            ],
+            "relevant_snippets": []
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "no explicit dates",
@@ -266,6 +518,14 @@
           "tour": "WTA",
           "name": "Doha",
           "url": "https://www.qatartennis.org/",
+          "diagnostics": {
+            "html_bytes": 178654,
+            "title": "",
+            "visible_years": [
+              "2025"
+            ],
+            "relevant_snippets": []
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "no explicit dates",
@@ -277,6 +537,17 @@
           "tour": "WTA",
           "name": "Dubai",
           "url": "https://dubaidutyfreetennischampionships.com/",
+          "diagnostics": {
+            "html_bytes": 236158,
+            "title": "Dubai Duty Free Tennis Championships footer-logos-ddf footer-logos-rolex",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "Tickets for 2027 coming soon"
+            ]
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "no explicit dates",
@@ -288,6 +559,14 @@
           "tour": "WTA",
           "name": "Beijing",
           "url": "https://www.chinaopen.com/",
+          "diagnostics": {
+            "html_bytes": 25965,
+            "title": "é¦é¡µ - ä¸­å½ç½çå¬å¼èµ",
+            "visible_years": [
+              "2026"
+            ],
+            "relevant_snippets": []
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "no explicit dates",
@@ -299,6 +578,12 @@
           "tour": "WTA",
           "name": "Wuhan",
           "url": "https://www.wuhanopen.com/",
+          "diagnostics": {
+            "html_bytes": 86135,
+            "title": "WUHAN OPEN  全系域名",
+            "visible_years": [],
+            "relevant_snippets": []
+          },
           "evidence": [],
           "stage_results": {
             "Main draw": "no explicit dates",
