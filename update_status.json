@@ -1,21 +1,21 @@
 {
-  "last_attempt": "2026-12-15T12:50:35.962979+00:00",
+  "last_attempt": "2026-12-15T13:05:41.613907+00:00",
   "sources": {
     "ATP": {
       "state": "checked secondary source",
       "matched": 54,
       "unmatched": [],
-      "last_success": "2026-12-15T12:50:35.962979+00:00"
+      "last_success": "2026-12-15T13:05:41.613907+00:00"
     },
     "WTA": {
       "state": "checked secondary source",
       "matched": 48,
       "unmatched": [],
-      "last_success": "2026-12-15T12:50:35.962979+00:00"
+      "last_success": "2026-12-15T13:05:41.613907+00:00"
     },
     "Challenger 175": {
       "state": "secondary calendar checked; partial coverage",
-      "last_success": "2026-12-15T12:50:35.962979+00:00",
+      "last_success": "2026-12-15T13:05:41.613907+00:00",
       "matched": 0,
       "category_counts": {
         "ATP Challenger 50": 4
@@ -195,7 +195,7 @@
           "name": "Roland Garros",
           "url": "https://www.rolandgarros.com/en-us/",
           "diagnostics": {
-            "html_bytes": 880577,
+            "html_bytes": 880622,
             "title": "Roland-Garros 2027 - The official site",
             "visible_years": [
               "2022",
@@ -295,7 +295,7 @@
           "name": "Madrid",
           "url": "https://mutuamadridopen.com/",
           "diagnostics": {
-            "html_bytes": 426045,
+            "html_bytes": 498783,
             "title": "Inicio - Mutua Madrid Open",
             "visible_years": [
               "2023",
@@ -322,7 +322,7 @@
           "name": "Madrid",
           "url": "https://mutuamadridopen.com/",
           "diagnostics": {
-            "html_bytes": 426045,
+            "html_bytes": 498783,
             "title": "Inicio - Mutua Madrid Open",
             "visible_years": [
               "2023",
@@ -497,7 +497,7 @@
           "name": "Paris",
           "url": "https://www.rolexparismasters.com/",
           "diagnostics": {
-            "html_bytes": 204985,
+            "html_bytes": 205225,
             "title": "Accueil | Rolex Paris Masters",
             "visible_years": [
               "2026"
@@ -1315,6 +1315,10 @@
       "matched": 0,
       "detail": "0 unique pages attempted; 0 accessible. New or changed stage records: 0.",
       "checks": []
+    },
+    "WST": {
+      "state": "pending; retained snapshot",
+      "detail": "No dated WST cards recognised; snapshot retained"
     }
   },
   "history": [
