@@ -1,14 +1,15 @@
 from pathlib import Path
 from datetime import date,timedelta
 import calendar as cal
+import json
 import pandas as pd
 import streamlit as st
 from streamlit_calendar import calendar
 st.set_page_config(page_title='2027 Sports Calendar',layout='wide')
-st.title('2027 Sports Calendar')
+st.title('2027 Sports Calendar · V1.1')
 ROOT=Path(__file__).parent
 cols='sport tour category name start end surface phase status source reference'.split()
-extra={'ATP':['ATP Challenger 175','ATP Challenger 125','ATP Challenger 100','ATP Challenger 75','ATP Challenger 50'],'WTA':['WTA 125'],'ITF':['ITF M15','ITF M25','ITF W15','ITF W35','ITF W50','ITF W75','ITF W100'],'UTR':['UTR Pro Men','UTR Pro Women']}
+extra={'ATP':['ATP Challenger 175']}
 colors={'Grand Slam':'#b45309','ATP 1000':'#2563eb','ATP 500':'#0284c7','ATP 250':'#0f766e','WTA 1000':'#9333ea','WTA 500':'#be185d','WTA 250':'#a21caf','Team event':'#4d7c0f','ATP Finals':'#b91c1c','WTA Finals':'#b91c1c'}
 def load(file):
  df=pd.read_csv(file,dtype=str).fillna('')
@@ -23,20 +24,36 @@ with st.sidebar:
  if upload:
   try:df=pd.concat([df,load(upload)],ignore_index=True).drop_duplicates(['sport','tour','category','name','start','phase'],keep='last')
   except Exception as e:st.error(str(e))
+ allowed={'ATP 1000','ATP 500','ATP 250','ATP Finals','ATP Challenger 175','WTA 1000','WTA 500','WTA 250','WTA Finals','Grand Slam','Team event'}
+ df=df[df.category.isin(allowed)].copy()
  sports=st.multiselect('Sport',sorted(df.sport.unique()),default=['Tennis'])
  tours=st.multiselect('Tour',sorted(set(df.tour)|set(extra)),default=['ATP','WTA','Joint'])
  cats=sorted(set(df.category)|{c for cs in extra.values() for c in cs})
  selected=st.multiselect('Category (empty = all)',cats)
  search=st.text_input('Tournament search')
  published=st.checkbox('Published windows only')
+ teams=st.checkbox('Include team events',value=False)
  view=st.radio('View',['Monthly','Weekly','Daily','Yearly','List'])
  day=st.date_input('Go to date',date(2027,1,1),min_value=date(2027,1,1),max_value=date(2027,12,31))
 filtered=df[df.sport.isin(sports)&df.tour.isin(tours)].copy()
+if not teams:filtered=filtered[filtered.category.ne('Team event')]
 if selected:filtered=filtered[filtered.category.isin(selected)]
 if search:filtered=filtered[filtered.name.str.contains(search,case=False,regex=False)]
 if published:filtered=filtered[filtered.status.eq('Published window')]
-st.warning('Initial dataset: main tours and selected team events. Most end dates are estimated; lower tours are not yet populated. Qualifying dates are not inferred. Empty dates do not establish that no tennis is scheduled.')
-st.caption(f'{len(filtered)} matching tournament records · dates inclusive · snapshot 15 December 2026')
+st.caption(f'{len(filtered)} matching tournament records · dates inclusive')
+st.info('Estimated dates are marked *. Challenger 175 coverage is not yet verified; empty days do not prove no events are scheduled.')
+status=json.loads((ROOT/'update_status.json').read_text())
+with st.sidebar.expander('Data status',expanded=True):
+ st.caption('Last attempt: '+str(status.get('last_attempt') or 'Not run yet'))
+ for name,info in status.get('sources',{}).items():
+  st.write(name+': '+info['state'])
+  if info.get('last_success'):st.caption('Last successful check: '+info['last_success'])
+  if info.get('detail'):st.caption(info['detail'])
+with st.expander('Calendar change log / review queue'):
+ for item in reversed(status.get('history',[])):st.write(item['at'],item['changes'])
+ for name,info in status.get('sources',{}).items():
+  if info.get('unmatched'):st.write(name+' — review:',info['unmatched'])
+
 def active(a,b):return filtered[(filtered.start<=pd.Timestamp(b))&(filtered.end>=pd.Timestamp(a))].sort_values(['start','category','name'])
 def daily(a,b):
  for i in range((b-a).days+1):
@@ -60,5 +77,5 @@ else:st.dataframe(filtered,hide_index=True)
 st.download_button('Download filtered CSV',filtered.to_csv(index=False,date_format='%Y-%m-%d'),'sports_calendar_2027.csv','text/csv')
 with st.expander('Coverage and official sources'):
  st.write(df.groupby(['tour','category']).size().rename('Records'))
- st.markdown('Lower-tour schedules can be added via CSV. No automatic scraping is enabled. [ATP Challenger](https://www.atptour.com/en/atp-challenger-tour) · [WTA](https://www.wtatennis.com/tournaments) · [ITF](https://www.itftennis.com/en/tournament-calendar/) · [UTR](https://www.utrsports.net/) · [Billie Jean King Cup](https://www.billiejeankingcup.com/)')
+ st.markdown('Daily GitHub refresh uses a secondary main-tour calendar and attempts the official Challenger calendar. [ATP Challenger](https://www.atptour.com/en/atp-challenger-tour) · [WTA](https://www.wtatennis.com/tournaments) · [ITF](https://www.itftennis.com/en/tournament-calendar/) · [UTR](https://www.utrsports.net/) · [Billie Jean King Cup](https://www.billiejeankingcup.com/)')
  st.download_button('Blank import template',','.join(cols)+'\n','import_template.csv','text/csv')
