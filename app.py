@@ -6,7 +6,7 @@ import pandas as pd
 import streamlit as st
 from streamlit_calendar import calendar
 st.set_page_config(page_title='2027 Sports Calendar',layout='wide')
-st.title('2027 Sports Calendar · V1.3')
+st.title('2027 Sports Calendar · V1.4')
 ROOT=Path(__file__).parent
 cols='sport tour category name start end surface phase status source reference'.split()
 extra={'ATP':['ATP Challenger 175']}
@@ -53,6 +53,7 @@ with st.sidebar.expander('Data status',expanded=True):
   if info.get('last_success'):st.caption('Last successful check: '+info['last_success'])
   if info.get('detail'):st.caption(info['detail'])
   if info.get('watchlist'):st.caption(info['watchlist'])
+  if 'main_draw_count' in info:st.caption(f"Confirmed main draws: {info['main_draw_count']}")
   if info.get('category_counts'):st.write(info['category_counts'])
   if 'matched' in info:st.caption(f"Matched: {info['matched']}")
 with st.expander('Calendar change log / review queue'):
