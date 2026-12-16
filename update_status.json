@@ -1,21 +1,21 @@
 {
-  "last_attempt": "2026-12-15T13:05:41.613907+00:00",
+  "last_attempt": "2026-12-16T17:12:47.008712+00:00",
   "sources": {
     "ATP": {
       "state": "checked secondary source",
       "matched": 54,
       "unmatched": [],
-      "last_success": "2026-12-15T13:05:41.613907+00:00"
+      "last_success": "2026-12-16T17:12:47.008712+00:00"
     },
     "WTA": {
       "state": "checked secondary source",
       "matched": 48,
       "unmatched": [],
-      "last_success": "2026-12-15T13:05:41.613907+00:00"
+      "last_success": "2026-12-16T17:12:47.008712+00:00"
     },
     "Challenger 175": {
       "state": "secondary calendar checked; partial coverage",
-      "last_success": "2026-12-15T13:05:41.613907+00:00",
+      "last_success": "2026-12-16T17:12:47.008712+00:00",
       "matched": 0,
       "category_counts": {
         "ATP Challenger 50": 4
@@ -26,7 +26,7 @@
     "Official stage discovery": {
       "state": "official pages checked; targeted fallback and diagnostics",
       "matched": 0,
-      "detail": "44 unique pages attempted; 40 accessible. New or changed stage records: 0.",
+      "detail": "44 unique pages attempted; 37 accessible. New or changed stage records: 0.",
       "checks": [
         {
           "tour": "Joint",
@@ -195,7 +195,7 @@
           "name": "Roland Garros",
           "url": "https://www.rolandgarros.com/en-us/",
           "diagnostics": {
-            "html_bytes": 880622,
+            "html_bytes": 880658,
             "title": "Roland-Garros 2027 - The official site",
             "visible_years": [
               "2022",
@@ -203,7 +203,8 @@
               "2027"
             ],
             "relevant_snippets": [
-              "Roland-Garros 2027 - The official site"
+              "Roland-Garros 2027 - The official site",
+              "Discover the new 2027 Player Towels"
             ]
           },
           "evidence": [],
@@ -218,7 +219,7 @@
           "name": "Miami",
           "url": "https://www.miamiopen.com/tournament/schedule/",
           "diagnostics": {
-            "html_bytes": 283638,
+            "html_bytes": 283618,
             "title": "Miami Open Tennis Tournament Schedule",
             "visible_years": [
               "2026",
@@ -245,7 +246,7 @@
           "name": "Miami",
           "url": "https://www.miamiopen.com/tournament/schedule/",
           "diagnostics": {
-            "html_bytes": 283638,
+            "html_bytes": 283618,
             "title": "Miami Open Tennis Tournament Schedule",
             "visible_years": [
               "2026",
@@ -294,55 +295,15 @@
           "tour": "ATP",
           "name": "Madrid",
           "url": "https://mutuamadridopen.com/",
-          "diagnostics": {
-            "html_bytes": 498783,
-            "title": "Inicio - Mutua Madrid Open",
-            "visible_years": [
-              "2023",
-              "2024",
-              "2026",
-              "2027"
-            ],
-            "relevant_snippets": [
-              "19 ABRIL 2 MAYO 2027",
-              "19 ABRIL - 2 MAYO 2027",
-              "ENTRADAS2027",
-              "El Mutua Madrid Open Sub-16 presenta su calendario para la temporada 2026-2027"
-            ]
-          },
-          "evidence": [],
-          "stage_results": {
-            "Main draw": "no explicit dates",
-            "Qualifying": "no explicit dates"
-          },
-          "state": "checked; see stage results"
+          "state": "unavailable",
+          "detail": "HTTPSConnectionPool(host='mutuamadridopen.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='mutuamadridope"
         },
         {
           "tour": "WTA",
           "name": "Madrid",
           "url": "https://mutuamadridopen.com/",
-          "diagnostics": {
-            "html_bytes": 498783,
-            "title": "Inicio - Mutua Madrid Open",
-            "visible_years": [
-              "2023",
-              "2024",
-              "2026",
-              "2027"
-            ],
-            "relevant_snippets": [
-              "19 ABRIL 2 MAYO 2027",
-              "19 ABRIL - 2 MAYO 2027",
-              "ENTRADAS2027",
-              "El Mutua Madrid Open Sub-16 presenta su calendario para la temporada 2026-2027"
-            ]
-          },
-          "evidence": [],
-          "stage_results": {
-            "Main draw": "no explicit dates",
-            "Qualifying": "no explicit dates"
-          },
-          "state": "checked; see stage results"
+          "state": "unavailable",
+          "detail": "HTTPSConnectionPool(host='mutuamadridopen.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='mutuamadridope"
         },
         {
           "tour": "ATP",
@@ -383,7 +344,7 @@
           "name": "Toronto",
           "url": "https://nationalbankopen.com/",
           "diagnostics": {
-            "html_bytes": 184766,
+            "html_bytes": 184884,
             "title": "National Bank Open - Canadian Open Tennis Tournament | Home page My account My account",
             "visible_years": [
               "2026",
@@ -392,7 +353,9 @@
             "relevant_snippets": [
               "The Ultimate Ticket Guide to the 2027 NBO Experience",
               "Get your 2027 WTA Women's Montreal tickets",
-              "Get your 2027 ATP men's Toronto tickets"
+              "Get your 2027 ATP men's Toronto tickets",
+              "Karl Hale Reflects on 2026 National Bank Open in Toronto, Looks Ahead to 2027 Edition",
+              "Memorable 2026 NBO Makes Way for Historic 2027 Edition in Montreal"
             ]
           },
           "evidence": [],
@@ -407,7 +370,7 @@
           "name": "Montreal",
           "url": "https://nationalbankopen.com/",
           "diagnostics": {
-            "html_bytes": 184766,
+            "html_bytes": 184884,
             "title": "National Bank Open - Canadian Open Tennis Tournament | Home page My account My account",
             "visible_years": [
               "2026",
@@ -416,7 +379,9 @@
             "relevant_snippets": [
               "The Ultimate Ticket Guide to the 2027 NBO Experience",
               "Get your 2027 WTA Women's Montreal tickets",
-              "Get your 2027 ATP men's Toronto tickets"
+              "Get your 2027 ATP men's Toronto tickets",
+              "Karl Hale Reflects on 2026 National Bank Open in Toronto, Looks Ahead to 2027 Edition",
+              "Memorable 2026 NBO Makes Way for Historic 2027 Edition in Montreal"
             ]
           },
           "evidence": [],
@@ -431,7 +396,7 @@
           "name": "Cincinnati",
           "url": "https://cincinnatiopen.com/",
           "diagnostics": {
-            "html_bytes": 347219,
+            "html_bytes": 347595,
             "title": "Home - Cincinnati Open cincyLogo",
             "visible_years": [
               "2026",
@@ -453,7 +418,7 @@
           "name": "Cincinnati",
           "url": "https://cincinnatiopen.com/",
           "diagnostics": {
-            "html_bytes": 347219,
+            "html_bytes": 347595,
             "title": "Home - Cincinnati Open cincyLogo",
             "visible_years": [
               "2026",
@@ -475,7 +440,7 @@
           "name": "Shanghai",
           "url": "https://en.rolexshanghaimasters.com/",
           "diagnostics": {
-            "html_bytes": 96165,
+            "html_bytes": 96193,
             "title": "Home | Rolex Shanghai Masters | Tennis",
             "visible_years": [
               "2025",
@@ -497,7 +462,7 @@
           "name": "Paris",
           "url": "https://www.rolexparismasters.com/",
           "diagnostics": {
-            "html_bytes": 205225,
+            "html_bytes": 204522,
             "title": "Accueil | Rolex Paris Masters",
             "visible_years": [
               "2026"
@@ -535,7 +500,7 @@
           "name": "Dubai",
           "url": "https://dubaidutyfreetennischampionships.com/",
           "diagnostics": {
-            "html_bytes": 236158,
+            "html_bytes": 235970,
             "title": "Dubai Duty Free Tennis Championships footer-logos-ddf footer-logos-rolex",
             "visible_years": [
               "2026",
@@ -576,8 +541,8 @@
           "name": "Wuhan",
           "url": "https://www.wuhanopen.com/",
           "diagnostics": {
-            "html_bytes": 86135,
-            "title": "WUHAN OPEN  全系域名",
+            "html_bytes": 166,
+            "title": "",
             "visible_years": [],
             "relevant_snippets": []
           },
@@ -676,34 +641,15 @@
           "tour": "ATP",
           "name": "Rotterdam",
           "url": "https://www.abnamro-open.nl/",
-          "diagnostics": {
-            "html_bytes": 158106,
-            "title": "ABN AMRO Open -  ATP 500 Tennis in Ahoy",
-            "visible_years": [
-              "2026",
-              "2027"
-            ],
-            "relevant_snippets": [
-              "6-14 FEB' 2027 ROTTERDAM AHOYKOOP TICKETS HOSPITALITY",
-              "6-14 FEB' 2027 ROTTERDAM AHOY",
-              "Daag jezelf uit, verbeter je highscore en verover een plek op het leaderboard. Wie weet win jij tickets voor het ABN AMRO Open 2027!",
-              "TALLON GRIEKSPOOR OOK IN 2027 NAAR ABN AMRO OPEN 10 November 2026 - 54e editieTallon Griekspoor neemt van 6 tot en met 14 februari 2027 deel aan het ABN AMRO Open in Rotterdam Ahoy. De Nederlandse tennisser, die onlangs zijn vie...Lees meer",
-              "SPELERSVELD 2027"
-            ]
-          },
-          "evidence": [],
-          "stage_results": {
-            "Main draw": "no explicit dates",
-            "Qualifying": "no explicit dates"
-          },
-          "state": "checked; see stage results"
+          "state": "unavailable",
+          "detail": "403 Client Error: Forbidden for url: https://www.abnamro-open.nl/"
         },
         {
           "tour": "ATP",
           "name": "Dallas",
           "url": "https://www.dallasopen.com/",
           "diagnostics": {
-            "html_bytes": 114465,
+            "html_bytes": 114493,
             "title": "Home | Nexo Dallas Open | Tennis",
             "visible_years": [
               "2026",
@@ -753,7 +699,7 @@
           "name": "Acapulco",
           "url": "https://abiertomexicanodetenis.com/",
           "diagnostics": {
-            "html_bytes": 275101,
+            "html_bytes": 275104,
             "title": "¡Disfruta de grandes partidos de tenis en AMT 2027! - Abierto Mexicano de Tenis",
             "visible_years": [
               "2025",
@@ -776,7 +722,7 @@
           "name": "Dubai",
           "url": "https://dubaidutyfreetennischampionships.com/",
           "diagnostics": {
-            "html_bytes": 236158,
+            "html_bytes": 235970,
             "title": "Dubai Duty Free Tennis Championships footer-logos-ddf footer-logos-rolex",
             "visible_years": [
               "2026",
@@ -825,7 +771,7 @@
           "name": "Munich",
           "url": "https://www.bmwopen.de/",
           "diagnostics": {
-            "html_bytes": 223270,
+            "html_bytes": 223111,
             "title": "BMW Open – München | ATP 500",
             "visible_years": [
               "2026",
@@ -870,15 +816,16 @@
           "name": "London Queens",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188042,
+            "html_bytes": 188339,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
-              "LTA unveils 2027 Performance Competitions Calendar",
-              "The LTA has revealed the first half of the 2027 Performance Competitions Calendar."
+              "The Davis Cup by Generali returns to London in February as the Lexus GB team take on Peru at the Copper Box Arena in the first round of the 2027 Qualifiers.",
+              "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed",
+              "Find out when you can buy tickets for Great Britain vs Peru in the 2027 Davis Cup Qualifiers at London's Copper Box Arena, including Priority Window access."
             ]
           },
           "evidence": [],
@@ -893,15 +840,16 @@
           "name": "London Queens",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188042,
+            "html_bytes": 188339,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
-              "LTA unveils 2027 Performance Competitions Calendar",
-              "The LTA has revealed the first half of the 2027 Performance Competitions Calendar."
+              "The Davis Cup by Generali returns to London in February as the Lexus GB team take on Peru at the Copper Box Arena in the first round of the 2027 Qualifiers.",
+              "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed",
+              "Find out when you can buy tickets for Great Britain vs Peru in the 2027 Davis Cup Qualifiers at London's Copper Box Arena, including Priority Window access."
             ]
           },
           "evidence": [],
@@ -916,15 +864,16 @@
           "name": "Eastbourne",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188042,
+            "html_bytes": 188339,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
-              "LTA unveils 2027 Performance Competitions Calendar",
-              "The LTA has revealed the first half of the 2027 Performance Competitions Calendar."
+              "The Davis Cup by Generali returns to London in February as the Lexus GB team take on Peru at the Copper Box Arena in the first round of the 2027 Qualifiers.",
+              "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed",
+              "Find out when you can buy tickets for Great Britain vs Peru in the 2027 Davis Cup Qualifiers at London's Copper Box Arena, including Priority Window access."
             ]
           },
           "evidence": [],
@@ -939,15 +888,16 @@
           "name": "Eastbourne",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188042,
+            "html_bytes": 188339,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
-              "LTA unveils 2027 Performance Competitions Calendar",
-              "The LTA has revealed the first half of the 2027 Performance Competitions Calendar."
+              "The Davis Cup by Generali returns to London in February as the Lexus GB team take on Peru at the Copper Box Arena in the first round of the 2027 Qualifiers.",
+              "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed",
+              "Find out when you can buy tickets for Great Britain vs Peru in the 2027 Davis Cup Qualifiers at London's Copper Box Arena, including Priority Window access."
             ]
           },
           "evidence": [],
@@ -962,7 +912,7 @@
           "name": "Washington",
           "url": "https://www.mubadalacitidcopen.com/",
           "diagnostics": {
-            "html_bytes": 162971,
+            "html_bytes": 163050,
             "title": "Home | Mubadala DC Open | Tennis",
             "visible_years": [
               "2026",
@@ -970,7 +920,8 @@
             ],
             "relevant_snippets": [
               "July 24 - August 1 2027",
-              "Svitolina, Jovic, Eala to begin 2027 seasons in Auckland",
+              "Hunter, Burel receive wild cards for 2027 Australian Open",
+              "Collins eyes 2027 return with 'passion, energy and a little bit of sass'",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
           },
@@ -986,7 +937,7 @@
           "name": "Washington",
           "url": "https://www.mubadalacitidcopen.com/",
           "diagnostics": {
-            "html_bytes": 162971,
+            "html_bytes": 163050,
             "title": "Home | Mubadala DC Open | Tennis",
             "visible_years": [
               "2026",
@@ -994,7 +945,8 @@
             ],
             "relevant_snippets": [
               "July 24 - August 1 2027",
-              "Svitolina, Jovic, Eala to begin 2027 seasons in Auckland",
+              "Hunter, Burel receive wild cards for 2027 Australian Open",
+              "Collins eyes 2027 return with 'passion, energy and a little bit of sass'",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
           },
@@ -1033,7 +985,7 @@
           "name": "Vienna",
           "url": "https://www.erstebank-open.com/",
           "diagnostics": {
-            "html_bytes": 122461,
+            "html_bytes": 122428,
             "title": "Home | Erste Bank Open | Tennis",
             "visible_years": [
               "2026",
@@ -1057,7 +1009,7 @@
           "name": "Charleston",
           "url": "https://www.creditonecharlestonopen.com/",
           "diagnostics": {
-            "html_bytes": 101998,
+            "html_bytes": 101799,
             "title": "Credit One Charleston Open",
             "visible_years": [
               "2024",
@@ -1067,8 +1019,8 @@
             "relevant_snippets": [
               "March 27 - April 4, 2027",
               "Charleston Local Emma Navarro Returns to Hometown Tournament at the 2027 Credit One Charleston Open",
-              "Three-time WTA champion and US Open quarterfinalist joins 2027 field.",
-              "The back-to-back Charleston Open champion will go for a three-peat in 2027 on Daniel Island."
+              "Three-time WTA champion and US Open quarterfinalist joins 2027 field",
+              "The back-to-back Charleston Open champion will go for a three-peat in 2027 on Daniel Island"
             ]
           },
           "evidence": [],
@@ -1083,7 +1035,7 @@
           "name": "Stuttgart",
           "url": "https://www.porsche-tennis.com/",
           "diagnostics": {
-            "html_bytes": 37713,
+            "html_bytes": 37343,
             "title": "Home - Porsche Tennis Grand Prix - Dr. Ing. h.c. F. Porsche AG",
             "visible_years": [
               "2026",
@@ -1175,7 +1127,7 @@
           "name": "Houston",
           "url": "https://mensclaycourt.com/",
           "diagnostics": {
-            "html_bytes": 212749,
+            "html_bytes": 212780,
             "title": "U.S. Men's Clay Court Championship",
             "visible_years": [
               "2026",
@@ -1227,27 +1179,15 @@
           "tour": "ATP",
           "name": "Gstaad",
           "url": "https://swissopengstaad.ch/",
-          "diagnostics": {
-            "html_bytes": 162122,
-            "title": "Home - Swiss Open Gstaad",
-            "visible_years": [
-              "2027"
-            ],
-            "relevant_snippets": []
-          },
-          "evidence": [],
-          "stage_results": {
-            "Main draw": "no explicit dates",
-            "Qualifying": "no explicit dates"
-          },
-          "state": "checked; see stage results"
+          "state": "unavailable",
+          "detail": "HTTPSConnectionPool(host='swissopengstaad.ch', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='swissopengstaad."
         },
         {
           "tour": "ATP",
           "name": "Winston-Salem",
           "url": "https://www.winstonsalemopen.com/",
           "diagnostics": {
-            "html_bytes": 119602,
+            "html_bytes": 119683,
             "title": "Home | Winston-Salem Open | Tennis",
             "visible_years": [
               "2026",
@@ -1269,7 +1209,7 @@
           "name": "Stockholm",
           "url": "https://stockholmopen.se/",
           "diagnostics": {
-            "html_bytes": 91550,
+            "html_bytes": 91578,
             "title": "Home | Stockholm Open | Tennis",
             "visible_years": [
               "2021",
