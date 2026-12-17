@@ -1,21 +1,21 @@
 {
-  "last_attempt": "2026-12-16T17:12:47.008712+00:00",
+  "last_attempt": "2026-12-17T12:59:05.775537+00:00",
   "sources": {
     "ATP": {
       "state": "checked secondary source",
       "matched": 54,
       "unmatched": [],
-      "last_success": "2026-12-16T17:12:47.008712+00:00"
+      "last_success": "2026-12-17T12:59:05.775537+00:00"
     },
     "WTA": {
       "state": "checked secondary source",
       "matched": 48,
       "unmatched": [],
-      "last_success": "2026-12-16T17:12:47.008712+00:00"
+      "last_success": "2026-12-17T12:59:05.775537+00:00"
     },
     "Challenger 175": {
       "state": "secondary calendar checked; partial coverage",
-      "last_success": "2026-12-16T17:12:47.008712+00:00",
+      "last_success": "2026-12-17T12:59:05.775537+00:00",
       "matched": 0,
       "category_counts": {
         "ATP Challenger 50": 4
@@ -26,7 +26,7 @@
     "Official stage discovery": {
       "state": "official pages checked; targeted fallback and diagnostics",
       "matched": 0,
-      "detail": "44 unique pages attempted; 37 accessible. New or changed stage records: 0.",
+      "detail": "44 unique pages attempted; 40 accessible. New or changed stage records: 0.",
       "checks": [
         {
           "tour": "Joint",
@@ -61,7 +61,7 @@
           "name": "Indian Wells",
           "url": "https://bnpparibasopen.com/schedule/competition",
           "diagnostics": {
-            "html_bytes": 251361,
+            "html_bytes": 251347,
             "title": "Competition | BNP Paribas Open",
             "visible_years": [
               "2026",
@@ -87,7 +87,7 @@
           "name": "Indian Wells",
           "url": "https://bnpparibasopen.com/schedule/competition",
           "diagnostics": {
-            "html_bytes": 251361,
+            "html_bytes": 251347,
             "title": "Competition | BNP Paribas Open",
             "visible_years": [
               "2026",
@@ -295,15 +295,55 @@
           "tour": "ATP",
           "name": "Madrid",
           "url": "https://mutuamadridopen.com/",
-          "state": "unavailable",
-          "detail": "HTTPSConnectionPool(host='mutuamadridopen.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='mutuamadridope"
+          "diagnostics": {
+            "html_bytes": 510101,
+            "title": "Inicio - Mutua Madrid Open",
+            "visible_years": [
+              "2023",
+              "2024",
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "19 ABRIL 2 MAYO 2027",
+              "19 ABRIL - 2 MAYO 2027",
+              "ENTRADAS2027",
+              "El Mutua Madrid Open Sub-16 presenta su calendario para la temporada 2026-2027"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
         },
         {
           "tour": "WTA",
           "name": "Madrid",
           "url": "https://mutuamadridopen.com/",
-          "state": "unavailable",
-          "detail": "HTTPSConnectionPool(host='mutuamadridopen.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='mutuamadridope"
+          "diagnostics": {
+            "html_bytes": 510101,
+            "title": "Inicio - Mutua Madrid Open",
+            "visible_years": [
+              "2023",
+              "2024",
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "19 ABRIL 2 MAYO 2027",
+              "19 ABRIL - 2 MAYO 2027",
+              "ENTRADAS2027",
+              "El Mutua Madrid Open Sub-16 presenta su calendario para la temporada 2026-2027"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
         },
         {
           "tour": "ATP",
@@ -344,7 +384,7 @@
           "name": "Toronto",
           "url": "https://nationalbankopen.com/",
           "diagnostics": {
-            "html_bytes": 184884,
+            "html_bytes": 184766,
             "title": "National Bank Open - Canadian Open Tennis Tournament | Home page My account My account",
             "visible_years": [
               "2026",
@@ -353,9 +393,7 @@
             "relevant_snippets": [
               "The Ultimate Ticket Guide to the 2027 NBO Experience",
               "Get your 2027 WTA Women's Montreal tickets",
-              "Get your 2027 ATP men's Toronto tickets",
-              "Karl Hale Reflects on 2026 National Bank Open in Toronto, Looks Ahead to 2027 Edition",
-              "Memorable 2026 NBO Makes Way for Historic 2027 Edition in Montreal"
+              "Get your 2027 ATP men's Toronto tickets"
             ]
           },
           "evidence": [],
@@ -370,7 +408,7 @@
           "name": "Montreal",
           "url": "https://nationalbankopen.com/",
           "diagnostics": {
-            "html_bytes": 184884,
+            "html_bytes": 184766,
             "title": "National Bank Open - Canadian Open Tennis Tournament | Home page My account My account",
             "visible_years": [
               "2026",
@@ -379,9 +417,7 @@
             "relevant_snippets": [
               "The Ultimate Ticket Guide to the 2027 NBO Experience",
               "Get your 2027 WTA Women's Montreal tickets",
-              "Get your 2027 ATP men's Toronto tickets",
-              "Karl Hale Reflects on 2026 National Bank Open in Toronto, Looks Ahead to 2027 Edition",
-              "Memorable 2026 NBO Makes Way for Historic 2027 Edition in Montreal"
+              "Get your 2027 ATP men's Toronto tickets"
             ]
           },
           "evidence": [],
@@ -440,7 +476,7 @@
           "name": "Shanghai",
           "url": "https://en.rolexshanghaimasters.com/",
           "diagnostics": {
-            "html_bytes": 96193,
+            "html_bytes": 96112,
             "title": "Home | Rolex Shanghai Masters | Tennis",
             "visible_years": [
               "2025",
@@ -462,7 +498,7 @@
           "name": "Paris",
           "url": "https://www.rolexparismasters.com/",
           "diagnostics": {
-            "html_bytes": 204522,
+            "html_bytes": 204985,
             "title": "Accueil | Rolex Paris Masters",
             "visible_years": [
               "2026"
@@ -541,8 +577,8 @@
           "name": "Wuhan",
           "url": "https://www.wuhanopen.com/",
           "diagnostics": {
-            "html_bytes": 166,
-            "title": "",
+            "html_bytes": 86135,
+            "title": "WUHAN OPEN  全系域名",
             "visible_years": [],
             "relevant_snippets": []
           },
@@ -586,7 +622,7 @@
           "name": "Hong Kong",
           "url": "https://www.hktennisopen.hk/",
           "diagnostics": {
-            "html_bytes": 101309,
+            "html_bytes": 101351,
             "title": "Home - Prudential Hong Kong Tennis Open 2026",
             "visible_years": [
               "2020",
@@ -614,7 +650,7 @@
           "name": "Hong Kong",
           "url": "https://www.hktennisopen.hk/",
           "diagnostics": {
-            "html_bytes": 101309,
+            "html_bytes": 101351,
             "title": "Home - Prudential Hong Kong Tennis Open 2026",
             "visible_years": [
               "2020",
@@ -641,15 +677,34 @@
           "tour": "ATP",
           "name": "Rotterdam",
           "url": "https://www.abnamro-open.nl/",
-          "state": "unavailable",
-          "detail": "403 Client Error: Forbidden for url: https://www.abnamro-open.nl/"
+          "diagnostics": {
+            "html_bytes": 161339,
+            "title": "ABN AMRO Open -  ATP 500 Tennis in Ahoy",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "6-14 FEB' 2027 ROTTERDAM AHOYKOOP TICKETS HOSPITALITY",
+              "6-14 FEB' 2027 ROTTERDAM AHOY",
+              "Daag jezelf uit, verbeter je highscore en verover een plek op het leaderboard. Wie weet win jij tickets voor het ABN AMRO Open 2027!",
+              "TALLON GRIEKSPOOR OOK IN 2027 NAAR ABN AMRO OPEN 10 November 2026 - 54e editieTallon Griekspoor neemt van 6 tot en met 14 februari 2027 deel aan het ABN AMRO Open in Rotterdam Ahoy. De Nederlandse tennisser, die onlangs zijn vie...Lees meer",
+              "SPELERSVELD 2027"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
         },
         {
           "tour": "ATP",
           "name": "Dallas",
           "url": "https://www.dallasopen.com/",
           "diagnostics": {
-            "html_bytes": 114493,
+            "html_bytes": 114412,
             "title": "Home | Nexo Dallas Open | Tennis",
             "visible_years": [
               "2026",
@@ -699,7 +754,7 @@
           "name": "Acapulco",
           "url": "https://abiertomexicanodetenis.com/",
           "diagnostics": {
-            "html_bytes": 275104,
+            "html_bytes": 274426,
             "title": "¡Disfruta de grandes partidos de tenis en AMT 2027! - Abierto Mexicano de Tenis",
             "visible_years": [
               "2025",
@@ -771,7 +826,7 @@
           "name": "Munich",
           "url": "https://www.bmwopen.de/",
           "diagnostics": {
-            "html_bytes": 223111,
+            "html_bytes": 223988,
             "title": "BMW Open – München | ATP 500",
             "visible_years": [
               "2026",
@@ -816,7 +871,7 @@
           "name": "London Queens",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188339,
+            "html_bytes": 188343,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
@@ -840,7 +895,7 @@
           "name": "London Queens",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188339,
+            "html_bytes": 188343,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
@@ -864,7 +919,7 @@
           "name": "Eastbourne",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188339,
+            "html_bytes": 188343,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
@@ -888,7 +943,7 @@
           "name": "Eastbourne",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188339,
+            "html_bytes": 188343,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
@@ -912,7 +967,7 @@
           "name": "Washington",
           "url": "https://www.mubadalacitidcopen.com/",
           "diagnostics": {
-            "html_bytes": 163050,
+            "html_bytes": 163029,
             "title": "Home | Mubadala DC Open | Tennis",
             "visible_years": [
               "2026",
@@ -937,7 +992,7 @@
           "name": "Washington",
           "url": "https://www.mubadalacitidcopen.com/",
           "diagnostics": {
-            "html_bytes": 163050,
+            "html_bytes": 163029,
             "title": "Home | Mubadala DC Open | Tennis",
             "visible_years": [
               "2026",
@@ -962,7 +1017,7 @@
           "name": "Basel",
           "url": "https://www.swissindoorsbasel.ch/",
           "diagnostics": {
-            "html_bytes": 310810,
+            "html_bytes": 310812,
             "title": "Startseite - Swiss Indoors Basel · Swiss Indoors Basel",
             "visible_years": [
               "2026",
@@ -1127,7 +1182,7 @@
           "name": "Houston",
           "url": "https://mensclaycourt.com/",
           "diagnostics": {
-            "html_bytes": 212780,
+            "html_bytes": 213793,
             "title": "U.S. Men's Clay Court Championship",
             "visible_years": [
               "2026",
@@ -1179,15 +1234,27 @@
           "tour": "ATP",
           "name": "Gstaad",
           "url": "https://swissopengstaad.ch/",
-          "state": "unavailable",
-          "detail": "HTTPSConnectionPool(host='swissopengstaad.ch', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='swissopengstaad."
+          "diagnostics": {
+            "html_bytes": 162122,
+            "title": "Home - Swiss Open Gstaad",
+            "visible_years": [
+              "2027"
+            ],
+            "relevant_snippets": []
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
         },
         {
           "tour": "ATP",
           "name": "Winston-Salem",
           "url": "https://www.winstonsalemopen.com/",
           "diagnostics": {
-            "html_bytes": 119683,
+            "html_bytes": 119602,
             "title": "Home | Winston-Salem Open | Tennis",
             "visible_years": [
               "2026",
@@ -1209,7 +1276,7 @@
           "name": "Stockholm",
           "url": "https://stockholmopen.se/",
           "diagnostics": {
-            "html_bytes": 91578,
+            "html_bytes": 91497,
             "title": "Home | Stockholm Open | Tennis",
             "visible_years": [
               "2021",
