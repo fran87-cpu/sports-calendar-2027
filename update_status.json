@@ -1,21 +1,21 @@
 {
-  "last_attempt": "2026-12-17T12:59:05.775537+00:00",
+  "last_attempt": "2026-12-18T12:41:48.415621+00:00",
   "sources": {
     "ATP": {
       "state": "checked secondary source",
       "matched": 54,
       "unmatched": [],
-      "last_success": "2026-12-17T12:59:05.775537+00:00"
+      "last_success": "2026-12-18T12:41:48.415621+00:00"
     },
     "WTA": {
       "state": "checked secondary source",
       "matched": 48,
       "unmatched": [],
-      "last_success": "2026-12-17T12:59:05.775537+00:00"
+      "last_success": "2026-12-18T12:41:48.415621+00:00"
     },
     "Challenger 175": {
       "state": "secondary calendar checked; partial coverage",
-      "last_success": "2026-12-17T12:59:05.775537+00:00",
+      "last_success": "2026-12-18T12:41:48.415621+00:00",
       "matched": 0,
       "category_counts": {
         "ATP Challenger 50": 4
@@ -33,7 +33,7 @@
           "name": "Australian Open",
           "url": "https://ausopen.com/articles/news/australian-open-2027-dates-announced",
           "diagnostics": {
-            "html_bytes": 70153,
+            "html_bytes": 70152,
             "title": "Australian Open 2027 dates announced | AO Australian Open Logo",
             "visible_years": [
               "2025",
@@ -61,7 +61,7 @@
           "name": "Indian Wells",
           "url": "https://bnpparibasopen.com/schedule/competition",
           "diagnostics": {
-            "html_bytes": 251347,
+            "html_bytes": 253033,
             "title": "Competition | BNP Paribas Open",
             "visible_years": [
               "2026",
@@ -87,7 +87,7 @@
           "name": "Indian Wells",
           "url": "https://bnpparibasopen.com/schedule/competition",
           "diagnostics": {
-            "html_bytes": 251347,
+            "html_bytes": 253033,
             "title": "Competition | BNP Paribas Open",
             "visible_years": [
               "2026",
@@ -113,7 +113,7 @@
           "name": "Auckland",
           "url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
           "diagnostics": {
-            "html_bytes": 50894,
+            "html_bytes": 51322,
             "title": "Frequently asked Questions | ASB Classic | Tennis",
             "visible_years": [
               "2026",
@@ -137,7 +137,7 @@
           "name": "Auckland",
           "url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
           "diagnostics": {
-            "html_bytes": 50894,
+            "html_bytes": 51322,
             "title": "Frequently asked Questions | ASB Classic | Tennis",
             "visible_years": [
               "2026",
@@ -195,7 +195,7 @@
           "name": "Roland Garros",
           "url": "https://www.rolandgarros.com/en-us/",
           "diagnostics": {
-            "html_bytes": 880658,
+            "html_bytes": 880676,
             "title": "Roland-Garros 2027 - The official site",
             "visible_years": [
               "2022",
@@ -384,7 +384,7 @@
           "name": "Toronto",
           "url": "https://nationalbankopen.com/",
           "diagnostics": {
-            "html_bytes": 184766,
+            "html_bytes": 185121,
             "title": "National Bank Open - Canadian Open Tennis Tournament | Home page My account My account",
             "visible_years": [
               "2026",
@@ -393,7 +393,8 @@
             "relevant_snippets": [
               "The Ultimate Ticket Guide to the 2027 NBO Experience",
               "Get your 2027 WTA Women's Montreal tickets",
-              "Get your 2027 ATP men's Toronto tickets"
+              "Get your 2027 ATP men's Toronto tickets",
+              "Karl Hale Reflects on 2026 National Bank Open in Toronto, Looks Ahead to 2027 Edition"
             ]
           },
           "evidence": [],
@@ -408,7 +409,7 @@
           "name": "Montreal",
           "url": "https://nationalbankopen.com/",
           "diagnostics": {
-            "html_bytes": 184766,
+            "html_bytes": 185121,
             "title": "National Bank Open - Canadian Open Tennis Tournament | Home page My account My account",
             "visible_years": [
               "2026",
@@ -417,7 +418,8 @@
             "relevant_snippets": [
               "The Ultimate Ticket Guide to the 2027 NBO Experience",
               "Get your 2027 WTA Women's Montreal tickets",
-              "Get your 2027 ATP men's Toronto tickets"
+              "Get your 2027 ATP men's Toronto tickets",
+              "Karl Hale Reflects on 2026 National Bank Open in Toronto, Looks Ahead to 2027 Edition"
             ]
           },
           "evidence": [],
@@ -476,13 +478,14 @@
           "name": "Shanghai",
           "url": "https://en.rolexshanghaimasters.com/",
           "diagnostics": {
-            "html_bytes": 96112,
+            "html_bytes": 96066,
             "title": "Home | Rolex Shanghai Masters | Tennis",
             "visible_years": [
               "2025",
               "2026"
             ],
             "relevant_snippets": [
+              "Spaniard qualified for the Nitto ATP Finals in his first year on Tour",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
           },
@@ -498,7 +501,7 @@
           "name": "Paris",
           "url": "https://www.rolexparismasters.com/",
           "diagnostics": {
-            "html_bytes": 204985,
+            "html_bytes": 205225,
             "title": "Accueil | Rolex Paris Masters",
             "visible_years": [
               "2026"
@@ -622,7 +625,7 @@
           "name": "Hong Kong",
           "url": "https://www.hktennisopen.hk/",
           "diagnostics": {
-            "html_bytes": 101351,
+            "html_bytes": 101309,
             "title": "Home - Prudential Hong Kong Tennis Open 2026",
             "visible_years": [
               "2020",
@@ -650,7 +653,7 @@
           "name": "Hong Kong",
           "url": "https://www.hktennisopen.hk/",
           "diagnostics": {
-            "html_bytes": 101351,
+            "html_bytes": 101309,
             "title": "Home - Prudential Hong Kong Tennis Open 2026",
             "visible_years": [
               "2020",
@@ -678,7 +681,7 @@
           "name": "Rotterdam",
           "url": "https://www.abnamro-open.nl/",
           "diagnostics": {
-            "html_bytes": 161339,
+            "html_bytes": 161338,
             "title": "ABN AMRO Open -  ATP 500 Tennis in Ahoy",
             "visible_years": [
               "2026",
@@ -704,7 +707,7 @@
           "name": "Dallas",
           "url": "https://www.dallasopen.com/",
           "diagnostics": {
-            "html_bytes": 114412,
+            "html_bytes": 114366,
             "title": "Home | Nexo Dallas Open | Tennis",
             "visible_years": [
               "2026",
@@ -713,6 +716,7 @@
             "relevant_snippets": [
               "Join the fun and follow along with all the theme nights and special events at the 2027 Nexo Dallas Open",
               "Enjoy the 2027 Dallas Open from the best seats in the house with the most exclusive and elevated amenities. Get your premium seats today!",
+              "Spaniard qualified for the Nitto ATP Finals in his first year on Tour",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
           },
@@ -728,7 +732,7 @@
           "name": "Rio de Janeiro",
           "url": "https://rioopen.com/",
           "diagnostics": {
-            "html_bytes": 118956,
+            "html_bytes": 118541,
             "title": "Home | Rio Open | Tennis",
             "visible_years": [
               "2026",
@@ -754,7 +758,7 @@
           "name": "Acapulco",
           "url": "https://abiertomexicanodetenis.com/",
           "diagnostics": {
-            "html_bytes": 274426,
+            "html_bytes": 274046,
             "title": "¡Disfruta de grandes partidos de tenis en AMT 2027! - Abierto Mexicano de Tenis",
             "visible_years": [
               "2025",
@@ -871,14 +875,13 @@
           "name": "London Queens",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188343,
+            "html_bytes": 188129,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
-              "The Davis Cup by Generali returns to London in February as the Lexus GB team take on Peru at the Copper Box Arena in the first round of the 2027 Qualifiers.",
               "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed",
               "Find out when you can buy tickets for Great Britain vs Peru in the 2027 Davis Cup Qualifiers at London's Copper Box Arena, including Priority Window access."
             ]
@@ -895,14 +898,13 @@
           "name": "London Queens",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188343,
+            "html_bytes": 188129,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
-              "The Davis Cup by Generali returns to London in February as the Lexus GB team take on Peru at the Copper Box Arena in the first round of the 2027 Qualifiers.",
               "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed",
               "Find out when you can buy tickets for Great Britain vs Peru in the 2027 Davis Cup Qualifiers at London's Copper Box Arena, including Priority Window access."
             ]
@@ -919,14 +921,13 @@
           "name": "Eastbourne",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188343,
+            "html_bytes": 188129,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
-              "The Davis Cup by Generali returns to London in February as the Lexus GB team take on Peru at the Copper Box Arena in the first round of the 2027 Qualifiers.",
               "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed",
               "Find out when you can buy tickets for Great Britain vs Peru in the 2027 Davis Cup Qualifiers at London's Copper Box Arena, including Priority Window access."
             ]
@@ -943,14 +944,13 @@
           "name": "Eastbourne",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188343,
+            "html_bytes": 188129,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
-              "The Davis Cup by Generali returns to London in February as the Lexus GB team take on Peru at the Copper Box Arena in the first round of the 2027 Qualifiers.",
               "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed",
               "Find out when you can buy tickets for Great Britain vs Peru in the 2027 Davis Cup Qualifiers at London's Copper Box Arena, including Priority Window access."
             ]
@@ -967,7 +967,7 @@
           "name": "Washington",
           "url": "https://www.mubadalacitidcopen.com/",
           "diagnostics": {
-            "html_bytes": 163029,
+            "html_bytes": 162770,
             "title": "Home | Mubadala DC Open | Tennis",
             "visible_years": [
               "2026",
@@ -975,8 +975,8 @@
             ],
             "relevant_snippets": [
               "July 24 - August 1 2027",
+              "Spaniard qualified for the Nitto ATP Finals in his first year on Tour",
               "Hunter, Burel receive wild cards for 2027 Australian Open",
-              "Collins eyes 2027 return with 'passion, energy and a little bit of sass'",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
           },
@@ -992,7 +992,7 @@
           "name": "Washington",
           "url": "https://www.mubadalacitidcopen.com/",
           "diagnostics": {
-            "html_bytes": 163029,
+            "html_bytes": 162770,
             "title": "Home | Mubadala DC Open | Tennis",
             "visible_years": [
               "2026",
@@ -1000,8 +1000,8 @@
             ],
             "relevant_snippets": [
               "July 24 - August 1 2027",
+              "Spaniard qualified for the Nitto ATP Finals in his first year on Tour",
               "Hunter, Burel receive wild cards for 2027 Australian Open",
-              "Collins eyes 2027 return with 'passion, energy and a little bit of sass'",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
           },
@@ -1017,7 +1017,7 @@
           "name": "Basel",
           "url": "https://www.swissindoorsbasel.ch/",
           "diagnostics": {
-            "html_bytes": 310812,
+            "html_bytes": 310809,
             "title": "Startseite - Swiss Indoors Basel · Swiss Indoors Basel",
             "visible_years": [
               "2026",
@@ -1090,7 +1090,7 @@
           "name": "Stuttgart",
           "url": "https://www.porsche-tennis.com/",
           "diagnostics": {
-            "html_bytes": 37343,
+            "html_bytes": 37477,
             "title": "Home - Porsche Tennis Grand Prix - Dr. Ing. h.c. F. Porsche AG",
             "visible_years": [
               "2026",
@@ -1182,7 +1182,7 @@
           "name": "Houston",
           "url": "https://mensclaycourt.com/",
           "diagnostics": {
-            "html_bytes": 213793,
+            "html_bytes": 221700,
             "title": "U.S. Men's Clay Court Championship",
             "visible_years": [
               "2026",
@@ -1235,7 +1235,7 @@
           "name": "Gstaad",
           "url": "https://swissopengstaad.ch/",
           "diagnostics": {
-            "html_bytes": 162122,
+            "html_bytes": 162123,
             "title": "Home - Swiss Open Gstaad",
             "visible_years": [
               "2027"
@@ -1254,13 +1254,14 @@
           "name": "Winston-Salem",
           "url": "https://www.winstonsalemopen.com/",
           "diagnostics": {
-            "html_bytes": 119602,
+            "html_bytes": 119556,
             "title": "Home | Winston-Salem Open | Tennis",
             "visible_years": [
               "2026",
               "2029"
             ],
             "relevant_snippets": [
+              "Spaniard qualified for the Nitto ATP Finals in his first year on Tour",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
           },
@@ -1276,7 +1277,7 @@
           "name": "Stockholm",
           "url": "https://stockholmopen.se/",
           "diagnostics": {
-            "html_bytes": 91497,
+            "html_bytes": 91451,
             "title": "Home | Stockholm Open | Tennis",
             "visible_years": [
               "2021",
@@ -1285,7 +1286,8 @@
             ],
             "relevant_snippets": [
               "Presentkort och förtur till 2027",
-              "Köp ett presentkort och få förtur till biljettsläppet 2027"
+              "Köp ett presentkort och få förtur till biljettsläppet 2027",
+              "Spaniard qualified for the Nitto ATP Finals in his first year on Tour"
             ]
           },
           "evidence": [],
