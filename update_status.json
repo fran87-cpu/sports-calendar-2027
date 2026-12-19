@@ -1,21 +1,21 @@
 {
-  "last_attempt": "2026-12-18T12:41:48.415621+00:00",
+  "last_attempt": "2026-12-19T12:00:26.009764+00:00",
   "sources": {
     "ATP": {
       "state": "checked secondary source",
       "matched": 54,
       "unmatched": [],
-      "last_success": "2026-12-18T12:41:48.415621+00:00"
+      "last_success": "2026-12-19T12:00:26.009764+00:00"
     },
     "WTA": {
       "state": "checked secondary source",
       "matched": 48,
       "unmatched": [],
-      "last_success": "2026-12-18T12:41:48.415621+00:00"
+      "last_success": "2026-12-19T12:00:26.009764+00:00"
     },
     "Challenger 175": {
       "state": "secondary calendar checked; partial coverage",
-      "last_success": "2026-12-18T12:41:48.415621+00:00",
+      "last_success": "2026-12-19T12:00:26.009764+00:00",
       "matched": 0,
       "category_counts": {
         "ATP Challenger 50": 4
@@ -61,7 +61,7 @@
           "name": "Indian Wells",
           "url": "https://bnpparibasopen.com/schedule/competition",
           "diagnostics": {
-            "html_bytes": 253033,
+            "html_bytes": 253047,
             "title": "Competition | BNP Paribas Open",
             "visible_years": [
               "2026",
@@ -87,7 +87,7 @@
           "name": "Indian Wells",
           "url": "https://bnpparibasopen.com/schedule/competition",
           "diagnostics": {
-            "html_bytes": 253033,
+            "html_bytes": 253047,
             "title": "Competition | BNP Paribas Open",
             "visible_years": [
               "2026",
@@ -195,7 +195,7 @@
           "name": "Roland Garros",
           "url": "https://www.rolandgarros.com/en-us/",
           "diagnostics": {
-            "html_bytes": 880676,
+            "html_bytes": 880699,
             "title": "Roland-Garros 2027 - The official site",
             "visible_years": [
               "2022",
@@ -434,7 +434,7 @@
           "name": "Cincinnati",
           "url": "https://cincinnatiopen.com/",
           "diagnostics": {
-            "html_bytes": 347595,
+            "html_bytes": 349077,
             "title": "Home - Cincinnati Open cincyLogo",
             "visible_years": [
               "2026",
@@ -456,7 +456,7 @@
           "name": "Cincinnati",
           "url": "https://cincinnatiopen.com/",
           "diagnostics": {
-            "html_bytes": 347595,
+            "html_bytes": 349077,
             "title": "Home - Cincinnati Open cincyLogo",
             "visible_years": [
               "2026",
@@ -478,14 +478,13 @@
           "name": "Shanghai",
           "url": "https://en.rolexshanghaimasters.com/",
           "diagnostics": {
-            "html_bytes": 96066,
+            "html_bytes": 96095,
             "title": "Home | Rolex Shanghai Masters | Tennis",
             "visible_years": [
               "2025",
               "2026"
             ],
             "relevant_snippets": [
-              "Spaniard qualified for the Nitto ATP Finals in his first year on Tour",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
           },
@@ -501,7 +500,7 @@
           "name": "Paris",
           "url": "https://www.rolexparismasters.com/",
           "diagnostics": {
-            "html_bytes": 205225,
+            "html_bytes": 204825,
             "title": "Accueil | Rolex Paris Masters",
             "visible_years": [
               "2026"
@@ -539,15 +538,13 @@
           "name": "Dubai",
           "url": "https://dubaidutyfreetennischampionships.com/",
           "diagnostics": {
-            "html_bytes": 235970,
+            "html_bytes": 240610,
             "title": "Dubai Duty Free Tennis Championships footer-logos-ddf footer-logos-rolex",
             "visible_years": [
               "2026",
               "2027"
             ],
-            "relevant_snippets": [
-              "Tickets for 2027 coming soon"
-            ]
+            "relevant_snippets": []
           },
           "evidence": [],
           "stage_results": {
@@ -681,7 +678,7 @@
           "name": "Rotterdam",
           "url": "https://www.abnamro-open.nl/",
           "diagnostics": {
-            "html_bytes": 161338,
+            "html_bytes": 161357,
             "title": "ABN AMRO Open -  ATP 500 Tennis in Ahoy",
             "visible_years": [
               "2026",
@@ -691,7 +688,6 @@
               "6-14 FEB' 2027 ROTTERDAM AHOYKOOP TICKETS HOSPITALITY",
               "6-14 FEB' 2027 ROTTERDAM AHOY",
               "Daag jezelf uit, verbeter je highscore en verover een plek op het leaderboard. Wie weet win jij tickets voor het ABN AMRO Open 2027!",
-              "TALLON GRIEKSPOOR OOK IN 2027 NAAR ABN AMRO OPEN 10 November 2026 - 54e editieTallon Griekspoor neemt van 6 tot en met 14 februari 2027 deel aan het ABN AMRO Open in Rotterdam Ahoy. De Nederlandse tennisser, die onlangs zijn vie...Lees meer",
               "SPELERSVELD 2027"
             ]
           },
@@ -707,7 +703,7 @@
           "name": "Dallas",
           "url": "https://www.dallasopen.com/",
           "diagnostics": {
-            "html_bytes": 114366,
+            "html_bytes": 114395,
             "title": "Home | Nexo Dallas Open | Tennis",
             "visible_years": [
               "2026",
@@ -716,7 +712,6 @@
             "relevant_snippets": [
               "Join the fun and follow along with all the theme nights and special events at the 2027 Nexo Dallas Open",
               "Enjoy the 2027 Dallas Open from the best seats in the house with the most exclusive and elevated amenities. Get your premium seats today!",
-              "Spaniard qualified for the Nitto ATP Finals in his first year on Tour",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
           },
@@ -781,15 +776,13 @@
           "name": "Dubai",
           "url": "https://dubaidutyfreetennischampionships.com/",
           "diagnostics": {
-            "html_bytes": 235970,
+            "html_bytes": 240610,
             "title": "Dubai Duty Free Tennis Championships footer-logos-ddf footer-logos-rolex",
             "visible_years": [
               "2026",
               "2027"
             ],
-            "relevant_snippets": [
-              "Tickets for 2027 coming soon"
-            ]
+            "relevant_snippets": []
           },
           "evidence": [],
           "stage_results": {
@@ -875,7 +868,7 @@
           "name": "London Queens",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188129,
+            "html_bytes": 188318,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
@@ -898,7 +891,7 @@
           "name": "London Queens",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188129,
+            "html_bytes": 188318,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
@@ -921,7 +914,7 @@
           "name": "Eastbourne",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188129,
+            "html_bytes": 188318,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
@@ -944,7 +937,7 @@
           "name": "Eastbourne",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188129,
+            "html_bytes": 188318,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
@@ -967,7 +960,7 @@
           "name": "Washington",
           "url": "https://www.mubadalacitidcopen.com/",
           "diagnostics": {
-            "html_bytes": 162770,
+            "html_bytes": 162859,
             "title": "Home | Mubadala DC Open | Tennis",
             "visible_years": [
               "2026",
@@ -975,8 +968,6 @@
             ],
             "relevant_snippets": [
               "July 24 - August 1 2027",
-              "Spaniard qualified for the Nitto ATP Finals in his first year on Tour",
-              "Hunter, Burel receive wild cards for 2027 Australian Open",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
           },
@@ -992,7 +983,7 @@
           "name": "Washington",
           "url": "https://www.mubadalacitidcopen.com/",
           "diagnostics": {
-            "html_bytes": 162770,
+            "html_bytes": 162859,
             "title": "Home | Mubadala DC Open | Tennis",
             "visible_years": [
               "2026",
@@ -1000,8 +991,6 @@
             ],
             "relevant_snippets": [
               "July 24 - August 1 2027",
-              "Spaniard qualified for the Nitto ATP Finals in his first year on Tour",
-              "Hunter, Burel receive wild cards for 2027 Australian Open",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
           },
@@ -1182,7 +1171,7 @@
           "name": "Houston",
           "url": "https://mensclaycourt.com/",
           "diagnostics": {
-            "html_bytes": 221700,
+            "html_bytes": 221821,
             "title": "U.S. Men's Clay Court Championship",
             "visible_years": [
               "2026",
@@ -1235,7 +1224,7 @@
           "name": "Gstaad",
           "url": "https://swissopengstaad.ch/",
           "diagnostics": {
-            "html_bytes": 162123,
+            "html_bytes": 162122,
             "title": "Home - Swiss Open Gstaad",
             "visible_years": [
               "2027"
@@ -1254,14 +1243,13 @@
           "name": "Winston-Salem",
           "url": "https://www.winstonsalemopen.com/",
           "diagnostics": {
-            "html_bytes": 119556,
+            "html_bytes": 119585,
             "title": "Home | Winston-Salem Open | Tennis",
             "visible_years": [
               "2026",
               "2029"
             ],
             "relevant_snippets": [
-              "Spaniard qualified for the Nitto ATP Finals in his first year on Tour",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
           },
@@ -1277,7 +1265,7 @@
           "name": "Stockholm",
           "url": "https://stockholmopen.se/",
           "diagnostics": {
-            "html_bytes": 91451,
+            "html_bytes": 91480,
             "title": "Home | Stockholm Open | Tennis",
             "visible_years": [
               "2021",
@@ -1286,8 +1274,7 @@
             ],
             "relevant_snippets": [
               "Presentkort och förtur till 2027",
-              "Köp ett presentkort och få förtur till biljettsläppet 2027",
-              "Spaniard qualified for the Nitto ATP Finals in his first year on Tour"
+              "Köp ett presentkort och få förtur till biljettsläppet 2027"
             ]
           },
           "evidence": [],
