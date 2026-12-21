@@ -1,25 +1,23 @@
 {
-  "last_attempt": "2026-12-20T12:11:01.941115+00:00",
+  "last_attempt": "2026-12-21T15:12:51.539775+00:00",
   "sources": {
     "ATP": {
       "state": "checked secondary source",
       "matched": 54,
       "unmatched": [],
-      "last_success": "2026-12-20T12:11:01.941115+00:00"
+      "last_success": "2026-12-21T15:12:51.539775+00:00"
     },
     "WTA": {
       "state": "checked secondary source",
       "matched": 48,
       "unmatched": [],
-      "last_success": "2026-12-20T12:11:01.941115+00:00"
+      "last_success": "2026-12-21T15:12:51.539775+00:00"
     },
     "Challenger 175": {
       "state": "secondary calendar checked; partial coverage",
-      "last_success": "2026-12-20T12:11:01.941115+00:00",
+      "last_success": "2026-12-21T15:12:51.539775+00:00",
       "matched": 0,
-      "category_counts": {
-        "ATP Challenger 50": 4
-      },
+      "category_counts": {},
       "detail": "22 dated 2027 Challenger rows inspected; 0 explicitly classified 175. Missing events are not deleted.",
       "watchlist": "Bordeaux: 10–16 May 2027 announced; 2027 category pending verification. https://tournoi-primrosebordeaux.com/"
     },
@@ -33,7 +31,7 @@
           "name": "Australian Open",
           "url": "https://ausopen.com/articles/news/australian-open-2027-dates-announced",
           "diagnostics": {
-            "html_bytes": 70152,
+            "html_bytes": 68796,
             "title": "Australian Open 2027 dates announced | AO Australian Open Logo",
             "visible_years": [
               "2025",
@@ -195,7 +193,7 @@
           "name": "Roland Garros",
           "url": "https://www.rolandgarros.com/en-us/",
           "diagnostics": {
-            "html_bytes": 880699,
+            "html_bytes": 878756,
             "title": "Roland-Garros 2027 - The official site",
             "visible_years": [
               "2022",
@@ -478,7 +476,7 @@
           "name": "Shanghai",
           "url": "https://en.rolexshanghaimasters.com/",
           "diagnostics": {
-            "html_bytes": 96111,
+            "html_bytes": 96112,
             "title": "Home | Rolex Shanghai Masters | Tennis",
             "visible_years": [
               "2025",
@@ -500,7 +498,7 @@
           "name": "Paris",
           "url": "https://www.rolexparismasters.com/",
           "diagnostics": {
-            "html_bytes": 205225,
+            "html_bytes": 204985,
             "title": "Accueil | Rolex Paris Masters",
             "visible_years": [
               "2026"
@@ -519,12 +517,15 @@
           "name": "Doha",
           "url": "https://www.qatartennis.org/",
           "diagnostics": {
-            "html_bytes": 178441,
+            "html_bytes": 152500,
             "title": "",
             "visible_years": [
-              "2025"
+              "2025",
+              "2026"
             ],
-            "relevant_snippets": []
+            "relevant_snippets": [
+              "Local Events 2026 - 2027"
+            ]
           },
           "evidence": [],
           "stage_results": {
@@ -678,7 +679,7 @@
           "name": "Rotterdam",
           "url": "https://www.abnamro-open.nl/",
           "diagnostics": {
-            "html_bytes": 161357,
+            "html_bytes": 161355,
             "title": "ABN AMRO Open -  ATP 500 Tennis in Ahoy",
             "visible_years": [
               "2026",
@@ -703,7 +704,7 @@
           "name": "Dallas",
           "url": "https://www.dallasopen.com/",
           "diagnostics": {
-            "html_bytes": 114411,
+            "html_bytes": 114412,
             "title": "Home | Nexo Dallas Open | Tennis",
             "visible_years": [
               "2026",
@@ -727,17 +728,17 @@
           "name": "Rio de Janeiro",
           "url": "https://rioopen.com/",
           "diagnostics": {
-            "html_bytes": 118541,
+            "html_bytes": 118705,
             "title": "Home | Rio Open | Tennis",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
-              "A 100 dias do Rio Open 2027, torneio tem ingressos esgotados e prepara maior edição de sua história",
-              "Rio Open confirma Musetti para a edição 2027",
-              "Rio Open confirma João Fonseca em 2027",
               "Rio Open apresenta coleção oficial 2027 com mais de 70 novidades",
+              "A 100 dias do Rio Open 2027, torneio tem ingressos esgotados e prepara maior edição de sua história",
+              "Rio Open confirma João Fonseca em 2027",
+              "Rio Open confirma Musetti para a edição 2027",
               "Destaques do Rio Open 2027"
             ]
           },
@@ -868,13 +869,15 @@
           "name": "London Queens",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188318,
+            "html_bytes": 188234,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
+              "Billie Jean King Cup 2027: Great Britain draw Brazil at home in Qualifiers",
+              "The Lexus Great Britain Billie Jean King Cup team will host Brazil in the 2027 Qualifiers from 9-10 April.",
               "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed",
               "Find out when you can buy tickets for Great Britain vs Peru in the 2027 Davis Cup Qualifiers at London's Copper Box Arena, including Priority Window access."
             ]
@@ -891,13 +894,15 @@
           "name": "London Queens",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188318,
+            "html_bytes": 188234,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
+              "Billie Jean King Cup 2027: Great Britain draw Brazil at home in Qualifiers",
+              "The Lexus Great Britain Billie Jean King Cup team will host Brazil in the 2027 Qualifiers from 9-10 April.",
               "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed",
               "Find out when you can buy tickets for Great Britain vs Peru in the 2027 Davis Cup Qualifiers at London's Copper Box Arena, including Priority Window access."
             ]
@@ -914,13 +919,15 @@
           "name": "Eastbourne",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188318,
+            "html_bytes": 188234,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
+              "Billie Jean King Cup 2027: Great Britain draw Brazil at home in Qualifiers",
+              "The Lexus Great Britain Billie Jean King Cup team will host Brazil in the 2027 Qualifiers from 9-10 April.",
               "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed",
               "Find out when you can buy tickets for Great Britain vs Peru in the 2027 Davis Cup Qualifiers at London's Copper Box Arena, including Priority Window access."
             ]
@@ -937,13 +944,15 @@
           "name": "Eastbourne",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188318,
+            "html_bytes": 188234,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
+              "Billie Jean King Cup 2027: Great Britain draw Brazil at home in Qualifiers",
+              "The Lexus Great Britain Billie Jean King Cup team will host Brazil in the 2027 Qualifiers from 9-10 April.",
               "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed",
               "Find out when you can buy tickets for Great Britain vs Peru in the 2027 Davis Cup Qualifiers at London's Copper Box Arena, including Priority Window access."
             ]
@@ -960,7 +969,7 @@
           "name": "Washington",
           "url": "https://www.mubadalacitidcopen.com/",
           "diagnostics": {
-            "html_bytes": 162875,
+            "html_bytes": 162714,
             "title": "Home | Mubadala DC Open | Tennis",
             "visible_years": [
               "2026",
@@ -968,6 +977,7 @@
             ],
             "relevant_snippets": [
               "July 24 - August 1 2027",
+              "WTA Tour sets new records in 2026, sets ambitious growth strategy for 2027",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
           },
@@ -983,7 +993,7 @@
           "name": "Washington",
           "url": "https://www.mubadalacitidcopen.com/",
           "diagnostics": {
-            "html_bytes": 162875,
+            "html_bytes": 162714,
             "title": "Home | Mubadala DC Open | Tennis",
             "visible_years": [
               "2026",
@@ -991,6 +1001,7 @@
             ],
             "relevant_snippets": [
               "July 24 - August 1 2027",
+              "WTA Tour sets new records in 2026, sets ambitious growth strategy for 2027",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
           },
@@ -1006,7 +1017,7 @@
           "name": "Basel",
           "url": "https://www.swissindoorsbasel.ch/",
           "diagnostics": {
-            "html_bytes": 310809,
+            "html_bytes": 310808,
             "title": "Startseite - Swiss Indoors Basel · Swiss Indoors Basel",
             "visible_years": [
               "2026",
@@ -1053,7 +1064,7 @@
           "name": "Charleston",
           "url": "https://www.creditonecharlestonopen.com/",
           "diagnostics": {
-            "html_bytes": 101799,
+            "html_bytes": 101800,
             "title": "Credit One Charleston Open",
             "visible_years": [
               "2024",
@@ -1171,7 +1182,7 @@
           "name": "Houston",
           "url": "https://mensclaycourt.com/",
           "diagnostics": {
-            "html_bytes": 221830,
+            "html_bytes": 221821,
             "title": "U.S. Men's Clay Court Championship",
             "visible_years": [
               "2026",
@@ -1243,7 +1254,7 @@
           "name": "Winston-Salem",
           "url": "https://www.winstonsalemopen.com/",
           "diagnostics": {
-            "html_bytes": 119601,
+            "html_bytes": 119602,
             "title": "Home | Winston-Salem Open | Tennis",
             "visible_years": [
               "2026",
@@ -1265,7 +1276,7 @@
           "name": "Stockholm",
           "url": "https://stockholmopen.se/",
           "diagnostics": {
-            "html_bytes": 91496,
+            "html_bytes": 91497,
             "title": "Home | Stockholm Open | Tennis",
             "visible_years": [
               "2021",
@@ -1303,8 +1314,8 @@
       "url": "https://www.wtatennis.com/tournaments/2026"
     },
     "Challenger 175 2026": {
-      "state": "secondary calendar checked",
-      "matched": 0
+      "state": "pending; retained snapshot",
+      "detail": "No supported explicitly dated Challenger rows; snapshot retained"
     },
     "Official stages 2026": {
       "state": "official pages checked; targeted fallback and diagnostics",
