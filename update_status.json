@@ -1,21 +1,21 @@
 {
-  "last_attempt": "2026-12-21T15:12:51.539775+00:00",
+  "last_attempt": "2026-12-22T13:57:32.252675+00:00",
   "sources": {
     "ATP": {
       "state": "checked secondary source",
       "matched": 54,
       "unmatched": [],
-      "last_success": "2026-12-21T15:12:51.539775+00:00"
+      "last_success": "2026-12-22T13:57:32.252675+00:00"
     },
     "WTA": {
       "state": "checked secondary source",
       "matched": 48,
       "unmatched": [],
-      "last_success": "2026-12-21T15:12:51.539775+00:00"
+      "last_success": "2026-12-22T13:57:32.252675+00:00"
     },
     "Challenger 175": {
       "state": "secondary calendar checked; partial coverage",
-      "last_success": "2026-12-21T15:12:51.539775+00:00",
+      "last_success": "2026-12-22T13:57:32.252675+00:00",
       "matched": 0,
       "category_counts": {},
       "detail": "22 dated 2027 Challenger rows inspected; 0 explicitly classified 175. Missing events are not deleted.",
@@ -59,7 +59,7 @@
           "name": "Indian Wells",
           "url": "https://bnpparibasopen.com/schedule/competition",
           "diagnostics": {
-            "html_bytes": 253047,
+            "html_bytes": 253213,
             "title": "Competition | BNP Paribas Open",
             "visible_years": [
               "2026",
@@ -85,7 +85,7 @@
           "name": "Indian Wells",
           "url": "https://bnpparibasopen.com/schedule/competition",
           "diagnostics": {
-            "html_bytes": 253047,
+            "html_bytes": 253213,
             "title": "Competition | BNP Paribas Open",
             "visible_years": [
               "2026",
@@ -193,7 +193,7 @@
           "name": "Roland Garros",
           "url": "https://www.rolandgarros.com/en-us/",
           "diagnostics": {
-            "html_bytes": 878756,
+            "html_bytes": 874586,
             "title": "Roland-Garros 2027 - The official site",
             "visible_years": [
               "2022",
@@ -271,7 +271,7 @@
           "name": "Monte-Carlo",
           "url": "https://montecarlotennismasters.com/",
           "diagnostics": {
-            "html_bytes": 106209,
+            "html_bytes": 106208,
             "title": "Accueil - Rolex Monte-Carlo Masters",
             "visible_years": [
               "2026",
@@ -432,7 +432,7 @@
           "name": "Cincinnati",
           "url": "https://cincinnatiopen.com/",
           "diagnostics": {
-            "html_bytes": 349077,
+            "html_bytes": 349084,
             "title": "Home - Cincinnati Open cincyLogo",
             "visible_years": [
               "2026",
@@ -454,7 +454,7 @@
           "name": "Cincinnati",
           "url": "https://cincinnatiopen.com/",
           "diagnostics": {
-            "html_bytes": 349077,
+            "html_bytes": 349084,
             "title": "Home - Cincinnati Open cincyLogo",
             "visible_years": [
               "2026",
@@ -476,7 +476,7 @@
           "name": "Shanghai",
           "url": "https://en.rolexshanghaimasters.com/",
           "diagnostics": {
-            "html_bytes": 96112,
+            "html_bytes": 96023,
             "title": "Home | Rolex Shanghai Masters | Tennis",
             "visible_years": [
               "2025",
@@ -498,7 +498,7 @@
           "name": "Paris",
           "url": "https://www.rolexparismasters.com/",
           "diagnostics": {
-            "html_bytes": 204985,
+            "html_bytes": 205225,
             "title": "Accueil | Rolex Paris Masters",
             "visible_years": [
               "2026"
@@ -539,7 +539,7 @@
           "name": "Dubai",
           "url": "https://dubaidutyfreetennischampionships.com/",
           "diagnostics": {
-            "html_bytes": 240628,
+            "html_bytes": 240896,
             "title": "Dubai Duty Free Tennis Championships footer-logos-ddf footer-logos-rolex",
             "visible_years": [
               "2026",
@@ -679,7 +679,7 @@
           "name": "Rotterdam",
           "url": "https://www.abnamro-open.nl/",
           "diagnostics": {
-            "html_bytes": 161355,
+            "html_bytes": 161356,
             "title": "ABN AMRO Open -  ATP 500 Tennis in Ahoy",
             "visible_years": [
               "2026",
@@ -704,7 +704,7 @@
           "name": "Dallas",
           "url": "https://www.dallasopen.com/",
           "diagnostics": {
-            "html_bytes": 114412,
+            "html_bytes": 114323,
             "title": "Home | Nexo Dallas Open | Tennis",
             "visible_years": [
               "2026",
@@ -728,7 +728,7 @@
           "name": "Rio de Janeiro",
           "url": "https://rioopen.com/",
           "diagnostics": {
-            "html_bytes": 118705,
+            "html_bytes": 118727,
             "title": "Home | Rio Open | Tennis",
             "visible_years": [
               "2026",
@@ -777,7 +777,7 @@
           "name": "Dubai",
           "url": "https://dubaidutyfreetennischampionships.com/",
           "diagnostics": {
-            "html_bytes": 240628,
+            "html_bytes": 240896,
             "title": "Dubai Duty Free Tennis Championships footer-logos-ddf footer-logos-rolex",
             "visible_years": [
               "2026",
@@ -824,7 +824,7 @@
           "name": "Munich",
           "url": "https://www.bmwopen.de/",
           "diagnostics": {
-            "html_bytes": 223988,
+            "html_bytes": 223613,
             "title": "BMW Open – München | ATP 500",
             "visible_years": [
               "2026",
@@ -869,13 +869,15 @@
           "name": "London Queens",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188234,
+            "html_bytes": 187288,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
+              "Australian Open 2027: Jack Draper headlines 12 Brits in qualifying",
+              "Former world No.4 Jack Draper is one of 12 British tennis stars confirmed in the men’s and women’s qualifying draws at the 2027 Australian Open.",
               "Billie Jean King Cup 2027: Great Britain draw Brazil at home in Qualifiers",
               "The Lexus Great Britain Billie Jean King Cup team will host Brazil in the 2027 Qualifiers from 9-10 April.",
               "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed",
@@ -894,13 +896,15 @@
           "name": "London Queens",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188234,
+            "html_bytes": 187288,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
+              "Australian Open 2027: Jack Draper headlines 12 Brits in qualifying",
+              "Former world No.4 Jack Draper is one of 12 British tennis stars confirmed in the men’s and women’s qualifying draws at the 2027 Australian Open.",
               "Billie Jean King Cup 2027: Great Britain draw Brazil at home in Qualifiers",
               "The Lexus Great Britain Billie Jean King Cup team will host Brazil in the 2027 Qualifiers from 9-10 April.",
               "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed",
@@ -919,13 +923,15 @@
           "name": "Eastbourne",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188234,
+            "html_bytes": 187288,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
+              "Australian Open 2027: Jack Draper headlines 12 Brits in qualifying",
+              "Former world No.4 Jack Draper is one of 12 British tennis stars confirmed in the men’s and women’s qualifying draws at the 2027 Australian Open.",
               "Billie Jean King Cup 2027: Great Britain draw Brazil at home in Qualifiers",
               "The Lexus Great Britain Billie Jean King Cup team will host Brazil in the 2027 Qualifiers from 9-10 April.",
               "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed",
@@ -944,13 +950,15 @@
           "name": "Eastbourne",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 188234,
+            "html_bytes": 187288,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
+              "Australian Open 2027: Jack Draper headlines 12 Brits in qualifying",
+              "Former world No.4 Jack Draper is one of 12 British tennis stars confirmed in the men’s and women’s qualifying draws at the 2027 Australian Open.",
               "Billie Jean King Cup 2027: Great Britain draw Brazil at home in Qualifiers",
               "The Lexus Great Britain Billie Jean King Cup team will host Brazil in the 2027 Qualifiers from 9-10 April.",
               "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed",
@@ -969,7 +977,7 @@
           "name": "Washington",
           "url": "https://www.mubadalacitidcopen.com/",
           "diagnostics": {
-            "html_bytes": 162714,
+            "html_bytes": 162882,
             "title": "Home | Mubadala DC Open | Tennis",
             "visible_years": [
               "2026",
@@ -993,7 +1001,7 @@
           "name": "Washington",
           "url": "https://www.mubadalacitidcopen.com/",
           "diagnostics": {
-            "html_bytes": 162714,
+            "html_bytes": 162882,
             "title": "Home | Mubadala DC Open | Tennis",
             "visible_years": [
               "2026",
@@ -1017,7 +1025,7 @@
           "name": "Basel",
           "url": "https://www.swissindoorsbasel.ch/",
           "diagnostics": {
-            "html_bytes": 310808,
+            "html_bytes": 310810,
             "title": "Startseite - Swiss Indoors Basel · Swiss Indoors Basel",
             "visible_years": [
               "2026",
@@ -1064,7 +1072,7 @@
           "name": "Charleston",
           "url": "https://www.creditonecharlestonopen.com/",
           "diagnostics": {
-            "html_bytes": 101800,
+            "html_bytes": 101806,
             "title": "Credit One Charleston Open",
             "visible_years": [
               "2024",
@@ -1182,7 +1190,7 @@
           "name": "Houston",
           "url": "https://mensclaycourt.com/",
           "diagnostics": {
-            "html_bytes": 221821,
+            "html_bytes": 221876,
             "title": "U.S. Men's Clay Court Championship",
             "visible_years": [
               "2026",
@@ -1254,13 +1262,15 @@
           "name": "Winston-Salem",
           "url": "https://www.winstonsalemopen.com/",
           "diagnostics": {
-            "html_bytes": 119602,
+            "html_bytes": 119513,
             "title": "Home | Winston-Salem Open | Tennis",
             "visible_years": [
               "2026",
+              "2027",
               "2029"
             ],
             "relevant_snippets": [
+              "August 22 - August 28 2027",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
           },
@@ -1276,7 +1286,7 @@
           "name": "Stockholm",
           "url": "https://stockholmopen.se/",
           "diagnostics": {
-            "html_bytes": 91497,
+            "html_bytes": 91408,
             "title": "Home | Stockholm Open | Tennis",
             "visible_years": [
               "2021",
