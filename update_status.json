@@ -1,21 +1,21 @@
 {
-  "last_attempt": "2026-12-23T13:45:02.069363+00:00",
+  "last_attempt": "2026-12-24T13:50:02.693487+00:00",
   "sources": {
     "ATP": {
       "state": "checked secondary source",
       "matched": 54,
       "unmatched": [],
-      "last_success": "2026-12-23T13:45:02.069363+00:00"
+      "last_success": "2026-12-24T13:50:02.693487+00:00"
     },
     "WTA": {
       "state": "checked secondary source",
       "matched": 48,
       "unmatched": [],
-      "last_success": "2026-12-23T13:45:02.069363+00:00"
+      "last_success": "2026-12-24T13:50:02.693487+00:00"
     },
     "Challenger 175": {
       "state": "secondary calendar checked; partial coverage",
-      "last_success": "2026-12-23T13:45:02.069363+00:00",
+      "last_success": "2026-12-24T13:50:02.693487+00:00",
       "matched": 2,
       "category_counts": {},
       "detail": "46 dated 2027 Challenger rows inspected; 2 explicitly classified 175. Missing events are not deleted.",
@@ -193,7 +193,7 @@
           "name": "Roland Garros",
           "url": "https://www.rolandgarros.com/en-us/",
           "diagnostics": {
-            "html_bytes": 874687,
+            "html_bytes": 875239,
             "title": "Roland-Garros 2027 - The official site",
             "visible_years": [
               "2022",
@@ -271,7 +271,7 @@
           "name": "Monte-Carlo",
           "url": "https://montecarlotennismasters.com/",
           "diagnostics": {
-            "html_bytes": 106209,
+            "html_bytes": 106196,
             "title": "Accueil - Rolex Monte-Carlo Masters",
             "visible_years": [
               "2026",
@@ -432,7 +432,7 @@
           "name": "Cincinnati",
           "url": "https://cincinnatiopen.com/",
           "diagnostics": {
-            "html_bytes": 349084,
+            "html_bytes": 349066,
             "title": "Home - Cincinnati Open cincyLogo",
             "visible_years": [
               "2026",
@@ -454,7 +454,7 @@
           "name": "Cincinnati",
           "url": "https://cincinnatiopen.com/",
           "diagnostics": {
-            "html_bytes": 349084,
+            "html_bytes": 349066,
             "title": "Home - Cincinnati Open cincyLogo",
             "visible_years": [
               "2026",
@@ -476,7 +476,7 @@
           "name": "Shanghai",
           "url": "https://en.rolexshanghaimasters.com/",
           "diagnostics": {
-            "html_bytes": 95926,
+            "html_bytes": 94594,
             "title": "Home | Rolex Shanghai Masters | Tennis",
             "visible_years": [
               "2025",
@@ -498,7 +498,7 @@
           "name": "Paris",
           "url": "https://www.rolexparismasters.com/",
           "diagnostics": {
-            "html_bytes": 204529,
+            "html_bytes": 205225,
             "title": "Accueil | Rolex Paris Masters",
             "visible_years": [
               "2026"
@@ -679,7 +679,7 @@
           "name": "Rotterdam",
           "url": "https://www.abnamro-open.nl/",
           "diagnostics": {
-            "html_bytes": 161355,
+            "html_bytes": 161372,
             "title": "ABN AMRO Open -  ATP 500 Tennis in Ahoy",
             "visible_years": [
               "2026",
@@ -704,7 +704,7 @@
           "name": "Dallas",
           "url": "https://www.dallasopen.com/",
           "diagnostics": {
-            "html_bytes": 114298,
+            "html_bytes": 114351,
             "title": "Home | Nexo Dallas Open | Tennis",
             "visible_years": [
               "2026",
@@ -824,7 +824,7 @@
           "name": "Munich",
           "url": "https://www.bmwopen.de/",
           "diagnostics": {
-            "html_bytes": 223613,
+            "html_bytes": 224569,
             "title": "BMW Open – München | ATP 500",
             "visible_years": [
               "2026",
@@ -969,7 +969,7 @@
           "name": "Washington",
           "url": "https://www.mubadalacitidcopen.com/",
           "diagnostics": {
-            "html_bytes": 162681,
+            "html_bytes": 162734,
             "title": "Home | Mubadala DC Open | Tennis",
             "visible_years": [
               "2026",
@@ -993,7 +993,7 @@
           "name": "Washington",
           "url": "https://www.mubadalacitidcopen.com/",
           "diagnostics": {
-            "html_bytes": 162681,
+            "html_bytes": 162734,
             "title": "Home | Mubadala DC Open | Tennis",
             "visible_years": [
               "2026",
@@ -1017,7 +1017,7 @@
           "name": "Basel",
           "url": "https://www.swissindoorsbasel.ch/",
           "diagnostics": {
-            "html_bytes": 310727,
+            "html_bytes": 310729,
             "title": "Startseite - Swiss Indoors Basel · Swiss Indoors Basel",
             "visible_years": [
               "2026",
@@ -1182,7 +1182,7 @@
           "name": "Houston",
           "url": "https://mensclaycourt.com/",
           "diagnostics": {
-            "html_bytes": 221774,
+            "html_bytes": 221769,
             "title": "U.S. Men's Clay Court Championship",
             "visible_years": [
               "2026",
@@ -1235,7 +1235,7 @@
           "name": "Gstaad",
           "url": "https://swissopengstaad.ch/",
           "diagnostics": {
-            "html_bytes": 162123,
+            "html_bytes": 162121,
             "title": "Home - Swiss Open Gstaad",
             "visible_years": [
               "2027"
@@ -1254,7 +1254,7 @@
           "name": "Winston-Salem",
           "url": "https://www.winstonsalemopen.com/",
           "diagnostics": {
-            "html_bytes": 119488,
+            "html_bytes": 119541,
             "title": "Home | Winston-Salem Open | Tennis",
             "visible_years": [
               "2026",
@@ -1278,7 +1278,7 @@
           "name": "Stockholm",
           "url": "https://stockholmopen.se/",
           "diagnostics": {
-            "html_bytes": 91383,
+            "html_bytes": 91436,
             "title": "Home | Stockholm Open | Tennis",
             "visible_years": [
               "2021",
