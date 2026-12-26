@@ -1,30 +1,30 @@
 {
-  "last_attempt": "2026-12-25T13:43:41.498022+00:00",
+  "last_attempt": "2026-12-26T12:58:48.195435+00:00",
   "sources": {
     "ATP": {
       "state": "checked secondary source",
       "matched": 54,
       "unmatched": [],
-      "last_success": "2026-12-25T13:43:41.498022+00:00"
+      "last_success": "2026-12-26T12:58:48.195435+00:00"
     },
     "WTA": {
       "state": "checked secondary source",
       "matched": 48,
       "unmatched": [],
-      "last_success": "2026-12-25T13:43:41.498022+00:00"
+      "last_success": "2026-12-26T12:58:48.195435+00:00"
     },
     "Challenger 175": {
       "state": "secondary calendar checked; partial coverage",
-      "last_success": "2026-12-25T13:43:41.498022+00:00",
+      "last_success": "2026-12-26T12:58:48.195435+00:00",
       "matched": 2,
       "category_counts": {},
-      "detail": "46 dated 2027 Challenger rows inspected; 2 explicitly classified 175. Missing events are not deleted.",
+      "detail": "57 dated 2027 Challenger rows inspected; 2 explicitly classified 175. Missing events are not deleted.",
       "watchlist": "Bordeaux: 10–16 May 2027 announced; 2027 category pending verification. https://tournoi-primrosebordeaux.com/"
     },
     "Official stage discovery": {
       "state": "official pages checked; targeted fallback and diagnostics",
       "matched": 0,
-      "detail": "44 unique pages attempted; 36 accessible. New or changed stage records: 0.",
+      "detail": "44 unique pages attempted; 37 accessible. New or changed stage records: 0.",
       "checks": [
         {
           "tour": "Joint",
@@ -193,7 +193,7 @@
           "name": "Roland Garros",
           "url": "https://www.rolandgarros.com/en-us/",
           "diagnostics": {
-            "html_bytes": 875115,
+            "html_bytes": 875238,
             "title": "Roland-Garros 2027 - The official site",
             "visible_years": [
               "2022",
@@ -217,7 +217,7 @@
           "name": "Miami",
           "url": "https://www.miamiopen.com/tournament/schedule/",
           "diagnostics": {
-            "html_bytes": 283618,
+            "html_bytes": 283422,
             "title": "Miami Open Tennis Tournament Schedule",
             "visible_years": [
               "2026",
@@ -244,7 +244,7 @@
           "name": "Miami",
           "url": "https://www.miamiopen.com/tournament/schedule/",
           "diagnostics": {
-            "html_bytes": 283618,
+            "html_bytes": 283422,
             "title": "Miami Open Tennis Tournament Schedule",
             "visible_years": [
               "2026",
@@ -460,7 +460,7 @@
           "name": "Paris",
           "url": "https://www.rolexparismasters.com/",
           "diagnostics": {
-            "html_bytes": 205216,
+            "html_bytes": 204808,
             "title": "Accueil | Rolex Paris Masters",
             "visible_years": [
               "2026"
@@ -540,8 +540,8 @@
           "name": "Wuhan",
           "url": "https://www.wuhanopen.com/",
           "diagnostics": {
-            "html_bytes": 86135,
-            "title": "WUHAN OPEN  全系域名",
+            "html_bytes": 167,
+            "title": "",
             "visible_years": [],
             "relevant_snippets": []
           },
@@ -584,15 +584,57 @@
           "tour": "ATP",
           "name": "Hong Kong",
           "url": "https://www.hktennisopen.hk/",
-          "state": "unavailable",
-          "detail": "429 Client Error: Too Many Requests for url: https://www.hktennisopen.hk/.captcha/uixahxeiKuezohb1zeivihith3naoGoh?redirect=%2f"
+          "diagnostics": {
+            "html_bytes": 101309,
+            "title": "Home - Prudential Hong Kong Tennis Open 2026",
+            "visible_years": [
+              "2020",
+              "2023",
+              "2024",
+              "2025",
+              "2026"
+            ],
+            "relevant_snippets": [
+              "DRAWS & SCORES Qualifying Draw Main Draw Singles Main Draw Doubles Live Scores Match Results",
+              "Qualifying Draw",
+              "Main Draw Singles",
+              "Main Draw Doubles"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
         },
         {
           "tour": "WTA",
           "name": "Hong Kong",
           "url": "https://www.hktennisopen.hk/",
-          "state": "unavailable",
-          "detail": "429 Client Error: Too Many Requests for url: https://www.hktennisopen.hk/.captcha/uixahxeiKuezohb1zeivihith3naoGoh?redirect=%2f"
+          "diagnostics": {
+            "html_bytes": 101309,
+            "title": "Home - Prudential Hong Kong Tennis Open 2026",
+            "visible_years": [
+              "2020",
+              "2023",
+              "2024",
+              "2025",
+              "2026"
+            ],
+            "relevant_snippets": [
+              "DRAWS & SCORES Qualifying Draw Main Draw Singles Main Draw Doubles Live Scores Match Results",
+              "Qualifying Draw",
+              "Main Draw Singles",
+              "Main Draw Doubles"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
         },
         {
           "tour": "ATP",
@@ -700,7 +742,7 @@
           "name": "Barcelona",
           "url": "https://www.barcelonaopenbancsabadell.com/",
           "diagnostics": {
-            "html_bytes": 88099,
+            "html_bytes": 88092,
             "title": "Barcelona Open Banc Sabadell",
             "visible_years": [
               "2026",
@@ -954,7 +996,7 @@
           "name": "Charleston",
           "url": "https://www.creditonecharlestonopen.com/",
           "diagnostics": {
-            "html_bytes": 101799,
+            "html_bytes": 101800,
             "title": "Credit One Charleston Open",
             "visible_years": [
               "2024",
@@ -980,7 +1022,7 @@
           "name": "Stuttgart",
           "url": "https://www.porsche-tennis.com/",
           "diagnostics": {
-            "html_bytes": 37477,
+            "html_bytes": 37474,
             "title": "Home - Porsche Tennis Grand Prix - Dr. Ing. h.c. F. Porsche AG",
             "visible_years": [
               "2026",
@@ -1072,7 +1114,7 @@
           "name": "Houston",
           "url": "https://mensclaycourt.com/",
           "diagnostics": {
-            "html_bytes": 221774,
+            "html_bytes": 221730,
             "title": "U.S. Men's Clay Court Championship",
             "visible_years": [
               "2026",
@@ -1125,7 +1167,7 @@
           "name": "Gstaad",
           "url": "https://swissopengstaad.ch/",
           "diagnostics": {
-            "html_bytes": 162121,
+            "html_bytes": 162123,
             "title": "Home - Swiss Open Gstaad",
             "visible_years": [
               "2027"
