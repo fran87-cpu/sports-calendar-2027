@@ -1,21 +1,21 @@
 {
-  "last_attempt": "2026-12-26T12:58:48.195435+00:00",
+  "last_attempt": "2026-12-27T13:13:04.149737+00:00",
   "sources": {
     "ATP": {
       "state": "checked secondary source",
       "matched": 54,
       "unmatched": [],
-      "last_success": "2026-12-26T12:58:48.195435+00:00"
+      "last_success": "2026-12-27T13:13:04.149737+00:00"
     },
     "WTA": {
       "state": "checked secondary source",
       "matched": 48,
       "unmatched": [],
-      "last_success": "2026-12-26T12:58:48.195435+00:00"
+      "last_success": "2026-12-27T13:13:04.149737+00:00"
     },
     "Challenger 175": {
       "state": "secondary calendar checked; partial coverage",
-      "last_success": "2026-12-26T12:58:48.195435+00:00",
+      "last_success": "2026-12-27T13:13:04.149737+00:00",
       "matched": 2,
       "category_counts": {},
       "detail": "57 dated 2027 Challenger rows inspected; 2 explicitly classified 175. Missing events are not deleted.",
@@ -24,7 +24,7 @@
     "Official stage discovery": {
       "state": "official pages checked; targeted fallback and diagnostics",
       "matched": 0,
-      "detail": "44 unique pages attempted; 37 accessible. New or changed stage records: 0.",
+      "detail": "44 unique pages attempted; 40 accessible. New or changed stage records: 0.",
       "checks": [
         {
           "tour": "Joint",
@@ -59,7 +59,7 @@
           "name": "Indian Wells",
           "url": "https://bnpparibasopen.com/schedule/competition",
           "diagnostics": {
-            "html_bytes": 253233,
+            "html_bytes": 252051,
             "title": "Competition | BNP Paribas Open",
             "visible_years": [
               "2026",
@@ -85,7 +85,7 @@
           "name": "Indian Wells",
           "url": "https://bnpparibasopen.com/schedule/competition",
           "diagnostics": {
-            "html_bytes": 253233,
+            "html_bytes": 252051,
             "title": "Competition | BNP Paribas Open",
             "visible_years": [
               "2026",
@@ -217,7 +217,7 @@
           "name": "Miami",
           "url": "https://www.miamiopen.com/tournament/schedule/",
           "diagnostics": {
-            "html_bytes": 283422,
+            "html_bytes": 283618,
             "title": "Miami Open Tennis Tournament Schedule",
             "visible_years": [
               "2026",
@@ -244,7 +244,7 @@
           "name": "Miami",
           "url": "https://www.miamiopen.com/tournament/schedule/",
           "diagnostics": {
-            "html_bytes": 283422,
+            "html_bytes": 283618,
             "title": "Miami Open Tennis Tournament Schedule",
             "visible_years": [
               "2026",
@@ -293,15 +293,55 @@
           "tour": "ATP",
           "name": "Madrid",
           "url": "https://mutuamadridopen.com/",
-          "state": "unavailable",
-          "detail": "HTTPSConnectionPool(host='mutuamadridopen.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='mutuamadridope"
+          "diagnostics": {
+            "html_bytes": 511566,
+            "title": "Inicio - Mutua Madrid Open",
+            "visible_years": [
+              "2023",
+              "2024",
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "19 ABRIL 2 MAYO 2027",
+              "19 ABRIL - 2 MAYO 2027",
+              "ENTRADAS2027",
+              "El Mutua Madrid Open Sub-16 presenta su calendario para la temporada 2026-2027"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
         },
         {
           "tour": "WTA",
           "name": "Madrid",
           "url": "https://mutuamadridopen.com/",
-          "state": "unavailable",
-          "detail": "HTTPSConnectionPool(host='mutuamadridopen.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='mutuamadridope"
+          "diagnostics": {
+            "html_bytes": 511566,
+            "title": "Inicio - Mutua Madrid Open",
+            "visible_years": [
+              "2023",
+              "2024",
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "19 ABRIL 2 MAYO 2027",
+              "19 ABRIL - 2 MAYO 2027",
+              "ENTRADAS2027",
+              "El Mutua Madrid Open Sub-16 presenta su calendario para la temporada 2026-2027"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
         },
         {
           "tour": "ATP",
@@ -436,7 +476,7 @@
           "name": "Shanghai",
           "url": "https://en.rolexshanghaimasters.com/",
           "diagnostics": {
-            "html_bytes": 94596,
+            "html_bytes": 94615,
             "title": "Home | Rolex Shanghai Masters | Tennis",
             "visible_years": [
               "2025",
@@ -460,7 +500,7 @@
           "name": "Paris",
           "url": "https://www.rolexparismasters.com/",
           "diagnostics": {
-            "html_bytes": 204808,
+            "html_bytes": 204985,
             "title": "Accueil | Rolex Paris Masters",
             "visible_years": [
               "2026"
@@ -540,8 +580,8 @@
           "name": "Wuhan",
           "url": "https://www.wuhanopen.com/",
           "diagnostics": {
-            "html_bytes": 167,
-            "title": "",
+            "html_bytes": 86135,
+            "title": "WUHAN OPEN  全系域名",
             "visible_years": [],
             "relevant_snippets": []
           },
@@ -640,17 +680,36 @@
           "tour": "ATP",
           "name": "Rotterdam",
           "url": "https://www.abnamro-open.nl/",
-          "state": "unavailable",
-          "detail": "403 Client Error: Forbidden for url: https://www.abnamro-open.nl/"
+          "diagnostics": {
+            "html_bytes": 161373,
+            "title": "ABN AMRO Open -  ATP 500 Tennis in Ahoy",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "6-14 FEB' 2027 ROTTERDAM AHOYKOOP TICKETS HOSPITALITY",
+              "6-14 FEB' 2027 ROTTERDAM AHOY",
+              "Daag jezelf uit, verbeter je highscore en verover een plek op het leaderboard. Wie weet win jij tickets voor het ABN AMRO Open 2027!",
+              "SPELERSVELD 2027"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
         },
         {
           "tour": "ATP",
           "name": "Dallas",
           "url": "https://www.dallasopen.com/",
           "diagnostics": {
-            "html_bytes": 114353,
+            "html_bytes": 114372,
             "title": "Home | Nexo Dallas Open | Tennis",
             "visible_years": [
+              "2025",
               "2026",
               "2027"
             ],
@@ -768,8 +827,23 @@
           "tour": "ATP",
           "name": "Munich",
           "url": "https://www.bmwopen.de/",
-          "state": "unavailable",
-          "detail": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+          "diagnostics": {
+            "html_bytes": 223619,
+            "title": "BMW Open – München | ATP 500",
+            "visible_years": [
+              "2026",
+              "2027"
+            ],
+            "relevant_snippets": [
+              "10. bis 18. April 2027"
+            ]
+          },
+          "evidence": [],
+          "stage_results": {
+            "Main draw": "no explicit dates",
+            "Qualifying": "no explicit dates"
+          },
+          "state": "checked; see stage results"
         },
         {
           "tour": "ATP",
@@ -799,17 +873,19 @@
           "name": "London Queens",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 187302,
+            "html_bytes": 187310,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
+              "Essential guide to the 2027 Australian hard court swing",
+              "Here, we break down every WTA and ATP Tour tournament on the schedule for the 2027 Australian swing, including dates, events and how to follow the action in Great Britain.",
               "Hannah Klugman on her first pro season, Wrexham title & ambitions for 2027",
               "United Cup 2027: Preview, teams, schedule & how to watch",
-              "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed",
-              "Find out when you can buy tickets for Great Britain vs Peru in the 2027 Davis Cup Qualifiers at London's Copper Box Arena, including Priority Window access."
+              "Brits on the rise – players to watch out for in 2027",
+              "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed"
             ]
           },
           "evidence": [],
@@ -824,17 +900,19 @@
           "name": "London Queens",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 187302,
+            "html_bytes": 187310,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
+              "Essential guide to the 2027 Australian hard court swing",
+              "Here, we break down every WTA and ATP Tour tournament on the schedule for the 2027 Australian swing, including dates, events and how to follow the action in Great Britain.",
               "Hannah Klugman on her first pro season, Wrexham title & ambitions for 2027",
               "United Cup 2027: Preview, teams, schedule & how to watch",
-              "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed",
-              "Find out when you can buy tickets for Great Britain vs Peru in the 2027 Davis Cup Qualifiers at London's Copper Box Arena, including Priority Window access."
+              "Brits on the rise – players to watch out for in 2027",
+              "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed"
             ]
           },
           "evidence": [],
@@ -849,17 +927,19 @@
           "name": "Eastbourne",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 187302,
+            "html_bytes": 187310,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
+              "Essential guide to the 2027 Australian hard court swing",
+              "Here, we break down every WTA and ATP Tour tournament on the schedule for the 2027 Australian swing, including dates, events and how to follow the action in Great Britain.",
               "Hannah Klugman on her first pro season, Wrexham title & ambitions for 2027",
               "United Cup 2027: Preview, teams, schedule & how to watch",
-              "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed",
-              "Find out when you can buy tickets for Great Britain vs Peru in the 2027 Davis Cup Qualifiers at London's Copper Box Arena, including Priority Window access."
+              "Brits on the rise – players to watch out for in 2027",
+              "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed"
             ]
           },
           "evidence": [],
@@ -874,17 +954,19 @@
           "name": "Eastbourne",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 187302,
+            "html_bytes": 187310,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
+              "Essential guide to the 2027 Australian hard court swing",
+              "Here, we break down every WTA and ATP Tour tournament on the schedule for the 2027 Australian swing, including dates, events and how to follow the action in Great Britain.",
               "Hannah Klugman on her first pro season, Wrexham title & ambitions for 2027",
               "United Cup 2027: Preview, teams, schedule & how to watch",
-              "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed",
-              "Find out when you can buy tickets for Great Britain vs Peru in the 2027 Davis Cup Qualifiers at London's Copper Box Arena, including Priority Window access."
+              "Brits on the rise – players to watch out for in 2027",
+              "Davis Cup Qualifiers 2027 tickets: Advantage Priority Window dates confirmed"
             ]
           },
           "evidence": [],
@@ -899,9 +981,10 @@
           "name": "Washington",
           "url": "https://www.mubadalacitidcopen.com/",
           "diagnostics": {
-            "html_bytes": 162736,
+            "html_bytes": 162755,
             "title": "Home | Mubadala DC Open | Tennis",
             "visible_years": [
+              "2025",
               "2026",
               "2027"
             ],
@@ -924,9 +1007,10 @@
           "name": "Washington",
           "url": "https://www.mubadalacitidcopen.com/",
           "diagnostics": {
-            "html_bytes": 162736,
+            "html_bytes": 162755,
             "title": "Home | Mubadala DC Open | Tennis",
             "visible_years": [
+              "2025",
               "2026",
               "2027"
             ],
@@ -996,7 +1080,7 @@
           "name": "Charleston",
           "url": "https://www.creditonecharlestonopen.com/",
           "diagnostics": {
-            "html_bytes": 101800,
+            "html_bytes": 101805,
             "title": "Credit One Charleston Open",
             "visible_years": [
               "2024",
@@ -1114,7 +1198,7 @@
           "name": "Houston",
           "url": "https://mensclaycourt.com/",
           "diagnostics": {
-            "html_bytes": 221730,
+            "html_bytes": 221683,
             "title": "U.S. Men's Clay Court Championship",
             "visible_years": [
               "2026",
@@ -1186,9 +1270,10 @@
           "name": "Winston-Salem",
           "url": "https://www.winstonsalemopen.com/",
           "diagnostics": {
-            "html_bytes": 119543,
+            "html_bytes": 119562,
             "title": "Home | Winston-Salem Open | Tennis",
             "visible_years": [
+              "2025",
               "2026",
               "2027",
               "2029"
@@ -1211,10 +1296,11 @@
           "name": "Stockholm",
           "url": "https://stockholmopen.se/",
           "diagnostics": {
-            "html_bytes": 91438,
+            "html_bytes": 91457,
             "title": "Home | Stockholm Open | Tennis",
             "visible_years": [
               "2021",
+              "2025",
               "2026",
               "2027"
             ],
@@ -1246,7 +1332,7 @@
     },
     "WTA 2026": {
       "state": "pending or unsupported; retained snapshot",
-      "detail": "401 Client Error: Unauthorized for url: https://www.wtatennis.com/tournaments/2026",
+      "detail": "404 Client Error: Not Found for url: https://www.wtatennis.com/tournaments/2026",
       "url": "https://www.wtatennis.com/tournaments/2026"
     },
     "Challenger 175 2026": {
