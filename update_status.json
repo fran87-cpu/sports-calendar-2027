@@ -1,21 +1,21 @@
 {
-  "last_attempt": "2026-12-27T13:13:04.149737+00:00",
+  "last_attempt": "2026-12-28T16:34:14.664880+00:00",
   "sources": {
     "ATP": {
       "state": "checked secondary source",
       "matched": 54,
       "unmatched": [],
-      "last_success": "2026-12-27T13:13:04.149737+00:00"
+      "last_success": "2026-12-28T16:34:14.664880+00:00"
     },
     "WTA": {
       "state": "checked secondary source",
       "matched": 48,
       "unmatched": [],
-      "last_success": "2026-12-27T13:13:04.149737+00:00"
+      "last_success": "2026-12-28T16:34:14.664880+00:00"
     },
     "Challenger 175": {
       "state": "secondary calendar checked; partial coverage",
-      "last_success": "2026-12-27T13:13:04.149737+00:00",
+      "last_success": "2026-12-28T16:34:14.664880+00:00",
       "matched": 2,
       "category_counts": {},
       "detail": "57 dated 2027 Challenger rows inspected; 2 explicitly classified 175. Missing events are not deleted.",
@@ -193,7 +193,7 @@
           "name": "Roland Garros",
           "url": "https://www.rolandgarros.com/en-us/",
           "diagnostics": {
-            "html_bytes": 875238,
+            "html_bytes": 874886,
             "title": "Roland-Garros 2027 - The official site",
             "visible_years": [
               "2022",
@@ -294,7 +294,7 @@
           "name": "Madrid",
           "url": "https://mutuamadridopen.com/",
           "diagnostics": {
-            "html_bytes": 511566,
+            "html_bytes": 513828,
             "title": "Inicio - Mutua Madrid Open",
             "visible_years": [
               "2023",
@@ -321,7 +321,7 @@
           "name": "Madrid",
           "url": "https://mutuamadridopen.com/",
           "diagnostics": {
-            "html_bytes": 511566,
+            "html_bytes": 513828,
             "title": "Inicio - Mutua Madrid Open",
             "visible_years": [
               "2023",
@@ -476,7 +476,7 @@
           "name": "Shanghai",
           "url": "https://en.rolexshanghaimasters.com/",
           "diagnostics": {
-            "html_bytes": 94615,
+            "html_bytes": 94693,
             "title": "Home | Rolex Shanghai Masters | Tennis",
             "visible_years": [
               "2025",
@@ -484,6 +484,8 @@
               "2027"
             ],
             "relevant_snippets": [
+              "10 storylines to watch in 2027: Part 1",
+              "United Cup 2027: Groups, Dates, History & All You Need To Know",
               "Draper announces update on recovery, schedule to start 2027",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
@@ -681,7 +683,7 @@
           "name": "Rotterdam",
           "url": "https://www.abnamro-open.nl/",
           "diagnostics": {
-            "html_bytes": 161373,
+            "html_bytes": 161374,
             "title": "ABN AMRO Open -  ATP 500 Tennis in Ahoy",
             "visible_years": [
               "2026",
@@ -706,16 +708,17 @@
           "name": "Dallas",
           "url": "https://www.dallasopen.com/",
           "diagnostics": {
-            "html_bytes": 114372,
+            "html_bytes": 114450,
             "title": "Home | Nexo Dallas Open | Tennis",
             "visible_years": [
-              "2025",
               "2026",
               "2027"
             ],
             "relevant_snippets": [
               "Join the fun and follow along with all the theme nights and special events at the 2027 Nexo Dallas Open",
               "Enjoy the 2027 Dallas Open from the best seats in the house with the most exclusive and elevated amenities. Get your premium seats today!",
+              "10 storylines to watch in 2027: Part 1",
+              "United Cup 2027: Groups, Dates, History & All You Need To Know",
               "Draper announces update on recovery, schedule to start 2027",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
@@ -828,7 +831,7 @@
           "name": "Munich",
           "url": "https://www.bmwopen.de/",
           "diagnostics": {
-            "html_bytes": 223619,
+            "html_bytes": 223940,
             "title": "BMW Open – München | ATP 500",
             "visible_years": [
               "2026",
@@ -981,18 +984,19 @@
           "name": "Washington",
           "url": "https://www.mubadalacitidcopen.com/",
           "diagnostics": {
-            "html_bytes": 162755,
+            "html_bytes": 162863,
             "title": "Home | Mubadala DC Open | Tennis",
             "visible_years": [
-              "2025",
               "2026",
               "2027"
             ],
             "relevant_snippets": [
               "July 24 - August 1 2027",
+              "10 storylines to watch in 2027: Part 1",
+              "United Cup 2027: Groups, Dates, History & All You Need To Know",
               "Draper announces update on recovery, schedule to start 2027",
-              "Burning questions: Who will finish 2027 as year-end World No. 1?",
-              "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
+              "Burning questions: Who will return to the Top 10 in 2027?",
+              "Burning questions: Who will finish 2027 as year-end World No. 1?"
             ]
           },
           "evidence": [],
@@ -1007,18 +1011,19 @@
           "name": "Washington",
           "url": "https://www.mubadalacitidcopen.com/",
           "diagnostics": {
-            "html_bytes": 162755,
+            "html_bytes": 162863,
             "title": "Home | Mubadala DC Open | Tennis",
             "visible_years": [
-              "2025",
               "2026",
               "2027"
             ],
             "relevant_snippets": [
               "July 24 - August 1 2027",
+              "10 storylines to watch in 2027: Part 1",
+              "United Cup 2027: Groups, Dates, History & All You Need To Know",
               "Draper announces update on recovery, schedule to start 2027",
-              "Burning questions: Who will finish 2027 as year-end World No. 1?",
-              "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
+              "Burning questions: Who will return to the Top 10 in 2027?",
+              "Burning questions: Who will finish 2027 as year-end World No. 1?"
             ]
           },
           "evidence": [],
@@ -1033,7 +1038,7 @@
           "name": "Basel",
           "url": "https://www.swissindoorsbasel.ch/",
           "diagnostics": {
-            "html_bytes": 310726,
+            "html_bytes": 310725,
             "title": "Startseite - Swiss Indoors Basel · Swiss Indoors Basel",
             "visible_years": [
               "2026",
@@ -1080,7 +1085,7 @@
           "name": "Charleston",
           "url": "https://www.creditonecharlestonopen.com/",
           "diagnostics": {
-            "html_bytes": 101805,
+            "html_bytes": 101799,
             "title": "Credit One Charleston Open",
             "visible_years": [
               "2024",
@@ -1198,7 +1203,7 @@
           "name": "Houston",
           "url": "https://mensclaycourt.com/",
           "diagnostics": {
-            "html_bytes": 221683,
+            "html_bytes": 221748,
             "title": "U.S. Men's Clay Court Championship",
             "visible_years": [
               "2026",
@@ -1270,16 +1275,17 @@
           "name": "Winston-Salem",
           "url": "https://www.winstonsalemopen.com/",
           "diagnostics": {
-            "html_bytes": 119562,
+            "html_bytes": 119640,
             "title": "Home | Winston-Salem Open | Tennis",
             "visible_years": [
-              "2025",
               "2026",
               "2027",
               "2029"
             ],
             "relevant_snippets": [
               "August 22 - August 28 2027",
+              "10 storylines to watch in 2027: Part 1",
+              "United Cup 2027: Groups, Dates, History & All You Need To Know",
               "Draper announces update on recovery, schedule to start 2027",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
@@ -1296,17 +1302,18 @@
           "name": "Stockholm",
           "url": "https://stockholmopen.se/",
           "diagnostics": {
-            "html_bytes": 91457,
+            "html_bytes": 91535,
             "title": "Home | Stockholm Open | Tennis",
             "visible_years": [
               "2021",
-              "2025",
               "2026",
               "2027"
             ],
             "relevant_snippets": [
               "Presentkort och förtur till 2027",
               "Köp ett presentkort och få förtur till biljettsläppet 2027",
+              "10 storylines to watch in 2027: Part 1",
+              "United Cup 2027: Groups, Dates, History & All You Need To Know",
               "Draper announces update on recovery, schedule to start 2027"
             ]
           },
