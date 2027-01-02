@@ -1,21 +1,21 @@
 {
-  "last_attempt": "2027-01-01T14:55:46.501042+00:00",
+  "last_attempt": "2027-01-02T13:39:37.808447+00:00",
   "sources": {
     "ATP": {
       "state": "checked secondary source",
       "matched": 54,
       "unmatched": [],
-      "last_success": "2027-01-01T14:55:46.501042+00:00"
+      "last_success": "2027-01-02T13:39:37.808447+00:00"
     },
     "WTA": {
       "state": "checked secondary source",
       "matched": 48,
       "unmatched": [],
-      "last_success": "2027-01-01T14:55:46.501042+00:00"
+      "last_success": "2027-01-02T13:39:37.808447+00:00"
     },
     "Challenger 175": {
       "state": "secondary calendar checked; partial coverage",
-      "last_success": "2027-01-01T14:55:46.501042+00:00",
+      "last_success": "2027-01-02T13:39:37.808447+00:00",
       "matched": 2,
       "category_counts": {},
       "detail": "57 dated 2027 Challenger rows inspected; 2 explicitly classified 175. Missing events are not deleted.",
@@ -197,7 +197,7 @@
           "name": "Roland Garros",
           "url": "https://www.rolandgarros.com/en-us/",
           "diagnostics": {
-            "html_bytes": 877686,
+            "html_bytes": 877597,
             "title": "Roland-Garros 2027 - The official site",
             "visible_years": [
               "2022",
@@ -275,7 +275,7 @@
           "name": "Monte-Carlo",
           "url": "https://montecarlotennismasters.com/",
           "diagnostics": {
-            "html_bytes": 106196,
+            "html_bytes": 106208,
             "title": "Accueil - Rolex Monte-Carlo Masters",
             "visible_years": [
               "2026",
@@ -298,7 +298,7 @@
           "name": "Madrid",
           "url": "https://mutuamadridopen.com/",
           "diagnostics": {
-            "html_bytes": 513964,
+            "html_bytes": 438647,
             "title": "Inicio - Mutua Madrid Open",
             "visible_years": [
               "2023",
@@ -325,7 +325,7 @@
           "name": "Madrid",
           "url": "https://mutuamadridopen.com/",
           "diagnostics": {
-            "html_bytes": 513964,
+            "html_bytes": 438647,
             "title": "Inicio - Mutua Madrid Open",
             "visible_years": [
               "2023",
@@ -480,7 +480,7 @@
           "name": "Shanghai",
           "url": "https://en.rolexshanghaimasters.com/",
           "diagnostics": {
-            "html_bytes": 94025,
+            "html_bytes": 94115,
             "title": "Home | Rolex Shanghai Masters | Tennis",
             "visible_years": [
               "2025",
@@ -488,7 +488,8 @@
               "2027"
             ],
             "relevant_snippets": [
-              "Who will World No. 1 Zverev, Medvedev face in Brisbane to start 2027?",
+              "Brisbane International presented by ANZ 2027: Draws, Dates, History & All You Need To Know",
+              "Bank of China Hong Kong Tennis Open 2027: Draws, Dates, History & All You Need To Know",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
           },
@@ -504,7 +505,7 @@
           "name": "Paris",
           "url": "https://www.rolexparismasters.com/",
           "diagnostics": {
-            "html_bytes": 204825,
+            "html_bytes": 204529,
             "title": "Accueil | Rolex Paris Masters",
             "visible_years": [
               "2026"
@@ -685,7 +686,7 @@
           "name": "Rotterdam",
           "url": "https://www.abnamro-open.nl/",
           "diagnostics": {
-            "html_bytes": 163558,
+            "html_bytes": 163559,
             "title": "ABN AMRO Open -  ATP 500 Tennis in Ahoy",
             "visible_years": [
               "2026",
@@ -711,7 +712,7 @@
           "name": "Dallas",
           "url": "https://www.dallasopen.com/",
           "diagnostics": {
-            "html_bytes": 114333,
+            "html_bytes": 114423,
             "title": "Home | Nexo Dallas Open | Tennis",
             "visible_years": [
               "2026",
@@ -720,7 +721,8 @@
             "relevant_snippets": [
               "Join the fun and follow along with all the theme nights and special events at the 2027 Nexo Dallas Open",
               "Enjoy the 2027 Dallas Open from the best seats in the house with the most exclusive and elevated amenities. Get your premium seats today!",
-              "Who will World No. 1 Zverev, Medvedev face in Brisbane to start 2027?",
+              "Brisbane International presented by ANZ 2027: Draws, Dates, History & All You Need To Know",
+              "Bank of China Hong Kong Tennis Open 2027: Draws, Dates, History & All You Need To Know",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
           },
@@ -877,18 +879,18 @@
           "name": "London Queens",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 185804,
+            "html_bytes": 192394,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
+              "United Cup 2027: Great Britain sweep aside France 3-0 as Emma Raducanu and Arthur Fery win",
+              "Great Britain have kickstarted their bid for the 2027 United Cup title with a commanding 3-0 victory over France in their opening Group D tie in Sydney.",
               "Australian Open 2027: Preview, draws, schedule, order-of-play, UK times & how to watch",
               "Check out the latest schedule, UK time, draws, order-of-play and player lists for Australian Open 2027. Read more.",
               "The contributions of figures from across British tennis have been recognised by His Majesty The King in the 2027 New Year Honours List.",
-              "Guide to the 2027 tennis season",
-              "Find out everything you need to know about the 2027 tennis season, including when the Grand Slams are taking place, which ATP and WTA events to keep an eye on.",
               "Brits on the rise – players to watch out for in 2027"
             ]
           },
@@ -904,18 +906,18 @@
           "name": "London Queens",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 185804,
+            "html_bytes": 192394,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
+              "United Cup 2027: Great Britain sweep aside France 3-0 as Emma Raducanu and Arthur Fery win",
+              "Great Britain have kickstarted their bid for the 2027 United Cup title with a commanding 3-0 victory over France in their opening Group D tie in Sydney.",
               "Australian Open 2027: Preview, draws, schedule, order-of-play, UK times & how to watch",
               "Check out the latest schedule, UK time, draws, order-of-play and player lists for Australian Open 2027. Read more.",
               "The contributions of figures from across British tennis have been recognised by His Majesty The King in the 2027 New Year Honours List.",
-              "Guide to the 2027 tennis season",
-              "Find out everything you need to know about the 2027 tennis season, including when the Grand Slams are taking place, which ATP and WTA events to keep an eye on.",
               "Brits on the rise – players to watch out for in 2027"
             ]
           },
@@ -931,18 +933,18 @@
           "name": "Eastbourne",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 185804,
+            "html_bytes": 192394,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
+              "United Cup 2027: Great Britain sweep aside France 3-0 as Emma Raducanu and Arthur Fery win",
+              "Great Britain have kickstarted their bid for the 2027 United Cup title with a commanding 3-0 victory over France in their opening Group D tie in Sydney.",
               "Australian Open 2027: Preview, draws, schedule, order-of-play, UK times & how to watch",
               "Check out the latest schedule, UK time, draws, order-of-play and player lists for Australian Open 2027. Read more.",
               "The contributions of figures from across British tennis have been recognised by His Majesty The King in the 2027 New Year Honours List.",
-              "Guide to the 2027 tennis season",
-              "Find out everything you need to know about the 2027 tennis season, including when the Grand Slams are taking place, which ATP and WTA events to keep an eye on.",
               "Brits on the rise – players to watch out for in 2027"
             ]
           },
@@ -958,18 +960,18 @@
           "name": "Eastbourne",
           "url": "https://www.lta.org.uk/",
           "diagnostics": {
-            "html_bytes": 185804,
+            "html_bytes": 192394,
             "title": "The Official Home of Tennis For Britain | LTA",
             "visible_years": [
               "2026",
               "2027"
             ],
             "relevant_snippets": [
+              "United Cup 2027: Great Britain sweep aside France 3-0 as Emma Raducanu and Arthur Fery win",
+              "Great Britain have kickstarted their bid for the 2027 United Cup title with a commanding 3-0 victory over France in their opening Group D tie in Sydney.",
               "Australian Open 2027: Preview, draws, schedule, order-of-play, UK times & how to watch",
               "Check out the latest schedule, UK time, draws, order-of-play and player lists for Australian Open 2027. Read more.",
               "The contributions of figures from across British tennis have been recognised by His Majesty The King in the 2027 New Year Honours List.",
-              "Guide to the 2027 tennis season",
-              "Find out everything you need to know about the 2027 tennis season, including when the Grand Slams are taking place, which ATP and WTA events to keep an eye on.",
               "Brits on the rise – players to watch out for in 2027"
             ]
           },
@@ -985,7 +987,7 @@
           "name": "Washington",
           "url": "https://www.mubadalacitidcopen.com/",
           "diagnostics": {
-            "html_bytes": 162817,
+            "html_bytes": 162973,
             "title": "Home | Mubadala DC Open | Tennis",
             "visible_years": [
               "2026",
@@ -994,11 +996,10 @@
             ],
             "relevant_snippets": [
               "July 24 - August 1 2027",
-              "Who will World No. 1 Zverev, Medvedev face in Brisbane to start 2027?",
+              "Brisbane International presented by ANZ 2027: Draws, Dates, History & All You Need To Know",
+              "Bank of China Hong Kong Tennis Open 2027: Draws, Dates, History & All You Need To Know",
               "Kenin, Stephens, Yastremska headline Australian Open qualifying entry list",
-              "After resilient 2026, Paolini says 2027 will be 'energetic and carefree'",
-              "Burning questions: Who will return to the Top 10 in 2027?",
-              "Burning questions: Who will finish 2027 as year-end World No. 1?"
+              "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
           },
           "evidence": [],
@@ -1013,7 +1014,7 @@
           "name": "Washington",
           "url": "https://www.mubadalacitidcopen.com/",
           "diagnostics": {
-            "html_bytes": 162817,
+            "html_bytes": 162973,
             "title": "Home | Mubadala DC Open | Tennis",
             "visible_years": [
               "2026",
@@ -1022,11 +1023,10 @@
             ],
             "relevant_snippets": [
               "July 24 - August 1 2027",
-              "Who will World No. 1 Zverev, Medvedev face in Brisbane to start 2027?",
+              "Brisbane International presented by ANZ 2027: Draws, Dates, History & All You Need To Know",
+              "Bank of China Hong Kong Tennis Open 2027: Draws, Dates, History & All You Need To Know",
               "Kenin, Stephens, Yastremska headline Australian Open qualifying entry list",
-              "After resilient 2026, Paolini says 2027 will be 'energetic and carefree'",
-              "Burning questions: Who will return to the Top 10 in 2027?",
-              "Burning questions: Who will finish 2027 as year-end World No. 1?"
+              "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
           },
           "evidence": [],
@@ -1088,7 +1088,7 @@
           "name": "Charleston",
           "url": "https://www.creditonecharlestonopen.com/",
           "diagnostics": {
-            "html_bytes": 101799,
+            "html_bytes": 101805,
             "title": "Credit One Charleston Open",
             "visible_years": [
               "2024",
@@ -1134,7 +1134,7 @@
           "name": "Berlin",
           "url": "https://www.berlintennisopen.com/",
           "diagnostics": {
-            "html_bytes": 77160,
+            "html_bytes": 71973,
             "title": "VANDA Pharmaceuticals BERLIN TENNIS OPEN 2027 – WTA 500",
             "visible_years": [
               "2027"
@@ -1181,7 +1181,7 @@
           "name": "Austin",
           "url": "https://atxopen.com/",
           "diagnostics": {
-            "html_bytes": 117501,
+            "html_bytes": 117500,
             "title": "ATX Open",
             "visible_years": [
               "2026",
@@ -1206,7 +1206,7 @@
           "name": "Houston",
           "url": "https://mensclaycourt.com/",
           "diagnostics": {
-            "html_bytes": 196957,
+            "html_bytes": 196952,
             "title": "U.S. Men's Clay Court Championship",
             "visible_years": [
               "2026",
@@ -1259,7 +1259,7 @@
           "name": "Gstaad",
           "url": "https://swissopengstaad.ch/",
           "diagnostics": {
-            "html_bytes": 162123,
+            "html_bytes": 162122,
             "title": "Home - Swiss Open Gstaad",
             "visible_years": [
               "2027"
@@ -1278,7 +1278,7 @@
           "name": "Winston-Salem",
           "url": "https://www.winstonsalemopen.com/",
           "diagnostics": {
-            "html_bytes": 119523,
+            "html_bytes": 119613,
             "title": "Home | Winston-Salem Open | Tennis",
             "visible_years": [
               "2026",
@@ -1287,7 +1287,8 @@
             ],
             "relevant_snippets": [
               "August 22 - August 28 2027",
-              "Who will World No. 1 Zverev, Medvedev face in Brisbane to start 2027?",
+              "Brisbane International presented by ANZ 2027: Draws, Dates, History & All You Need To Know",
+              "Bank of China Hong Kong Tennis Open 2027: Draws, Dates, History & All You Need To Know",
               "The players shown are for illustrative purposes only. Qualification and participation subject to ATP rules."
             ]
           },
@@ -1303,7 +1304,7 @@
           "name": "Stockholm",
           "url": "https://stockholmopen.se/",
           "diagnostics": {
-            "html_bytes": 91418,
+            "html_bytes": 91508,
             "title": "Home | Stockholm Open | Tennis",
             "visible_years": [
               "2021",
@@ -1313,7 +1314,8 @@
             "relevant_snippets": [
               "Presentkort och förtur till 2027",
               "Köp ett presentkort och få förtur till biljettsläppet 2027",
-              "Who will World No. 1 Zverev, Medvedev face in Brisbane to start 2027?"
+              "Brisbane International presented by ANZ 2027: Draws, Dates, History & All You Need To Know",
+              "Bank of China Hong Kong Tennis Open 2027: Draws, Dates, History & All You Need To Know"
             ]
           },
           "evidence": [],
